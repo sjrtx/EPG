@@ -197,6 +197,7 @@ def stream_elements(path, tag):
 
 
 SRC_ICONS = {}  # (source, epg_id) -> logo URL from that guide feed
+CALL_LOGOS = {}  # call sign -> (rank, logo URL); lower rank = more specific
 
 
 def scan_channels(path, src):
@@ -207,11 +208,69 @@ def scan_channels(path, src):
             out[cid] = [d.text.strip() for d in el.findall("display-name") if d.text and d.text.strip()]
             icon = el.find("icon")
             if icon is not None and icon.get("src"):
-                SRC_ICONS[(src, cid)] = icon.get("src")
+                url = icon.get("src")
+                SRC_ICONS[(src, cid)] = url
+                # station logos by call sign: only when clearly that station's own logo
+                for cs in set(call_signs(cid + " " + " ".join(out[cid]))):
+                    if cs.lower() in url.lower():
+                        rank = 0   # logo file named after the station (myepg: FOXKRIV.us.png)
+                    elif cid.upper().startswith(cs):
+                        rank = 1   # station guide entry (epgshare locals: KRIV-DT)
+                    else:
+                        continue
+                    if cs not in CALL_LOGOS or rank < CALL_LOGOS[cs][0]:
+                        CALL_LOGOS[cs] = (rank, url)
     return out
 
 
-# ---------------------------------------------------------------- matching
+# ---------------------------------------------------------------- sports titles
+# Guide feeds title games generically ('NFL Football') and name the teams only in the description
+# ('The Bengals host the Chiefs in NFL regular-season play...'). Pull the teams into the title.
+SPORT_TITLE = re.compile(r"\b(football|basketball|baseball|hockey|soccer|nfl|nba|wnba|mlb|nhl|mls|ncaa|"
+                         r"college|softball|volleyball|lacrosse)\b", re.I)
+TEAM = r"([A-Z0-9][\w.'&\- ]{1,45}?)"
+END = r"(?=\s+(?:in|at|on|for|during|from|to|as|with|after|before)\b|[.,;!:]|$)"
+GAME_PATTERNS = [  # (regex on description, which group is away, which is home)
+    (re.compile(rf"^(?:The\s+)?{TEAM}\s+hosts?\s+(?:the\s+)?{TEAM}{END}"), 2, 1),
+    (re.compile(rf"^(?:The\s+)?{TEAM}\s+(?:visits?|travels? to|heads? to)\s+(?:the\s+)?{TEAM}{END}"), 1, 2),
+    (re.compile(rf"^(?:The\s+)?{TEAM}\s+(?:takes? on|faces?|meets?|battles?|plays?)\s+(?:the\s+)?{TEAM}{END}"), 1, None),
+    (re.compile(rf"^{TEAM}\s+(?:at|@)\s+{TEAM}{END}"), 1, 2),
+    (re.compile(rf"^{TEAM}\s+(?:vs\.?|v\.?|versus)\s+{TEAM}{END}"), 1, None),
+]
+
+
+def game_teams(desc):
+    """'The 49ers host the Rams in NFL...' -> 'Rams at 49ers'; None if no clear matchup."""
+    desc = (desc or "").strip()
+    for rx, a, h in GAME_PATTERNS:
+        m = rx.match(desc)
+        if m:
+            t1, t2 = m.group(1).strip(), m.group(2).strip()
+            if h is None:
+                return f"{t1} vs {t2}"
+            return f"{m.group(a).strip()} at {m.group(h).strip()}"
+    return None
+
+
+def enrich_game_title(el):
+    title_el = el.find("title")
+    if title_el is None or not title_el.text:
+        return
+    title = title_el.text.strip()
+    base = re.sub(r"^(Live|New|Replay|Encore)\s*:\s*", "", title, flags=re.I)
+    # only generic game titles ('NFL Football', 'College Basketball'), not shows ('FOX NFL Sunday')
+    if not SPORT_TITLE.search(base) or len(base.split()) > 4 or ":" in base or re.search(
+            r"\b(today|sunday|kickoff|countdown|live|gameday|tonight|postgame|pregame|show|center|zone|"
+            r"highlights|classics|greatest|matchup|films?|replay|talk|insider|report|preview|review)\b", base, re.I):
+        return
+    teams = None
+    sub = el.find("sub-title")
+    if sub is not None and sub.text and re.search(r"\s(at|vs\.?|@)\s", sub.text):
+        teams = sub.text.strip()
+    if not teams:
+        teams = game_teams(el.findtext("desc"))
+    if teams and teams.lower() not in title.lower():
+        title_el.text = f"{title}: {teams}"
 class Index:
     def __init__(self, sources):  # sources: [(src_name, {id: [names]})] in priority order
         self.by_id, self.by_norm, self.by_call = {}, {}, {}
@@ -384,6 +443,7 @@ def main():
             start, stop = parse_time(el.get("start", "")), parse_time(el.get("stop", ""))
             if not start or start >= hi or (stop and stop <= lo):
                 continue
+            enrich_game_title(el)
             for k in keys:
                 el.set("channel", k)
                 progs.append(ET.tostring(el, encoding="unicode").strip())
@@ -393,9 +453,16 @@ def main():
     out_path = os.path.join(ROOT, cfg.get("output", "public/guide.xml.gz"))
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     by_key = {c["key"]: c for c in chans}
-    for r in rows:  # no provider logo -> use the matched guide feed's logo
-        if r["key"] in by_key and not by_key[r["key"]]["logo"]:
-            by_key[r["key"]]["logo"] = SRC_ICONS.get((r["source"], r["epg_id"]), "")
+    for r in rows:  # the guide feed's logo (the station's own: KHOU 11, FOX 26) wins; provider logo is the fallback
+        if r["key"] in by_key:
+            feed_logo = SRC_ICONS.get((r["source"], r["epg_id"]), "")
+            if feed_logo:
+                by_key[r["key"]]["logo"] = feed_logo
+            # local stations: the station's own logo (KHOU 11, FOX 26) beats a generic network logo
+            for cs in call_signs(PREFIX.sub("", r["name"]) + " " + r["epg_id"]):
+                if cs in CALL_LOGOS:
+                    by_key[r["key"]]["logo"] = CALL_LOGOS[cs][1]
+                    break
     with gzip.open(out_path, "wt", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="iptv-epg">\n')
         for k in sorted(with_data, key=lambda k: by_key[k]["name"].lower()):
