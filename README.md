@@ -1,31 +1,33 @@
 # IPTV EPG builder
 
-Builds a guide (`guide.xml.gz`) for your playlist once a day on GitHub and hosts it at
-`https://<your-github-name>.github.io/<repo>/guide.xml.gz` for TiviMate.
+Builds a 7-day guide for the Strong8K channel list on this PC every day at 12:00 and publishes it to
+**https://sjrtx.github.io/EPG/guide.xml.gz** for TiviMate.
+
+The provider blocks GitHub's servers, so the build runs here; GitHub only hosts the finished file
+(branch `gh-pages`, replaced each day, no history).
 
 ## Files
-- `build_epg.py`: downloads playlist + guide sources, matches channels, writes the guide.
-- `config.json`: guide sources (in priority order), group filters, days of listings.
-- `channel_map.csv`: created on the first run. One row per playlist channel.
-- `.github/workflows/build.yml`: runs daily at 3 AM Central, plus a manual "Run workflow" button.
+- `run_daily.ps1`: the daily job (build, save `channel_map.csv`, publish). Log: `logs\last_run.log`.
+- `secrets.local.ps1`: your provider + myepg links (with your login). Never uploaded (.gitignore).
+- `build_epg.py`: reads channels through the provider's app API, matches them to the guide feeds, writes the guide.
+- `config.json`: guide sources in priority order, channel groups to include, days of listings.
+- `channel_map.csv`: one row per channel and what it matched.
+- Scheduled task **IPTV EPG daily** (Task Scheduler): runs `run_daily.ps1` at 12:00; if the PC was off, as soon as it is on.
 
-## Secrets (GitHub repo > Settings > Secrets and variables > Actions)
-- `PLAYLIST_URL`: your M3U link (the one with your username/password).
-- `PROVIDER_EPG_URL`: your provider's EPG link, if they have one (often `.../xmltv.php?username=..&password=..`).
-Secrets never appear in the code, the logs or the published guide.
+## Matching order
+1. myepg (built for this provider: names match exactly), then provider EPG, then epgshare US / sports / locals.
+2. Per channel: same ID, then same cleaned-up name, then station call sign (KHOU, KPRC...), then close spelling.
 
 ## Fixing a channel
-Open `channel_map.csv` (Excel is fine). For a wrong or missing match:
-- put the right ID in `epg_id`, the source name in `source`, and set `method` to `manual`; or
-- set `method` to `skip` for channels that should have no guide (PPV, 24/7).
-Rows marked `manual` or `skip` are never overwritten. `suggestion` shows the nearest miss.
+In `channel_map.csv`: put the right ID in `epg_id`, its source in `source`, and `manual` in `method`;
+or `skip` for channels that should have no guide. Those rows are never overwritten.
 
-## Filters
-`include_groups` / `exclude_groups` in config.json take patterns matched against group-title,
-e.g. `"include_groups": ["^US", "Sports"]`, `"exclude_groups": ["PPV", "24/7", "Adult"]`.
+## Groups
+`include_groups` / `exclude_groups` in config.json match the provider's group names
+(currently the US network, local, entertainment, sports, news, movies, kids and Spanish groups; no PPV or 24/7).
+
+## Run it now
+`powershell -ExecutionPolicy Bypass -File run_daily.ps1`, or in Task Scheduler right-click **IPTV EPG daily** > Run.
 
 ## TiviMate
-Settings > Playlists > (your playlist) > EPG sources > add the Pages URL. Set the EPG update interval to 24 hours.
-
-## Local test
-`python build_epg.py --config tests/config.test.json`
+Settings > Playlists > (your playlist) > EPG sources > add `https://sjrtx.github.io/EPG/guide.xml.gz`, update every 24 hours.
