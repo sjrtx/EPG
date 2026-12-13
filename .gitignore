@@ -1,0 +1,6 @@
+public/
+cache/
+*.m3u
+*.m3u8
+__pycache__/
+!tests/*.m3u

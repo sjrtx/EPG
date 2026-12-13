@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ESPN.us" tvg-name="US: ESPN HD" tvg-logo="http://logo/espn.png" group-title="US Sports",US: ESPN HD
+http://example/1
+#EXTINF:-1 tvg-id="" tvg-name="US: ESPN 2 FHD" group-title="US Sports",US: ESPN 2 FHD
+http://example/2
+#EXTINF:-1 tvg-id="" tvg-name="US: National Geographic HD" group-title="US Docs",US: National Geographic HD
+http://example/3
+#EXTINF:-1 tvg-id="" tvg-name="UK: Discovery" group-title="UK",UK: Discovery
+http://example/4
+#EXTINF:-1 tvg-id="" tvg-name="US: HBO East" group-title="US Movies",US: HBO East
+http://example/5
+#EXTINF:-1 tvg-id="" tvg-name="PPV EVENT 01" group-title="PPV",PPV EVENT 01
+http://example/6

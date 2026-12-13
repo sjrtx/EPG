@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+  <channel id="ESPN.us"><display-name>ESPN</display-name></channel>
+  <channel id="ESPN2.us"><display-name>ESPN2</display-name></channel>
+  <channel id="NationalGeographic.us"><display-name>National Geographic Channel</display-name></channel>
+  <channel id="Discovery.us"><display-name>Discovery</display-name></channel>
+  <channel id="Discovery.uk"><display-name>Discovery</display-name></channel>
+  <channel id="HBOEast.us"><display-name>HBO East</display-name></channel>
+  <channel id="HBOWest.us"><display-name>HBO West</display-name></channel>
+  <programme start="20261213180000 +0000" stop="20261213190000 +0000" channel="ESPN.us"><title>SportsCenter</title></programme>
+  <programme start="20261214180000 +0000" stop="20261214190000 +0000" channel="ESPN2.us"><title>First Take</title></programme>
+  <programme start="20261213200000 +0000" stop="20261213210000 +0000" channel="NationalGeographic.us"><title>Wicked Tuna</title></programme>
+  <programme start="20261213200000 +0000" stop="20261213210000 +0000" channel="Discovery.uk"><title>UK Show</title></programme>
+  <programme start="20261213200000 +0000" stop="20261213210000 +0000" channel="Discovery.us"><title>US Show</title></programme>
+  <programme start="20261213200000 +0000" stop="20261213230000 +0000" channel="HBOEast.us"><title>Movie East</title></programme>
+  <programme start="20261213200000 +0000" stop="20261213230000 +0000" channel="HBOWest.us"><title>Movie West</title></programme>
+  <programme start="20261201200000 +0000" stop="20261201210000 +0000" channel="ESPN.us"><title>Old, should be dropped</title></programme>
+</tv>
