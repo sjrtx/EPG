@@ -41,6 +41,15 @@ try {
     if (Test-Path $Pub) { Remove-Item -Recurse -Force $Pub }
     New-Item -ItemType Directory $Pub | Out-Null
     Copy-Item "$Root\public\*.xml.gz" $Pub
+    # uncompressed copies too: players that judge compression by the link's ending (short links) need plain .xml
+    foreach ($gz in Get-ChildItem "$Pub\*.xml.gz") {
+        $in = [IO.File]::OpenRead($gz.FullName)
+        $out = [IO.File]::Create(($gz.FullName -replace '\.gz$', ''))
+        $z = New-Object IO.Compression.GZipStream($in, [IO.Compression.CompressionMode]::Decompress)
+        $z.CopyTo($out); $z.Close(); $out.Close(); $in.Close()
+        # TiviMate failed on gzip behind the is.gd links: serve plain XML at the .xml.gz addresses too
+        Copy-Item ($gz.FullName -replace '\.gz$', '') $gz.FullName -Force
+    }
     New-Item -ItemType File "$Pub\.nojekyll" | Out-Null
     & $Git -C $Pub init -q -b gh-pages
     & $Git -C $Pub add -A
