@@ -376,8 +376,20 @@ def main():
         if not url:
             print(f"Source {s['name']}: no URL set, skipped")
             continue
+        cache = os.path.join(ROOT, "cache", f"src_{re.sub(r'[^A-Za-z0-9_-]', '_', s['name'])}.xml")
+        p = os.path.join(tmp, f"src{i}.xml")
         try:
-            p = fetch(url, os.path.join(tmp, f"src{i}.xml"))
+            try:
+                fetch(url, p)
+                os.makedirs(os.path.dirname(cache), exist_ok=True)
+                with open(p, "rb") as a, open(cache, "wb") as b:
+                    b.write(a.read())
+            except Exception as e:  # source down: last good copy if under 36 h old (listings reach ~2 days)
+                if os.path.exists(cache) and dt.datetime.now().timestamp() - os.path.getmtime(cache) < 36 * 3600:
+                    print(f"Source {s['name']}: download failed ({type(e).__name__}); using yesterday's copy")
+                    p = cache
+                else:
+                    raise
             chs = scan_channels(p, s["name"])
             sources.append((s["name"], chs))
             paths[s["name"]] = p
@@ -394,9 +406,12 @@ def main():
     live = {n for n, _ in sources}
     cutoff = float(cfg.get("fuzzy_cutoff", 0.86))
     rows = []
+    keep_saved = {}  # hand fixes whose source is down today: used automatic match, saved fix stays in the CSV
     for ch in chans:
         prev = old.get(ch["key"])
-        if prev and prev.get("method") in ("manual", "skip"):
+        if prev and prev.get("method") == "manual" and prev.get("source") not in live:
+            keep_saved[ch["key"]] = dict(prev, name=ch["name"], group=ch["group"])
+        if prev and (prev.get("method") == "skip" or (prev.get("method") == "manual" and prev.get("source") in live)):
             row = dict(prev, name=ch["name"], group=ch["group"])
         elif re.match(r"\s*#{3,}", ch["name"]):  # '##### ABC ALABAMA #####' divider rows, not channels
             row = {"key": ch["key"], "name": ch["name"], "group": ch["group"], "source": "",
@@ -422,7 +437,7 @@ def main():
     with open(map_path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=MAP_FIELDS, extrasaction="ignore")
         w.writeheader()
-        w.writerows(rows)
+        w.writerows(keep_saved.get(r["key"], r) for r in rows)
 
     # wanted[source][epg_id] -> [playlist keys]
     wanted = {}
