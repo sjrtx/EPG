@@ -4,3 +4,5 @@ cache/
 *.m3u8
 __pycache__/
 !tests/*.m3u
+secrets.local.ps1
+logs/

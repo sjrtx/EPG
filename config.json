@@ -1,6 +1,7 @@
 {
   "playlist": "${PLAYLIST_URL}",
   "sources": [
+    { "name": "myepg", "url": "${MYEPG_URL}" },
     { "name": "provider", "url": "${PROVIDER_EPG_URL}" },
     { "name": "epgshare-us", "url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz" },
     { "name": "epgshare-us-sports", "url": "https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz" },
@@ -10,7 +11,7 @@
     "^US\\| (ABC|CBS|CW|FOX|NBC|ENTERTAINMENT|MOVIES|NEWS|SPORT|KIDS|SPECTRUM NETWORK|AT&T|TV|TELEMUNDO NETWORK|LATIN UNIVISION|LATIN UNIMAS|BALLY SPORTS|HBO MAX NETWORK)\\b"
   ],
   "exclude_groups": ["PPV", "24/7", "REPLAY", "TV ᶜᶦᵗʸ"],
-  "days": 3,
+  "days": 7,
   "fuzzy_cutoff": 0.88,
   "map": "channel_map.csv",
   "output": "public/guide.xml.gz"
