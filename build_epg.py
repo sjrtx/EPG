@@ -19,6 +19,8 @@ import os
 import re
 import sys
 import tempfile
+import unicodedata
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from xml.sax.saxutils import escape, quoteattr
@@ -71,12 +73,31 @@ def parse_time(s):
 
 
 JUNK = re.compile(r"\b(uhd|fhd|hd|sd|4k|8k|hevc|h265|h264|raw|backup|vip|live|tv\s*channel|channel)\b")
-PREFIX = re.compile(r"^\s*([a-z]{2,3})\s*[:|\-]\s+", re.I)
+PREFIX = re.compile(r"^\s*([a-z&+]{2,6})\s*[:|]\s*", re.I)  # 'US: ', 'UK | ', 'AT&T: ', 'TV: '
+NOT_COUNTRY = {"tv"}
+
+
+def prefix_country(text):
+    m = PREFIX.match(text or "")
+    cc = m.group(1).lower() if m else ""
+    return cc if re.fullmatch(r"[a-z]{2}", cc) and cc not in NOT_COUNTRY else ""
+
+
+# US/Canada/Mexico station call signs: KTRK, WTVJ-DT, KXLN-LD
+CALL = re.compile(r"\b([KWXC][A-Z]{2,3})(?:-?(?:DT|TV|LD|CD|LP|CA)\d?)?\b")
+CALL_STOP = {"WEST", "WILD", "WORLD", "WWE", "KIDS", "KING", "WEEK", "CNBC", "CMT", "CNN", "CBS", "CW",
+             "WAR", "WOW", "KISS", "CSPAN", "CINE", "COZI", "COMET", "CHARGE", "CLASSIC", "CRIME", "COURT",
+             "XTRA", "CBC", "CTV", "CPAC", "CLIP", "WINE", "WEB", "WEATHER", "WOMEN", "CARS", "CASH"}
+
+
+def call_signs(text):
+    return [c for c in CALL.findall((text or "").upper()) if c not in CALL_STOP and len(c) >= 4]
 
 
 def norm(name):
     """'US: ESPN 2 FHD ᴿᴬᵂ' -> 'espn2'. Keeps east/west/pacific (different schedules)."""
-    s = (name or "").lower()
+    s = unicodedata.normalize("NFKD", name or "")
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()  # 'Español' -> 'espanol'
     s = PREFIX.sub("", s)
     s = s.replace("&", " and ").replace("+", " plus ")
     s = re.sub(r"[^a-z0-9 ]", " ", s)
@@ -84,7 +105,7 @@ def norm(name):
     return re.sub(r"\s+", "", s)
 
 
-COUNTRY = re.compile(r"\.([a-z]{2})\d*(?:@.*)?$")  # ESPN.us, ESPN.HD.us2, ESPN.us@HD
+COUNTRY = re.compile(r"\.([a-z]{2})(?:_[a-z]+)?\d*(?:@.*)?$")  # ESPN.us, ESPN.HD.us2, KTRK.us_locals1, ESPN.us@HD
 
 
 def country_of_id(cid):
@@ -116,14 +137,49 @@ def parse_playlist(path):
         if not key or key in seen:
             continue
         seen.add(key)
-        cc = country_of_id(tid)
-        if not cc:
-            m = PREFIX.match(name)
-            cc = m.group(1).lower() if m and len(m.group(1)) == 2 else ""
+        cc = country_of_id(tid) or prefix_country(name)
         chans.append({
             "key": key, "tvg_id": tid, "name": name or attrs.get("tvg-name", key),
             "tvg_name": attrs.get("tvg-name", ""), "logo": attrs.get("tvg-logo", ""),
             "group": attrs.get("group-title", ""), "cc": cc,
+        })
+    return chans
+
+
+def xtream_api_base(src):
+    """Xtream-panel links (get.php / player_api.php) -> player_api.php base URL with the login, else None.
+    Many providers block get.php (M3U download) but allow the API that TiviMate itself uses."""
+    m = re.match(r"(https?://[^/]+)/(?:get|player_api)\.php\?(.*)", src, re.I)
+    if not m:
+        return None
+    q = urllib.parse.parse_qs(m.group(2))
+    if "username" not in q or "password" not in q:
+        return None
+    return f"{m.group(1)}/player_api.php?" + urllib.parse.urlencode(
+        {"username": q["username"][0], "password": q["password"][0]})
+
+
+def xtream_channels(api, tmp):
+    def get(action):
+        p = fetch(f"{api}&action={action}", os.path.join(tmp, f"{action}.json"))
+        with open(p, "rb") as f:
+            return json.loads(f.read())
+    cats = {str(c["category_id"]): c["category_name"] for c in get("get_live_categories")}
+    chans, seen = [], set()
+    for s in get("get_live_streams"):
+        if str(s.get("is_adult", "0")) == "1":
+            continue
+        name = (s.get("name") or "").strip()
+        tid = (s.get("epg_channel_id") or "").strip()
+        key = tid or name  # TiviMate links an Xtream channel to the guide by epg_channel_id
+        if not key or key in seen:
+            continue
+        seen.add(key)
+        group = cats.get(str(s.get("category_id")), "")
+        chans.append({
+            "key": key, "tvg_id": tid, "name": name, "tvg_name": "",
+            "logo": s.get("stream_icon") or "", "group": group,
+            "cc": country_of_id(tid) or prefix_country(group) or prefix_country(name),
         })
     return chans
 
@@ -140,26 +196,37 @@ def stream_elements(path, tag):
                 root.clear()
 
 
-def scan_channels(path):
+SRC_ICONS = {}  # (source, epg_id) -> logo URL from that guide feed
+
+
+def scan_channels(path, src):
     out = {}
     for el in stream_elements(path, "channel"):
         cid = el.get("id")
         if cid:
             out[cid] = [d.text.strip() for d in el.findall("display-name") if d.text and d.text.strip()]
+            icon = el.find("icon")
+            if icon is not None and icon.get("src"):
+                SRC_ICONS[(src, cid)] = icon.get("src")
     return out
 
 
 # ---------------------------------------------------------------- matching
 class Index:
     def __init__(self, sources):  # sources: [(src_name, {id: [names]})] in priority order
-        self.by_id, self.by_norm = {}, {}
+        self.by_id, self.by_norm, self.by_call = {}, {}, {}
         for src, chans in sources:
             for cid, names in chans.items():
                 self.by_id.setdefault(cid.lower(), (src, cid))
-                for n in dict.fromkeys(names + [name_from_id(cid)]):
+                from_id = name_from_id(cid)
+                no_league = re.sub(r"^(mlb|milb|nba|wnba|nhl|nfl|mls|nwsl|ncaa|mma)-", "", from_id)  # MLB-AtlantaBraves
+                for n in dict.fromkeys(names + [from_id, no_league]):
                     k = norm(n)
                     if k:
                         self.by_norm.setdefault(k, []).append((src, cid))
+                    m = CALL.match(n.strip().upper())  # station guides start with the call sign
+                    if m and m.group(1) not in CALL_STOP and len(m.group(1)) >= 4:
+                        self.by_call.setdefault(m.group(1), (src, cid))
         self.keys = list(self.by_norm)
 
     def _pick(self, cands, cc):
@@ -182,9 +249,19 @@ class Index:
                 hit = self._pick(self.by_norm[k], ch["cc"])
                 if hit:
                     return hit[0], hit[1], "name", 0.95, ""
+        if ch["cc"] in ("", "us", "ca", "mx"):
+            for cs in call_signs(PREFIX.sub("", ch["name"])):
+                if cs in self.by_call:
+                    src, cid = self.by_call[cs]
+                    return src, cid, "callsign", 0.9, ""
         k = norm(ch["name"])
+        digits = re.findall(r"\d+", k)
         best, best_score = None, 0.0
         for cand in difflib.get_close_matches(k, self.keys, n=5, cutoff=0.6) if k else []:
+            if re.findall(r"\d+", cand) != digits:  # 'Overflow 2' is not 'Overflow'
+                continue
+            if cand[:3] != k[:3]:  # 'NHL Network' is not 'MLB Network', 'Cine' is not 'CNN'
+                continue
             hit = self._pick(self.by_norm[cand], ch["cc"])
             score = difflib.SequenceMatcher(None, k, cand).ratio()
             if hit and score > best_score:
@@ -224,7 +301,13 @@ def main():
     pl_src = expand(cfg["playlist"])
     if not pl_src:
         sys.exit("No playlist: set the PLAYLIST_URL secret / environment variable.")
-    chans = [c for c in parse_playlist(fetch(pl_src, os.path.join(tmp, "playlist.m3u"))) if group_ok(c["group"], cfg)]
+    api = xtream_api_base(pl_src)
+    if api:
+        print("Playlist: reading channels through the provider's Xtream API")
+        all_chans = xtream_channels(api, tmp)
+    else:
+        all_chans = parse_playlist(fetch(pl_src, os.path.join(tmp, "playlist.m3u")))
+    chans = [c for c in all_chans if group_ok(c["group"], cfg)]
     print(f"Playlist: {len(chans)} channels after group filters")
 
     # 2. sources
@@ -236,7 +319,7 @@ def main():
             continue
         try:
             p = fetch(url, os.path.join(tmp, f"src{i}.xml"))
-            chs = scan_channels(p)
+            chs = scan_channels(p, s["name"])
             sources.append((s["name"], chs))
             paths[s["name"]] = p
             print(f"Source {s['name']}: {len(chs)} channels")
@@ -295,6 +378,9 @@ def main():
     out_path = os.path.join(ROOT, cfg.get("output", "public/guide.xml.gz"))
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     by_key = {c["key"]: c for c in chans}
+    for r in rows:  # no provider logo -> use the matched guide feed's logo
+        if r["key"] in by_key and not by_key[r["key"]]["logo"]:
+            by_key[r["key"]]["logo"] = SRC_ICONS.get((r["source"], r["epg_id"]), "")
     with gzip.open(out_path, "wt", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="iptv-epg">\n')
         for k in sorted(with_data, key=lambda k: by_key[k]["name"].lower()):
