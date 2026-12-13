@@ -1,7 +1,14 @@
 # IPTV EPG builder
 
-Builds a 7-day guide for the Strong8K channel list on this PC every day at 12:00 and publishes it to
-**https://sjrtx.github.io/EPG/guide.xml.gz** for TiviMate.
+Builds guides on this PC every day at 12:00 and publishes them for TiviMate:
+- Strong8K: **https://sjrtx.github.io/EPG/guide.xml.gz** (config.json, channel_map.csv)
+- Trex: **https://sjrtx.github.io/EPG/trex.xml.gz** (config.trex.json, channel_map.trex.csv)
+
+Each run re-reads both channel lists, so new, removed and renamed channels are picked up automatically;
+the log lists what changed. If one service fails, its previous guide stays online.
+
+Listings reach about 2 days ahead (that is all myepg/epgshare publish; `days` in config.json is only a cap),
+so TiviMate must refresh every 24 hours. Two missed daily runs in a row = blank guide until the next run.
 
 The provider blocks GitHub's servers, so the build runs here; GitHub only hosts the finished file
 (branch `gh-pages`, replaced each day, no history).

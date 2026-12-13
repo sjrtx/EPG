@@ -339,11 +339,26 @@ def main():
         prev = old.get(ch["key"])
         if prev and prev.get("method") in ("manual", "skip"):
             row = dict(prev, name=ch["name"], group=ch["group"])
+        elif re.match(r"\s*#{3,}", ch["name"]):  # '##### ABC ALABAMA #####' divider rows, not channels
+            row = {"key": ch["key"], "name": ch["name"], "group": ch["group"], "source": "",
+                   "epg_id": "", "method": "divider", "score": 0, "suggestion": ""}
         else:
             src, cid, method, score, sugg = idx.match(ch, cutoff)
             row = {"key": ch["key"], "name": ch["name"], "group": ch["group"], "source": src,
                    "epg_id": cid, "method": method, "score": score, "suggestion": sugg}
         rows.append(row)
+    if old:  # report channel-list changes since the last run
+        new_keys = {c["key"] for c in chans}
+        added = [r["name"] for r in rows if r["key"] not in old]
+        gone = [r for k, r in old.items() if k not in new_keys]
+        print(f"Channel list changes: {len(added)} new, {len(gone)} removed")
+        for n in added[:25]:
+            print(f"  + {n}")
+        for r in gone[:25]:
+            print(f"  - {r['name']}")
+        lost = [r["name"] for r in gone if r.get("method") in ("manual", "skip")]
+        if lost:
+            print(f"  ! {len(lost)} hand-fixed channels disappeared (renamed?): {lost[:10]}")
     os.makedirs(os.path.dirname(map_path) or ".", exist_ok=True)
     with open(map_path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=MAP_FIELDS, extrasaction="ignore")
@@ -396,7 +411,7 @@ def main():
     counts = {}
     for r in rows:
         counts[r["method"]] = counts.get(r["method"], 0) + 1
-    no_data = sum(1 for r in rows if r["method"] not in ("skip", "none") and r["key"] not in with_data)
+    no_data = sum(1 for r in rows if r["method"] not in ("skip", "none", "divider") and r["key"] not in with_data)
     print(f"Matched: {counts}")
     print(f"Guide: {len(with_data)} channels, {len(progs)} programmes -> {os.path.relpath(out_path, ROOT)}")
     if no_data:
