@@ -50,6 +50,9 @@ try {
         # TiviMate failed on gzip behind the is.gd links: serve plain XML at the .xml.gz addresses too
         Copy-Item ($gz.FullName -replace '\.gz$', '') $gz.FullName -Force
     }
+    # short names, no link shortener needed (VPN blockers often block is.gd): /s.xml = Strong8K, /t.xml = Trex
+    if (Test-Path "$Pub\guide.xml") { Copy-Item "$Pub\guide.xml" "$Pub\s.xml" }
+    if (Test-Path "$Pub\trex.xml")  { Copy-Item "$Pub\trex.xml"  "$Pub\t.xml" }
     New-Item -ItemType File "$Pub\.nojekyll" | Out-Null
     & $Git -C $Pub init -q -b gh-pages
     & $Git -C $Pub add -A
