@@ -93,9 +93,54 @@ CALL_STOP = {"WEST", "WILD", "WORLD", "WWE", "KIDS", "KING", "WEEK", "CNBC", "CM
 def call_signs(text):
     t = (text or "").upper()
     found = [c for c in CALL.findall(t) if c not in CALL_STOP and len(c) >= 4]
-    # 3-letter stations (KOB, WLS, WJZ) only when clearly marked: '(WLS)' or 'WLS-DT'
-    found += [c for pair in re.findall(r"\(([KW][A-Z]{2})\)|\b([KW][A-Z]{2})-(?:DT|TV|LD|CD)\b", t) for c in pair if c]
+    # clearly marked stations: '(WLS)', '(KING)', 'WLS-DT' (even 3-letter ones and stop-list words like KING/WEEK)
+    found += [c for pair in re.findall(r"\(([KW][A-Z]{2,3})\d?\)|\b([KW][A-Z]{2})-(?:DT|TV|LD|CD)\b", t)
+              for c in pair if c and c not in found]
     return found
+
+
+# ---------------------------------------------------------------- station lookup
+# Locals named without a call sign ('US: FOX 8 HD [GREENSBORO]', 'US| CW ATLANTA HD'): network + city (+ channel
+# number) -> call sign from stations.csv (Wikipedia affiliate lists; refresh with tools\fetch_stations.ps1).
+STATIONS = []
+NETWORK = re.compile(r"^(ABC|CBS|NBC|FOX|CW|PBS|TELEMUNDO|UNIVISION|MY\s?NETWORK\s?TV|MNTV|MYTV)\b")
+NOT_LOCAL = re.compile(r"\b(PLUS|NEWS|SPORTS?|WEATHER|DEPORTES|BUSINESS|LIVE|NOW|KIDS|CLASSICS?|MOVIES?|SOUL|"
+                       r"COMEDY|CRIME|ALTERNATE|OVERFLOW|EXTRA|LATINO|DOCS?|EAST|WEST|PACIFIC|MOUNTAIN)\b")
+NET_ALIAS = {"MYNETWORKTV": "MNT", "MNTV": "MNT", "MYTV": "MNT"}
+
+
+def load_stations():
+    path = os.path.join(ROOT, "stations.csv")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8-sig", newline="") as f:
+            for r in csv.DictReader(f):
+                parts = [re.sub(r"[^a-z]", "", p) for p in re.split(r"[–—\-/,]", r["market"].lower())]
+                STATIONS.append((r["network"], r["channel"], [p for p in parts if p], r["call"]))
+
+
+def station_call(name):
+    s = unicodedata.normalize("NFKD", PREFIX.sub("", name or "")).upper()
+    s = re.sub(r"\(\s*[A-Z]\s*\)|ᴿᴬᵂ|RAW|\b(?:F|U)?HD\b|\bSD\b|\b4K\b|\bTV\b(?!\s*[A-Z])", " ", s).strip()
+    m = NETWORK.match(s)
+    if not m or NOT_LOCAL.search(s):
+        return None
+    net = NET_ALIAS.get(re.sub(r"\s", "", m.group(1)), m.group(1))
+    rest = s[m.end():]
+    num = re.match(r"\s*(\d{1,2})\b", rest)
+    br = re.search(r"\[([^\]]+)\]", rest)
+    city = br.group(1) if br else rest[num.end():] if num else rest
+    city = re.sub(r"\b(NET|NETWORK|AFFILIATE|LOCAL)\b|[^A-Z ]", " ", city)
+    city = re.sub(r"\s[A-Z]{2}\s*$", "", " " + city.strip())  # 'SHERMAN TX' -> 'SHERMAN'
+    city = re.sub(r"[^a-z]", "", city.lower())
+    if len(city) < 4:
+        return None
+    def in_city(parts):
+        return any(p == city or (len(p) >= 4 and (p.startswith(city) or city.startswith(p))) for p in parts)
+
+    calls = {c for n, ch, parts, c in STATIONS if n == net and (not num or ch == num.group(1)) and in_city(parts)}
+    if not calls and num:  # network changed since the name was set ('CW 69 Atlanta' is now CBS): same channel, same city
+        calls = {c for n, ch, parts, c in STATIONS if ch == num.group(1) and in_city(parts)}
+    return calls.pop() if len(calls) == 1 else None
 
 
 def norm(name):
@@ -322,6 +367,10 @@ class Index:
                 if cs in self.by_call:
                     src, cid = self.by_call[cs]
                     return src, cid, "callsign", 0.9, ""
+            cs = station_call(ch["name"])  # no call sign in the name: look the station up
+            if cs and cs in self.by_call:
+                src, cid = self.by_call[cs]
+                return src, cid, "station", 0.9, f"looked up {cs}"
         k = norm(ch["name"])
         digits = re.findall(r"\d+", k)
         best, best_score = None, 0.0
@@ -424,6 +473,7 @@ def main():
     cfg_path = cfg_path if os.path.isabs(cfg_path) else os.path.join(ROOT, cfg_path)
     with open(cfg_path, encoding="utf-8-sig") as f:  # -sig: tolerate Notepad's BOM
         cfg = json.load(f)
+    load_stations()
     tmp = tempfile.mkdtemp(prefix="epg_")
 
     # 1. playlist
@@ -565,7 +615,8 @@ def main():
             if feed_logo:
                 by_key[r["key"]]["logo"] = feed_logo
             # local stations: the station's own logo (KHOU 11, FOX 26) beats a generic network logo
-            for cs in call_signs(PREFIX.sub("", r["name"]) + " " + r["epg_id"]):
+            looked_up = [station_call(r["name"])] if not call_signs(PREFIX.sub("", r["name"])) else []
+            for cs in call_signs(PREFIX.sub("", r["name"]) + " " + r["epg_id"]) + [c for c in looked_up if c]:
                 if cs in CALL_LOGOS:
                     by_key[r["key"]]["logo"] = CALL_LOGOS[cs][1]
                     break

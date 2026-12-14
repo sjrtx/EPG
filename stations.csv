@@ -1,0 +1,1499 @@
+network,market,state,call,station,channel
+ABC,Birmingham,Alabama,WABM,WABM,68
+ABC,Birmingham,Alabama,WBMA,WBMA-LD,58
+ABC,Birmingham,Alabama,WDBB,WDBB,17
+ABC,Birmingham,Alabama,WGWW,WGWW,40
+ABC,Dothan,Alabama,WDHN,WDHN,18
+ABC,Huntsville,Alabama,WAAY,WAAY-TV,31
+ABC,Montgomery,Alabama,WNCF,WNCF,32
+ABC,Anchorage,Alaska,KYUR,KYUR,13
+ABC,Fairbanks,Alaska,KATN,KATN,2
+ABC,Juneau,Alaska,KJUD,KJUD,8
+ABC,Pago Pago,American Samoa,KVZK,KVZK-TV,5
+ABC,Phoenix,Arizona,KNXV,KNXV-TV,15
+ABC,Tucson,Arizona,KGUN,KGUN-TV,9
+ABC,Yuma,Arizona,KECY,KECY-TV,9
+ABC,Fayetteville,Arkansas,KHOG,KHOG-TV,29
+ABC,Fort Smith,Arkansas,KHBS,KHBS,40
+ABC,Jonesboro,Arkansas,KAIT,KAIT,8
+ABC,Little Rock,Arkansas,KATV,KATV,7
+ABC,Bakersfield,California,KERO,KERO-TV,23
+ABC,Chico–Redding,California,KRCR,KRCR-TV,7
+ABC,Eureka,California,KAEF,KAEF-TV,23
+ABC,Fresno,California,KFSN,KFSN-TV,30
+ABC,Los Angeles,California,KABC,KABC-TV,7
+ABC,Monterey,California,KSBW,KSBW,8
+ABC,Palm Springs,California,KESQ,KESQ-TV,42
+ABC,Sacramento,California,KXTV,KXTV,10
+ABC,San Diego,California,KGTV,KGTV,10
+ABC,San Francisco,California,KGO,KGO-TV,7
+ABC,San Luis Obispo,California,KEYT,KEYT-TV,3
+ABC,Colorado Springs,Colorado,KRDO,KRDO-TV,13
+ABC,Denver,Colorado,KMGH,KMGH-TV,7
+ABC,Grand Junction,Colorado,KJCT,KJCT-CD,8
+ABC,Hartford–New Haven,Connecticut,WTNH,WTNH,8
+ABC,Washington,District of Columbia,WJLA,WJLA-TV,7
+ABC,Fort Myers,Florida,WZVN,WZVN-TV,26
+ABC,Gainesville,Florida,WCJB,WCJB-TV,20
+ABC,Jacksonville,Florida,WJXX,WJXX,25
+ABC,Miami–Fort Lauderdale,Florida,WSVN,WSVN,7
+ABC,Miami–Fort Lauderdale,Florida,WDFL,WDFL-LD,18
+ABC,Orlando,Florida,WFTV,WFTV,9
+ABC,Panama City,Florida,WMBB,WMBB,13
+ABC,Pensacola,Florida,WEAR,WEAR-TV,3
+ABC,Sarasota,Florida,WWSB,WWSB,40
+ABC,Tallahassee,Florida,WTXL,WTXL-TV,27
+ABC,Tampa,Florida,WFTS,WFTS-TV,28
+ABC,West Palm Beach,Florida,WPBF,WPBF,25
+ABC,Albany,Georgia,WALB,WALB,10
+ABC,Atlanta,Georgia,WSB,WSB-TV,2
+ABC,Augusta,Georgia,WJBF,WJBF,6
+ABC,Columbus,Georgia,WTVM,WTVM,9
+ABC,Macon,Georgia,WGXA,WGXA,24
+ABC,Savannah,Georgia,WJCL,WJCL,22
+ABC,Hagåtña,Guam,KTGM,KTGM,14
+ABC,Hilo,Hawaii,KHVO,KHVO-TV,4
+ABC,Honolulu,Hawaii,KITV,KITV,1954
+ABC,Wailuku,Hawaii,KMAU,KMAU-TV,1955
+ABC,Boise,Idaho,KIVI,KIVI-TV,6
+ABC,Idaho Falls,Idaho,KIFI,KIFI-TV,8
+ABC,Twin Falls,Idaho,KSAW,KSAW-LD,6
+ABC,Champaign–Springfield,Illinois,WICD,WICD,15
+ABC,Champaign–Springfield,Illinois,WICS,WICS,20
+ABC,Chicago,Illinois,WLS,WLS-TV,7
+ABC,Peoria,Illinois,WEEK,WEEK-TV,25
+ABC,Quincy,Illinois,KHQA,KHQA-TV,7
+ABC,Rockford,Illinois,WTVO,WTVO,17
+ABC,Evansville,Indiana,WEHT,WEHT,25
+ABC,Fort Wayne,Indiana,WPTA,WPTA,21
+ABC,Indianapolis,Indiana,WRTV,WRTV,6
+ABC,Lafayette,Indiana,WPBY,WPBY-CD,35
+ABC,South Bend,Indiana,WBND,WBND-LD,57
+ABC,Terre Haute,Indiana,WAWV,WAWV-TV,38
+ABC,Cedar Rapids,Iowa,KCRG,KCRG-TV,9
+ABC,Davenport (Quad Cities),Iowa,WQAD,WQAD-TV,8
+ABC,Des Moines,Iowa,WOI,WOI-DT,5
+ABC,Ottumwa,Iowa,KTVO,KTVO,3
+ABC,Sioux City,Iowa,KCAU,KCAU-TV,9
+ABC,Garden City,Kansas,KUPK,KUPK,13
+ABC,Colby,Kansas,KLBY,KLBY,4
+ABC,Hays,Kansas,KGBD,KGBD-LD,30
+ABC,Salina,Kansas,KHDS,KHDS-LD,29
+ABC,Topeka,Kansas,KTKA,KTKA-TV,49
+ABC,Wichita,Kansas,KAKE,KAKE,10
+ABC,Bowling Green,Kentucky,WBKO,WBKO,13
+ABC,Lexington,Kentucky,WTVQ,WTVQ-DT,36
+ABC,Louisville,Kentucky,WHAS,WHAS-TV,11
+ABC,Paducah,Kentucky,WSIL,WSIL-TV,3
+ABC,Paducah,Kentucky,KPOB,KPOB-TV,15
+ABC,Alexandria,Louisiana,KLAX,KLAX-TV,31
+ABC,Baton Rouge,Louisiana,WBRZ,WBRZ-TV,2
+ABC,Lafayette,Louisiana,KATC,KATC,3
+ABC,Lake Charles,Louisiana,KVHP,KVHP,29
+ABC,Monroe,Louisiana,KNOE,KNOE-TV,8
+ABC,New Orleans,Louisiana,WGNO,WGNO,26
+ABC,Shreveport,Louisiana,KTBS,KTBS-TV,3
+ABC,Bangor,Maine,WVII,WVII-TV,7
+ABC,Portland,Maine,WMTW,WMTW,8
+ABC,Baltimore,Maryland,WMAR,WMAR-TV,2
+ABC,Salisbury,Maryland,WMDT,WMDT,47
+ABC,Boston,Massachusetts,WCVB,WCVB-TV,5
+ABC,Springfield,Massachusetts,WGGB,WGGB-TV,40
+ABC,Alpena,Michigan,WBKB,WBKB-TV,11
+ABC,Battle Creek,Michigan,WOTV,WOTV,41
+ABC,Detroit,Michigan,WXYZ,WXYZ-TV,7
+ABC,Flint,Michigan,WJRT,WJRT-TV,12
+ABC,Grand Rapids,Michigan,WZZM,WZZM,13
+ABC,Lansing,Michigan,WLAJ,WLAJ,53
+ABC,Marquette,Michigan,WBKP,WBKP,5
+ABC,Marquette,Michigan,WBUP,WBUP,10
+ABC,Marquette,Michigan,WJMN,WJMN-TV,3
+ABC,Sault Ste. Marie,Michigan,WGTQ,WGTQ,8
+ABC,Sault Ste. Marie,Michigan,WTOM,WTOM-TV,4
+ABC,Traverse City,Michigan,WGTU,WGTU,29
+ABC,Traverse City,Michigan,WPBN,WPBN-TV,7
+ABC,Alexandria,Minnesota,KSAX,KSAX,42
+ABC,Duluth,Minnesota,WDIO,WDIO-TV,10
+ABC,Hibbing,Minnesota,WIRT,WIRT,13
+ABC,Minneapolis–Saint Paul,Minnesota,KSTP,KSTP-TV,5
+ABC,Redwood Falls,Minnesota,KRWF,KRWF,43
+ABC,Rochester,Minnesota,KAAL,KAAL,6
+ABC,Biloxi,Mississippi,WLOX,WLOX,13
+ABC,Greenwood,Mississippi,WABG,WABG-TV,6
+ABC,Hattiesburg,Mississippi,WDAM,WDAM-TV,7
+ABC,Jackson,Mississippi,WAPT,WAPT,16
+ABC,Meridian,Mississippi,WTOK,WTOK-TV,11
+ABC,Tupelo,Mississippi,WTVA,WTVA,9
+ABC,Jefferson City,Missouri,KMIZ,KMIZ,17
+ABC,Joplin,Missouri,KODE,KODE-TV,12
+ABC,Kansas City,Missouri,KMBC,KMBC-TV,9
+ABC,Springfield,Missouri,KSPR,KSPR-LD,33
+ABC,St. Joseph,Missouri,KQTV,KQTV,2
+ABC,St. Louis,Missouri,KMOV,KMOV,32
+ABC,Billings,Montana,KSVI,KSVI,6
+ABC,Bozeman,Montana,KWYB,KWYB-LD,28
+ABC,Butte,Montana,KWYB,KWYB,18
+ABC,Great Falls,Montana,KFBB,KFBB-TV,5
+ABC,Helena,Montana,KHBB,KHBB-LD,21
+ABC,Missoula,Montana,KTMF,KTMF,23
+ABC,Grand Island,Nebraska,KHGI,KHGI-TV,13
+ABC,Hayes Center,Nebraska,KWNB,KWNB-TV,6
+ABC,Lincoln,Nebraska,KLKN,KLKN,8
+ABC,North Platte,Nebraska,KHGI,KHGI-CD,27
+ABC,Omaha,Nebraska,KETV,KETV,7
+ABC,Las Vegas,Nevada,KTNV,KTNV-TV,13
+ABC,Reno,Nevada,KOLO,KOLO-TV,8
+ABC,Manchester,New Hampshire,WMUR,WMUR-TV,9
+ABC,Albuquerque,New Mexico,KOAT,KOAT-TV,7
+ABC,Clovis,New Mexico,KVIH,KVIH-TV,12
+ABC,Albany,New York,WTEN,WTEN,10
+ABC,Binghamton,New York,WIVT,WIVT,34
+ABC,Buffalo,New York,WKBW,WKBW-TV,7
+ABC,Elmira,New York,WENY,WENY-TV,36
+ABC,New York City,New York,WABC,WABC-TV,7
+ABC,Rochester,New York,WHAM,WHAM-TV,13
+ABC,Syracuse,New York,WSYR,WSYR-TV,9
+ABC,Utica,New York,WUTR,WUTR,20
+ABC,Watertown,New York,WWTI,WWTI,50
+ABC,Asheville,North Carolina,WLOS,WLOS-TV,13
+ABC,Charlotte,North Carolina,WSOC,WSOC-TV,9
+ABC,Greensboro,North Carolina,WXLV,WXLV-TV,45
+ABC,Greenville,North Carolina,WCTI,WCTI-TV,12
+ABC,Raleigh–Durham,North Carolina,WTVD,WTVD,11
+ABC,Wilmington,North Carolina,WWAY,WWAY,3
+ABC,Bismarck,North Dakota,KBMY,KBMY,17
+ABC,Fargo,North Dakota,WDAY,WDAY-TV,6
+ABC,Grand Forks,North Dakota,WDAZ,WDAZ-TV,8
+ABC,Minot,North Dakota,KMCY,KMCY,14
+ABC,Saipan,North Mariana Isl.,KPPI,KPPI-LP,7
+ABC,Cincinnati,Ohio,WCPO,WCPO-TV,9
+ABC,Cleveland,Ohio,WEWS,WEWS-TV,5
+ABC,Columbus,Ohio,WSYX,WSYX,6
+ABC,Dayton,Ohio,WKEF,WKEF,22
+ABC,Lima,Ohio,WAMS,WAMS-LD,35
+ABC,Lima,Ohio,WOHL,WOHL-CD,
+ABC,Lima,Ohio,WPNM,WPNM-LD,
+ABC,Toledo,Ohio,WTVG,WTVG,13
+ABC,Youngstown,Ohio,WYTV,WYTV,33
+ABC,Oklahoma City,Oklahoma,KOCO,KOCO-TV,5
+ABC,Tulsa,Oklahoma,KTUL,KTUL-TV,8
+ABC,Bend,Oregon,KOHD,KOHD,18
+ABC,Eugene,Oregon,KEZI,KEZI,9
+ABC,Klamath Falls,Oregon,KDKF,KDKF,31
+ABC,Medford,Oregon,KDRV,KDRV,12
+ABC,Portland,Oregon,KATU,KATU,2
+ABC,Erie,Pennsylvania,WJET,WJET-TV,24
+ABC,Harrisburg,Pennsylvania,WHTM,WHTM-TV,27
+ABC,Johnstown,Pennsylvania,WATM,WATM-TV,23
+ABC,Johnstown,Pennsylvania,WWCP,WWCP-TV,8
+ABC,Philadelphia,Pennsylvania,WPVI,WPVI-TV,6
+ABC,Pittsburgh,Pennsylvania,WTAE,WTAE-TV,4
+ABC,Scranton,Pennsylvania,WNEP,WNEP-TV,16
+ABC,Carolina,Puerto Rico,WRFB,WRFB,5
+ABC,Mayagüez,Puerto Rico,WORA,WORA-TV,
+ABC,Providence,Rhode Island,WJAR,WJAR,10
+ABC,Charleston,South Carolina,WCIV,WCIV,36
+ABC,Columbia,South Carolina,WOLO,WOLO-TV,25
+ABC,Florence,South Carolina,WPDE,WPDE-TV,15
+ABC,Lead,South Dakota,KHSD,KHSD-TV,11
+ABC,Pierre,South Dakota,KPRY,KPRY-TV,4
+ABC,Rapid City,South Dakota,KOTA,KOTA-TV,3
+ABC,Sioux Falls,South Dakota,KSFY,KSFY-TV,13
+ABC,Chattanooga,Tennessee,WTVC,WTVC,9
+ABC,Jackson,Tennessee,WBBJ,WBBJ-TV,7
+ABC,Johnson City,Tennessee,WJHL,WJHL-TV,11
+ABC,Knoxville,Tennessee,WATE,WATE-TV,6
+ABC,Memphis,Tennessee,WATN,WATN-TV,24
+ABC,Nashville,Tennessee,WKRN,WKRN-TV,2
+ABC,Abilene,Texas,KTXS,KTXS-TV,12
+ABC,Amarillo,Texas,KVII,KVII-TV,7
+ABC,Austin,Texas,KVUE,KVUE,24
+ABC,Beaumont–Port Arthur,Texas,KBMT,KBMT,12
+ABC,Bryan,Texas,KRHD,KRHD-CD,15
+ABC,Corpus Christi,Texas,KIII,KIII,3
+ABC,Dallas–Fort Worth,Texas,WFAA,WFAA,8
+ABC,El Paso,Texas,KVIA,KVIA-TV,7
+ABC,Harlingen,Texas,KRGV,KRGV-TV,5
+ABC,Houston,Texas,KTRK,KTRK-TV,13
+ABC,Laredo,Texas,KGNS,KGNS-TV,8
+ABC,Lubbock,Texas,KAMC,KAMC,28
+ABC,Midland–Odessa,Texas,KMID,KMID-TV,2
+ABC,San Angelo,Texas,KTXE,KTXE-LD,38
+ABC,San Antonio,Texas,KSAT,KSAT-TV,12
+ABC,Sherman,Texas,KTEN,KTEN,10
+ABC,Tyler,Texas,KLTV,KLTV,7
+ABC,Tyler,Texas,KTRE,KTRE,9
+ABC,Victoria,Texas,KAVU,KAVU-TV,25
+ABC,Waco,Texas,KXXV,KXXV,25
+ABC,Wichita Falls,Texas,KSWO,KSWO-TV,7
+ABC,Christiansted,U.S. Virgin Islands,WCVI,WCVI-TV,23
+ABC,Salt Lake City,Utah,KTVX,KTVX,4
+ABC,Burlington,Vermont,WVNY,WVNY,22
+ABC,Charlottesville,Virginia,WVAW,WVAW-LD,16
+ABC,Harrisonburg,Virginia,WHSV,WHSV-TV,3
+ABC,Norfolk,Virginia,WVEC,WVEC,13
+ABC,Richmond,Virginia,WRIC,WRIC-TV,8
+ABC,Roanoke,Virginia,WSET,WSET-TV,13
+ABC,Kennewick,Washington,KVEW,KVEW,42
+ABC,Seattle,Washington,KOMO,KOMO-TV,4
+ABC,Spokane,Washington,KXLY,KXLY-TV,1976
+ABC,Yakima,Washington,KAPP,KAPP,35
+ABC,Bluefield,West Virginia,WOAY,WOAY-TV,4
+ABC,Clarksburg,West Virginia,WBOY,WBOY-TV,12
+ABC,Huntington–Charleston,West Virginia,WCHS,WCHS-TV,8
+ABC,Wheeling,West Virginia,WTRF,WTRF-TV,7
+ABC,Eau Claire,Wisconsin,WQOW,WQOW,18
+ABC,Green Bay,Wisconsin,WBAY,WBAY-TV,2
+ABC,La Crosse,Wisconsin,WXOW,WXOW,19
+ABC,Madison,Wisconsin,WKOW,WKOW,27
+ABC,Milwaukee,Wisconsin,WISN,WISN-TV,12
+ABC,Wausau,Wisconsin,WMOW,WMOW,4
+ABC,Wausau,Wisconsin,WAOW,WAOW,9
+ABC,Casper,Wyoming,KTWO,KTWO-TV,2
+ABC,Cheyenne,Wyoming,KKTQ,KKTQ-LD,16
+ABC,Cheyenne,Wyoming,KLWY,KLWY,27
+ABC,Sheridan,Wyoming,KSGW,KSGW-TV,12
+CBS,Birmingham,Alabama,WVTM,WVTM,13
+CBS,Dothan,Alabama,WTVY,WTVY,4
+CBS,Huntsville,Alabama,WHNT,WHNT-TV,19
+CBS,Mobile,Alabama,WKRG,WKRG-TV,5
+CBS,Montgomery,Alabama,WAKA,WAKA,8
+CBS,Anchorage,Alaska,KYES,KYES-LD,5
+CBS,Anchorage,Alaska,KTUU,KTUU-TV,5
+CBS,Fairbanks,Alaska,KXDF,KXDF-CD,13
+CBS,Juneau,Alaska,KYEX,KYEX-LD,5
+CBS,Sitka–Ketchikan,Alaska,KUBD,KUBD,2000
+CBS,Sitka–Ketchikan,Alaska,KSCT,KSCT-LD,
+CBS,Pago Pago,American Samoa,KVZK,KVZK-TV,8
+CBS,Phoenix,Arizona,KPHO,KPHO-TV,5
+CBS,Tucson,Arizona,KOLD,KOLD-TV,13
+CBS,Yuma,Arizona,KYMA,KYMA-DT,13
+CBS,Fort Smith,Arkansas,KFSM,KFSM-TV,5
+CBS,Jonesboro,Arkansas,KJNB,KJNB-CD,39
+CBS,Little Rock,Arkansas,KTHV,KTHV,11
+CBS,Bakersfield,California,KBAK,KBAK-TV,29
+CBS,Chico–Redding,California,KHSL,KHSL-TV,12
+CBS,Eureka,California,KVIQ,KVIQ-LD,14
+CBS,Fresno,California,KGPE,KGPE,47
+CBS,Los Angeles,California,KCBS,KCBS-TV,2
+CBS,Monterey,California,KION,KION-TV,46
+CBS,Palm Springs,California,KPSP,KPSP-CD,38
+CBS,Sacramento,California,KOVR,KOVR,13
+CBS,San Diego,California,KFMB,KFMB-TV,8
+CBS,San Francisco,California,KPIX,KPIX-TV,5
+CBS,San Luis Obispo,California,KEYT,KEYT-TV,3
+CBS,Colorado Springs,Colorado,KKTV,KKTV,11
+CBS,Denver,Colorado,KCNC,KCNC-TV,4
+CBS,Durango,Colorado,KREZ,KREZ-TV,6
+CBS,Grand Junction,Colorado,KREX,KREX-TV,5
+CBS,Montrose,Colorado,KREY,KREY-TV,10
+CBS,Hartford–New Haven,Connecticut,WFSB,WFSB,3
+CBS,Washington,District of Columbia,WUSA,WUSA,9
+CBS,Fort Myers,Florida,WINK,WINK-TV,11
+CBS,Gainesville,Florida,WGFL,WGFL,28
+CBS,Jacksonville,Florida,WJAX,WJAX-TV,47
+CBS,Miami–Fort Lauderdale,Florida,WFOR,WFOR-TV,4
+CBS,Orlando,Florida,WKMG,WKMG-TV,6
+CBS,Panama City,Florida,WECP,WECP-LD,21
+CBS,Tallahassee,Florida,WCTV,WCTV,6
+CBS,Tampa,Florida,WTSP,WTSP,10
+CBS,West Palm Beach,Florida,WPEC,WPEC,12
+CBS,Albany,Georgia,WSWG,WSWG,44
+CBS,Atlanta,Georgia,WUPA,WUPA,69
+CBS,Augusta,Georgia,WRDW,WRDW-TV,12
+CBS,Columbus,Georgia,WRBL,WRBL,3
+CBS,Macon,Georgia,WMAZ,WMAZ-TV,13
+CBS,Savannah,Georgia,WTOC,WTOC-TV,11
+CBS,Hagåtña,Guam,KUAM,KUAM-TV,8
+CBS,Hilo,Hawaii,KSIX,KSIX-TV,13
+CBS,Honolulu,Hawaii,KGMB,KGMB,5
+CBS,Wailuku,Hawaii,KOGG,KOGG,13
+CBS,Boise,Idaho,KBOI,KBOI-TV,2
+CBS,Idaho Falls,Idaho,KIFI,KIFI-TV,8
+CBS,Lewiston,Idaho,KLEW,KLEW-TV,3
+CBS,Twin Falls,Idaho,KMVT,KMVT,11
+CBS,Champaign–Springfield,Illinois,WCIA,WCIA,3
+CBS,Chicago,Illinois,WBBM,WBBM-TV,2
+CBS,Peoria,Illinois,WMBD,WMBD-TV,31
+CBS,Quincy,Illinois,KHQA,KHQA-TV,7
+CBS,Rockford,Illinois,WIFR,WIFR-LD,23
+CBS,Evansville,Indiana,WEVV,WEVV-TV,44
+CBS,Fort Wayne,Indiana,WANE,WANE-TV,15
+CBS,Indianapolis,Indiana,WTTV,WTTV,4
+CBS,Indianapolis,Indiana,WTTK,WTTK,29
+CBS,Lafayette,Indiana,WLFI,WLFI-TV,18
+CBS,South Bend,Indiana,WSBT,WSBT-TV,22
+CBS,Terre Haute,Indiana,WTHI,WTHI-TV,10
+CBS,Cedar Rapids,Iowa,KGAN,KGAN-TV,2
+CBS,Davenport (Quad Cities),Iowa,WHBF,WHBF-TV,4
+CBS,Des Moines,Iowa,KCCI,KCCI,8
+CBS,Ottumwa,Iowa,KTVO,KTVO,3
+CBS,Sioux City,Iowa,KPTH,KPTH,44
+CBS,Garden City,Kansas,KBSD,KBSD-DT,6
+CBS,Goodland,Kansas,KBSL,KBSL-DT,10
+CBS,Hays,Kansas,KBSH,KBSH-DT,7
+CBS,Topeka,Kansas,WIBW,WIBW-TV,13
+CBS,Wichita,Kansas,KWCH,KWCH-DT,12
+CBS,Bowling Green,Kentucky,WNKY,WNKY,40
+CBS,Hazard,Kentucky,WYMT,WYMT-TV,57
+CBS,Lexington,Kentucky,WKYT,WKYT-TV,27
+CBS,Louisville,Kentucky,WLKY,WLKY,32
+CBS,Paducah,Kentucky,KFVS,KFVS-TV,12
+CBS,Alexandria,Louisiana,KALB,KALB-TV,5
+CBS,Baton Rouge,Louisiana,WAFB,WAFB,9
+CBS,Lafayette,Louisiana,KLFY,KLFY-TV,10
+CBS,Lake Charles,Louisiana,KSWL,KSWL-LD,17
+CBS,Monroe,Louisiana,KNOE,KNOE-TV,8
+CBS,New Orleans,Louisiana,WWL,WWL-TV,4
+CBS,Shreveport,Louisiana,KSLA,KSLA,12
+CBS,Bangor,Maine,WABI,WABI-TV,5
+CBS,Portland,Maine,WGME,WGME-TV,13
+CBS,Presque Isle,Maine,WAGM,WAGM-TV,8
+CBS,Baltimore,Maryland,WJZ,WJZ-TV,13
+CBS,Salisbury,Maryland,WBOC,WBOC-TV,16
+CBS,Boston,Massachusetts,WBZ,WBZ-TV,4
+CBS,Springfield,Massachusetts,WSHM,WSHM-LD,33
+CBS,Alpena,Michigan,WBKB,WBKB-TV,11
+CBS,Detroit,Michigan,WWJ,WWJ-TV,62
+CBS,Flint,Michigan,WNEM,WNEM-TV,5
+CBS,Grand Rapids,Michigan,WWMT,WWMT,3
+CBS,Lansing,Michigan,WLNS,WLNS-TV,6
+CBS,Marquette,Michigan,WZMQ,WZMQ,19
+CBS,Sault Ste. Marie,Michigan,WWUP,WWUP-TV,10
+CBS,Traverse City,Michigan,WWTV,WWTV,9
+CBS,Duluth,Minnesota,KBJR,KBJR-TV,6
+CBS,Hibbing,Minnesota,KRII,KRII,11
+CBS,Mankato,Minnesota,KEYC,KEYC-TV,12
+CBS,Minneapolis–Saint Paul,Minnesota,WCCO,WCCO-TV,4
+CBS,Rochester,Minnesota,KIMT,KIMT,3
+CBS,Walker,Minnesota,KCCW,KCCW-TV,12
+CBS,Biloxi,Mississippi,WLOX,WLOX,13
+CBS,Greenwood,Mississippi,WXVT,WXVT-LD,17
+CBS,Hattiesburg,Mississippi,WHLT,WHLT,22
+CBS,Jackson,Mississippi,WAPT,WAPT,16
+CBS,Meridian,Mississippi,WMDN,WMDN,24
+CBS,Tupelo,Mississippi,WCBI,WCBI-TV,4
+CBS,Jefferson City,Missouri,KRCG,KRCG,13
+CBS,Joplin,Missouri,KOAM,KOAM-TV,7
+CBS,Kansas City,Missouri,KCTV,KCTV,5
+CBS,Springfield,Missouri,KOLR,KOLR,10
+CBS,St. Joseph,Missouri,KCJO,KCJO-CD,30
+CBS,St. Louis,Missouri,KMOV,KMOV,4
+CBS,Billings,Montana,KTVQ,KTVQ,2
+CBS,Bozeman,Montana,KBZK,KBZK,7
+CBS,Butte,Montana,KXLF,KXLF-TV,4
+CBS,Great Falls,Montana,KRTV,KRTV,3
+CBS,Helena,Montana,KXLH,KXLH-LD,9
+CBS,Kalispell,Montana,KAJJ,KAJJ-CD,18
+CBS,Missoula,Montana,KPAX,KPAX-TV,8
+CBS,Grand Island,Nebraska,KGIN,KGIN,11
+CBS,Lincoln,Nebraska,KOLN,KOLN,10
+CBS,North Platte,Nebraska,KNPL,KNPL-LD,10
+CBS,Omaha,Nebraska,KMTV,KMTV-TV,3
+CBS,Scottsbluff,Nebraska,KSTF,KSTF,10
+CBS,Las Vegas,Nevada,KLAS,KLAS-TV,8
+CBS,Reno,Nevada,KTVN,KTVN,2
+CBS,Albuquerque,New Mexico,KOAT,KOAT,7
+CBS,Roswell,New Mexico,KBIM,KBIM-TV,10
+CBS,Albany,New York,WRGB,WRGB,6
+CBS,Binghamton,New York,WBNG,WBNG-TV,12
+CBS,Buffalo,New York,WIVB,WIVB-TV,4
+CBS,Elmira,New York,WENY,WENY-TV,36
+CBS,New York City,New York,WCBS,WCBS-TV,2
+CBS,Rochester,New York,WROC,WROC-TV,8
+CBS,Syracuse,New York,WKOF,WKOF,15
+CBS,Utica,New York,WKTV,WKTV,2
+CBS,Watertown,New York,WWNY,WWNY-TV,7
+CBS,Charlotte,North Carolina,WBTV,WBTV,3
+CBS,Greensboro,North Carolina,WFMY,WFMY-TV,2
+CBS,Greenville,North Carolina,WNCT,WNCT-TV,9
+CBS,Raleigh–Durham,North Carolina,WNCN,WNCN,17
+CBS,Wilmington,North Carolina,WWAY,WWAY,3
+CBS,Bismarck,North Dakota,KBMY,KBMY,17
+CBS,Fargo,North Dakota,KXJB,KXJB-LD,30
+CBS,Minot,North Dakota,KMCY,KMCY,14
+CBS,Cincinnati,Ohio,WKRC,WKRC-TV,12
+CBS,Cleveland,Ohio,WOIO,WOIO,19
+CBS,Columbus,Ohio,WBNS,WBNS-TV,10
+CBS,Dayton,Ohio,WHIO,WHIO-TV,7
+CBS,Lima,Ohio,WOHL,WOHL-CD,35
+CBS,Toledo,Ohio,WTOL,WTOL,11
+CBS,Youngstown,Ohio,WKBN,WKBN-TV,27
+CBS,Oklahoma City,Oklahoma,KWTV,KWTV-DT,9
+CBS,Tulsa,Oklahoma,KOTV,KOTV-DT,6
+CBS,Bend,Oregon,KBNZ,KBNZ-LD,7
+CBS,Coos Bay,Oregon,KCBY,KCBY-TV,11
+CBS,Eugene,Oregon,KVAL,KVAL-TV,13
+CBS,Medford,Oregon,KTVL,KTVL,10
+CBS,Portland,Oregon,KOIN,KOIN,6
+CBS,Roseburg,Oregon,KPIC,KPIC,4
+CBS,Erie,Pennsylvania,WSEE,WSEE-TV,35
+CBS,Harrisburg,Pennsylvania,WHP,WHP-TV,21
+CBS,Johnstown,Pennsylvania,WTAJ,WTAJ-TV,10
+CBS,Philadelphia,Pennsylvania,KYW,KYW-TV,3
+CBS,Pittsburgh,Pennsylvania,KDKA,KDKA-TV,2
+CBS,Scranton,Pennsylvania,WYOU,WYOU,22
+CBS,Providence,Rhode Island,WPRI,WPRI-TV,12
+CBS,Charleston,South Carolina,WCSC,WCSC-TV,5
+CBS,Columbia,South Carolina,WLTX,WLTX,19
+CBS,Florence,South Carolina,WBTW,WBTW,13
+CBS,Greenville,South Carolina,WYFF,WYFF,4
+CBS,Florence,South Dakota,KDLO,KDLO-TV,3
+CBS,Pierre,South Dakota,KPLO,KPLO-TV,6
+CBS,Rapid City,South Dakota,KNBN,KNBN,21
+CBS,Sioux Falls,South Dakota,KELO,KELO-TV,11
+CBS,Chattanooga,Tennessee,WDEF,WDEF-TV,12
+CBS,Jackson,Tennessee,WBBJ,WBBJ-TV,7
+CBS,Johnson City,Tennessee,WJHL,WJHL-TV,11
+CBS,Knoxville,Tennessee,WVLT,WVLT-TV,8
+CBS,Memphis,Tennessee,WREG,WREG-TV,3
+CBS,Nashville,Tennessee,WTVF,WTVF,5
+CBS,Abilene,Texas,KTAB,KTAB-TV,32
+CBS,Amarillo,Texas,KFDA,KFDA-TV,10
+CBS,Austin,Texas,KEYE,KEYE-TV,42
+CBS,Beaumont–Port Arthur,Texas,KFDM,KFDM,6
+CBS,Bryan,Texas,KBTX,KBTX-TV,3
+CBS,Corpus Christi,Texas,KZTV,KZTV,10
+CBS,Dallas–Fort Worth,Texas,KTVT,KTVT,11
+CBS,El Paso,Texas,KDBC,KDBC-TV,4
+CBS,Harlingen,Texas,KVEO,KVEO-TV,23
+CBS,Houston,Texas,KHOU,KHOU,11
+CBS,Laredo,Texas,KYLX,KYLX-CD,13
+CBS,Lubbock,Texas,KLBK,KLBK-TV,13
+CBS,Midland–Odessa,Texas,KOSA,KOSA-TV,7
+CBS,San Angelo,Texas,KLST,KLST,8
+CBS,San Antonio,Texas,KENS,KENS,5
+CBS,Sherman,Texas,KXII,KXII,12
+CBS,Tyler,Texas,KYTX,KYTX,19
+CBS,Victoria,Texas,KXTS,KXTS-LD,41
+CBS,Waco,Texas,KWTX,KWTX-TV,10
+CBS,Wichita Falls,Texas,KAUZ,KAUZ-TV,6
+CBS,Christiansted,U.S. Virgin Islands,WCVI,WCVI-TV,23
+CBS,Salt Lake City,Utah,KUTV,KUTV,2
+CBS,Burlington,Vermont,WCAX,WCAX-TV,3
+CBS,Charlottesville,Virginia,WCAV,WCAV,19
+CBS,Harrisonburg,Virginia,WSVF,WSVF-CD,43
+CBS,Norfolk,Virginia,WTKR,WTKR,3
+CBS,Richmond,Virginia,WTVR,WTVR-TV,6
+CBS,Roanoke,Virginia,WDBJ,WDBJ,7
+CBS,Kennewick,Washington,KEPR,KEPR-TV,19
+CBS,Seattle,Washington,KIRO,KIRO-TV,7
+CBS,Spokane,Washington,KREM,KREM,2
+CBS,Yakima,Washington,KIMA,KIMA-TV,29
+CBS,Bluefield,West Virginia,WVNS,WVNS-TV,59
+CBS,Clarksburg,West Virginia,WDTV,WDTV,5
+CBS,Huntington–Charleston,West Virginia,WOWK,WOWK-TV,13
+CBS,Parkersburg,West Virginia,WIYE,WIYE-LD,26
+CBS,Wheeling,West Virginia,WTRF,WTRF-TV,7
+CBS,Eau Claire,Wisconsin,WKBT,WKBT-DT,8
+CBS,Green Bay,Wisconsin,WFRV,WFRV-TV,5
+CBS,Madison,Wisconsin,WISC,WISC-TV,3
+CBS,Milwaukee,Wisconsin,WDJT,WDJT-TV,58
+CBS,Wausau,Wisconsin,WSAW,WSAW-TV,7
+CBS,Casper,Wyoming,KGWC,KGWC-TV,14
+CBS,Cheyenne,Wyoming,KGWN,KGWN-TV,5
+CBS,Lander,Wyoming,KGWL,KGWL-TV,5
+CBS,Rock Springs,Wyoming,KGWR,KGWR-TV,13
+CW,Birmingham,Alabama,WIAT,WIAT,42
+CW,Dothan,Alabama,WRGX,WRGX-LD,23
+CW,Dothan,Alabama,WTVY,WTVY,4
+CW,Huntsville,Alabama,WHDF,WHDF,15
+CW,Mobile,Alabama,WFNA,WFNA,55
+CW,Montgomery,Alabama,WBMM,WBMM,22
+CW,Anchorage,Alaska,KYUR,KYUR,13
+CW,Fairbanks,Alaska,KATN,KATN,2
+CW,Juneau,Alaska,KJUD,KJUD,8
+CW,Phoenix,Arizona,KAZT,KAZT-TV,7
+CW,Phoenix,Arizona,KAZT,KAZT-CD,7
+CW,Tucson,Arizona,KTTU,KTTU-TV,18
+CW,Yuma,Arizona,KECY,KECY-TV,9
+CW,Fayetteville,Arkansas,KHOG,KHOG,29
+CW,Fort Smith,Arkansas,KHBS,KHBS,40
+CW,Jonesboro,Arkansas,KAIT,KAIT,8
+CW,Little Rock,Arkansas,KASN,KASN,38
+CW,Bakersfield,California,KGET,KGET-TV,17
+CW,Chico–Redding,California,KHSL,KHSL-TV,12
+CW,Eureka,California,KECA,KECA-LD,29
+CW,Fresno,California,KFRE,KFRE-TV,59
+CW,Los Angeles,California,KTLA,KTLA,5
+CW,Monterey,California,KCBA,KCBA,35
+CW,Palm Springs,California,KCWQ,KCWQ-LD,2
+CW,Palm Springs,California,KESQ,KESQ-TV,2
+CW,Sacramento,California,KQCA,KQCA,58
+CW,San Diego,California,KUSI,KUSI-TV,51
+CW,San Francisco,California,KRON,KRON-TV,4
+CW,San Luis Obispo,California,KCOY,KCOY-TV,12
+CW,Colorado Springs,Colorado,KXRM,KXRM-TV,21
+CW,Colorado Springs,Colorado,KXTU,KXTU-LD,57
+CW,Denver,Colorado,KWGN,KWGN-TV,2
+CW,Grand Junction,Colorado,KREX,KREX-TV,5
+CW,Hartford–New Haven,Connecticut,WCCT,WCCT-TV,20
+CW,Washington,District of Columbia,WDCW,WDCW,50
+CW,Fort Myers,Florida,WXCW,WXCW,46
+CW,Gainesville,Florida,WCJB,WCJB-TV,20
+CW,Jacksonville,Florida,WCWJ,WCWJ,17
+CW,Miami–Fort Lauderdale,Florida,WBFS,WBFS-TV,33
+CW,Orlando,Florida,WKCF,WKCF,18
+CW,Panama City,Florida,WMBB,WMBB,13
+CW,Tallahassee,Florida,WTLF,WTLF,24
+CW,Tallahassee,Florida,WTLH,WTLH,49
+CW,Tampa,Florida,WTTA,WTTA,38
+CW,West Palm Beach,Florida,WTVX,WTVX,34
+CW,Albany,Georgia,WGCW,WGCW-LD,36
+CW,Albany,Georgia,WALB,WALB,10
+CW,Atlanta,Georgia,WPCH,WPCH-TV,17
+CW,Augusta,Georgia,WJBF,WJBF,6
+CW,Columbus,Georgia,WLTZ,WLTZ,38
+CW,Macon,Georgia,WMAZ,WMAZ-TV,13
+CW,Savannah,Georgia,WSAV,WSAV-TV,3
+CW,Hagåtña,Guam,KTKB,KTKB-LD,26
+CW,Hilo,Hawaii,KHAW,KHAW-TV,11
+CW,Honolulu,Hawaii,KHON,KHON-TV,2
+CW,Wailuku,Hawaii,KAII,KAII-TV,7
+CW,Boise,Idaho,KYUU,KYUU-LD,35
+CW,Boise,Idaho,KBOI,KBOI-TV,2
+CW,Idaho Falls,Idaho,KIFI,KIFI-TV,8
+CW,Twin Falls,Idaho,KTFT,KTFT-LD,7
+CW,Champaign–Springfield,Illinois,WBUI,WBUI,23
+CW,Chicago,Illinois,WGN,WGN-TV,9
+CW,Peoria,Illinois,WEEK,WEEK-TV,25
+CW,Quincy,Illinois,WGEM,WGEM-TV,10
+CW,Rockford,Illinois,WSLN,WSLN,19
+CW,Evansville,Indiana,WTVW,WTVW,7
+CW,Fort Wayne,Indiana,WISE,WISE-TV,33
+CW,Indianapolis,Indiana,WISH,WISH-TV,8
+CW,Lafayette,Indiana,WLFI,WLFI-TV,18
+CW,South Bend,Indiana,WCWW,WCWW-LD,25
+CW,Terre Haute,Indiana,WTWO,WTWO,2
+CW,Cedar Rapids,Iowa,KCRG,KCRG-TV,9
+CW,Davenport,Iowa,KGCW,KGCW,26
+CW,Des Moines,Iowa,KCWI,KCWI-TV,23
+CW,Ottumwa,Iowa,KYOU,KYOU-TV,15
+CW,Sioux City,Iowa,KTIV,KTIV,4
+CW,Topeka,Kansas,KTKA,KTKA-TV,49
+CW,Wichita,Kansas,KSCW,KSCW-DT,33
+CW,Bowling Green,Kentucky,WBKO,WBKO,13
+CW,Lexington,Kentucky,WKYT,WKYT-TV,27
+CW,Louisville,Kentucky,WBKI,WBKI,58
+CW,Paducah,Kentucky,KFVS,KFVS-TV,12
+CW,Alexandria,Louisiana,KALB,KALB-TV,5
+CW,Alexandria,Louisiana,KLGC,KLGC-LD,25
+CW,Baton Rouge,Louisiana,WBRL,WBRL-CD,21
+CW,Baton Rouge,Louisiana,WGMB,WGMB-TV,44
+CW,Lafayette,Louisiana,KLFY,KLFY-TV,10
+CW,Lake Charles,Louisiana,KPLC,KPLC,7
+CW,Monroe,Louisiana,KARD,KARD,14
+CW,New Orleans,Louisiana,WNOL,WNOL-TV,38
+CW,Shreveport,Louisiana,KPXJ,KPXJ,21
+CW,Bangor,Maine,WABI,WABI-TV,5
+CW,Portland,Maine,WPXT,WPXT,51
+CW,Presque Isle,Maine,WAGM,WAGM-TV,8
+CW,Baltimore,Maryland,WNUV,WNUV,54
+CW,Salisbury,Maryland,WMDT,WMDT,47
+CW,Boston,Massachusetts,WLVI,WLVI,56
+CW,Springfield,Massachusetts,WWLP,WWLP,22
+CW,Springfield,Massachusetts,WFXQ,WFXQ-CD,28
+CW,Detroit,Michigan,WKBD,WKBD-TV,50
+CW,Flint,Michigan,WBSF,WBSF,46
+CW,Grand Rapids,Michigan,WOTV,WOTV,41
+CW,Lansing,Michigan,WLAJ,WLAJ,53
+CW,Marquette,Michigan,WBUP,WBUP,10
+CW,Marquette,Michigan,WJMN,WJMN-TV,3
+CW,Marquette,Michigan,WBKP,WBKP,5
+CW,Traverse City,Michigan,WFQX,WFQX-TV,32
+CW,Duluth,Minnesota,KDLH,KDLH,3
+CW,Mankato,Minnesota,KMNF,KMNF-CD,7
+CW,Minneapolis–Saint Paul,Minnesota,WUCW,WUCW,23
+CW,Rochester,Minnesota,KTTC,KTTC,10
+CW,Biloxi,Mississippi,WXXV,WXXV-TV,25
+CW,Hattiesburg,Mississippi,WHLT,WHLT,22
+CW,Jackson,Mississippi,WJTV,WJTV,12
+CW,Meridian,Mississippi,WTOK,WTOK-TV,11
+CW,Tupelo,Mississippi,WLOV,WLOV-TV,27
+CW,Jefferson City,Missouri,KOMU,KOMU-TV,8
+CW,Joplin,Missouri,KFJX,KFJX,14
+CW,Kansas City,Missouri,KCWE,KCWE,29
+CW,Springfield,Missouri,KYCW,KYCW-LD,24
+CW,Springfield,Missouri,KSPR,KSPR-LD,33
+CW,St. Joseph,Missouri,KNPG,KNPG-CD,21
+CW,St. Louis,Missouri,KPLR,KPLR-TV,11
+CW,Billings,Montana,KSVI,KSVI,6
+CW,Grand Island,Nebraska,KNHL,KNHL,5
+CW,Lincoln,Nebraska,KNPL,KNPL-LD,10
+CW,Lincoln,Nebraska,KCWH,KCWH-LD,18
+CW,North Platte,Nebraska,KIIT,KIIT-CD,11
+CW,Omaha,Nebraska,KPTM,KPTM,42
+CW,Scottsbluff,Nebraska,KSTF,KSTF,10
+CW,Las Vegas,Nevada,KVCW,KVCW,33
+CW,Reno,Nevada,KOLO,KOLO-TV,8
+CW,Albuquerque,New Mexico,KWBQ,KWBQ,19
+CW,Roswell,New Mexico,KRWB,KRWB-TV,21
+CW,Albany,New York,WCWN,WCWN,45
+CW,Binghamton,New York,WBNG,WBNG-TV,12
+CW,Buffalo,New York,WNLO,WNLO,23
+CW,Elmira,New York,WETM,WETM-TV,18
+CW,New York City,New York,WPIX,WPIX,11
+CW,Rochester,New York,WHAM,WHAM-TV,13
+CW,Syracuse,New York,WSTM,WSTM-TV,3
+CW,Utica,New York,WFXV,WFXV,33
+CW,Watertown,New York,WWTI,WWTI,50
+CW,Charlotte,North Carolina,WMYT,WMYT-TV,55
+CW,Greensboro,North Carolina,WCWG,WCWG,20
+CW,Greenville,North Carolina,WNCT,WNCT-TV,9
+CW,Raleigh–Durham,North Carolina,WLFL,WLFL,22
+CW,Wilmington,North Carolina,WWAY,WWAY,3
+CW,Bismarck,North Dakota,KXMB,KXMB-TV,12
+CW,Dickinson,North Dakota,KXMA,KXMA-TV,2
+CW,Fargo,North Dakota,KXJB,KXJB-LD,30
+CW,Minot,North Dakota,KXMC,KXMC-TV,13
+CW,Williston,North Dakota,KXMD,KXMD-TV,11
+CW,Cincinnati,Ohio,WKRC,WKRC-TV,12
+CW,Cleveland,Ohio,WBNX,WBNX-TV,55
+CW,Columbus,Ohio,WWHO,WWHO,53
+CW,Dayton,Ohio,WBDT,WBDT,26
+CW,Toledo,Ohio,WTVG,WTVG,13
+CW,Youngstown,Ohio,WFMJ,WFMJ-TV,21
+CW,Oklahoma City,Oklahoma,KAUT,KAUT-TV,43
+CW,Tulsa,Oklahoma,KQCW,KQCW-DT,19
+CW,Bend,Oregon,KTVZ,KTVZ,21
+CW,Coos Bay,Oregon,KMCB,KMCB,23
+CW,Eugene,Oregon,KMTR,KMTR,16
+CW,Medford,Oregon,KTVL,KTVL,10
+CW,Portland,Oregon,KRCW,KRCW-TV,32
+CW,Roseburg,Oregon,KTCW,KTCW,46
+CW,Erie,Pennsylvania,WJET,WJET-TV,24
+CW,Harrisburg,Pennsylvania,WHP,WHP-TV,21
+CW,Johnstown,Pennsylvania,WJAC,WJAC-TV,6
+CW,Philadelphia,Pennsylvania,WPHL,WPHL-TV,17
+CW,Pittsburgh,Pennsylvania,WPNT,WPNT,22
+CW,Scranton,Pennsylvania,WSWB,WSWB,38
+CW,Scranton,Pennsylvania,WOLF,WOLF-TV,56
+CW,Scranton,Pennsylvania,WQMY,WQMY,53
+CW,Providence,Rhode Island,WNAC,WNAC-TV,64
+CW,Charleston,South Carolina,WCBD,WCBD-TV,2
+CW,Columbia,South Carolina,WIS,WIS,10
+CW,Florence,South Carolina,WPDE,WPDE-TV,15
+CW,Spartanburg,South Carolina,WSPA,WSPA-TV,7
+CW,Florence,South Dakota,KDLO,KDLO-TV,3
+CW,Pierre,South Dakota,KPLO,KPLO-TV,6
+CW,Rapid City,South Dakota,KCLO,KCLO-TV,15
+CW,Sioux Falls,South Dakota,KELO,KELO-TV,11
+CW,Chattanooga,Tennessee,WFLI,WFLI-TV,53
+CW,Jackson,Tennessee,WNBJ,WNBJ-LD,39
+CW,Johnson City,Tennessee,WCYB,WCYB-TV,5
+CW,Knoxville,Tennessee,WBXX,WBXX-TV,20
+CW,Memphis,Tennessee,WLMT,WLMT,30
+CW,Nashville,Tennessee,WZTV,WZTV,17
+CW,Abilene,Texas,KTXS,KTXS-TV,12
+CW,Amarillo,Texas,KVII,KVII-TV,7
+CW,Austin,Texas,KNVA,KNVA,54
+CW,Beaumont–Port Arthur,Texas,KFDM,KFDM,6
+CW,Bryan,Texas,KBTX,KBTX-TV,3
+CW,Corpus Christi,Texas,KSCC,KSCC,38
+CW,Dallas–Fort Worth,Texas,KDAF,KDAF,33
+CW,El Paso,Texas,KVIA,KVIA-TV,7
+CW,Harlingen,Texas,KGBT,KGBT-TV,4
+CW,Houston,Texas,KIAH,KIAH,39
+CW,Laredo,Texas,KYLX,KYLX-CD,13
+CW,Lubbock,Texas,KLCW,KLCW-TV,22
+CW,Midland–Odessa,Texas,KCWO,KCWO-TV,4
+CW,Midland–Odessa,Texas,KOSA,KOSA-TV,7
+CW,San Angelo,Texas,KTXE,KTXE-LD,38
+CW,San Antonio,Texas,WOAI,WOAI-TV,4
+CW,Sherman,Texas,KTEN,KTEN,10
+CW,Tyler,Texas,KYTX,KYTX,19
+CW,Victoria,Texas,KVCT,KVCT,19
+CW,Waco,Texas,KNCT,KNCT,46
+CW,Wichita Falls,Texas,KFDX,KFDX-TV,3
+CW,Salt Lake City,Utah,KUCW,KUCW,30
+CW,Burlington,Vermont,WNNE,WNNE,31
+CW,Charlottesville,Virginia,WVIR,WVIR-TV,29
+CW,Charlottesville,Virginia,WVIR,WVIR-CD,29
+CW,Harrisonburg,Virginia,WSVW,WSVW-LD,30
+CW,Norfolk,Virginia,WVBT,WVBT,43
+CW,Richmond,Virginia,WUPV,WUPV,65
+CW,Roanoke,Virginia,WWCW,WWCW,21
+CW,Roanoke,Virginia,WFXR,WFXR,27
+CW,Seattle,Washington,KUNS,KUNS-TV,51
+CW,Spokane,Washington,KSKN,KSKN,22
+CW,Yakima,Washington,KIMA,KIMA-TV,29
+CW,Yakima,Washington,KEPR,KEPR-TV,19
+CW,Bluefield,West Virginia,WVVA,WVVA,6
+CW,Clarksburg,West Virginia,WVFX,WVFX,10
+CW,Huntington–Charleston,West Virginia,WQCW,WQCW,30
+CW,Parkersburg,West Virginia,WOVA,WOVA-CD,22
+CW,Eau Claire,Wisconsin,WECX,WECX-LD,14
+CW,Eau Claire,Wisconsin,WEAU,WEAU,14
+CW,Green Bay,Wisconsin,WCWF,WCWF,14
+CW,Madison,Wisconsin,WMTV,WMTV,15
+CW,Milwaukee,Wisconsin,WVTV,WVTV,18
+CW,Wausau,Wisconsin,WYOW,WYOW,34
+CW,Wausau,Wisconsin,WSAW,WSAW-TV,7
+CW,Casper,Wyoming,KCWY,KCWY-DT,13
+CW,Cheyenne,Wyoming,KGWN,KGWN-TV,5
+FOX,Birmingham,Alabama,WBRC,WBRC,6
+FOX,Dothan,Alabama,WDFX,WDFX-TV,34
+FOX,Huntsville,Alabama,WZDX,WZDX,54
+FOX,Mobile,Alabama,WALA,WALA-TV,10
+FOX,Montgomery,Alabama,WCOV,WCOV-TV,20
+FOX,Anchorage,Alaska,KTBY,KTBY,4
+FOX,Fairbanks,Alaska,KATN,KATN,2
+FOX,Juneau,Alaska,KJUD,KJUD,8
+FOX,Phoenix,Arizona,KSAZ,KSAZ-TV,10
+FOX,Tucson,Arizona,KMSB,KMSB,11
+FOX,Yuma,Arizona,KECY,KECY-TV,9
+FOX,Fayetteville,Arkansas,KNWA,KNWA-TV,51
+FOX,Fort Smith,Arkansas,KFTA,KFTA-TV,24
+FOX,Jonesboro,Arkansas,KJNB,KJNB-CD,39
+FOX,Little Rock,Arkansas,KLRT,KLRT-TV,16
+FOX,Bakersfield,California,KBFX,KBFX-CD,58
+FOX,Bakersfield,California,KBAK,KBAK-TV,58
+FOX,Chico–Redding,California,KRCR,KRCR-TV,7
+FOX,Eureka,California,KAEF,KAEF-TV,23
+FOX,Fresno,California,KMPH,KMPH-TV,26
+FOX,Los Angeles,California,KTTV,KTTV,11
+FOX,Monterey,California,KION,KION-TV,46
+FOX,Palm Springs,California,KDFX,KDFX-CD,33
+FOX,Palm Springs,California,KESQ,KESQ-TV,42
+FOX,Sacramento,California,KTXL,KTXL,40
+FOX,San Diego,California,KSWB,KSWB-TV,69
+FOX,San Francisco,California,KTVU,KTVU,2
+FOX,San Luis Obispo,California,KKFX,KKFX-CD,24
+FOX,San Luis Obispo,California,KCOY,KCOY-TV,12
+FOX,Colorado Springs,Colorado,KXRM,KXRM-TV,21
+FOX,Denver,Colorado,KDVR,KDVR,31
+FOX,Durango,Colorado,KREZ,KREZ-TV,6
+FOX,Fort Collins,Colorado,KFCT,KFCT,22
+FOX,Grand Junction,Colorado,KFQX,KFQX,4
+FOX,Hartford–New Haven,Connecticut,WTIC,WTIC-TV,61
+FOX,Washington,District of Columbia,WTTG,WTTG,5
+FOX,Fort Myers,Florida,WFTX,WFTX-TV,36
+FOX,Gainesville,Florida,WOGX,WOGX,51
+FOX,Jacksonville,Florida,WFOX,WFOX-TV,30
+FOX,Miami–Fort Lauderdale,Florida,WSVN,WSVN,7
+FOX,Orlando,Florida,WOFL,WOFL,35
+FOX,Panama City,Florida,WPGX,WPGX,28
+FOX,Tallahassee,Florida,WTWC,WTWC-TV,40
+FOX,Tampa,Florida,WTVT,WTVT,13
+FOX,West Palm Beach,Florida,WFLX,WFLX,29
+FOX,Albany,Georgia,WFXL,WFXL,31
+FOX,Atlanta,Georgia,WAGA,WAGA-TV,5
+FOX,Augusta,Georgia,WFXG,WFXG,54
+FOX,Columbus,Georgia,WXTX,WXTX,54
+FOX,Macon,Georgia,WGXA,WGXA,24
+FOX,Savannah,Georgia,WTGS,WTGS,28
+FOX,Dededo,Guam,KEQI,KEQI-LD,22
+FOX,Tamuning,Guam,KTGM,KTGM,14
+FOX,Hilo,Hawaii,KHAW,KHAW-TV,11
+FOX,Honolulu,Hawaii,KHON,KHON-TV,2
+FOX,Wailuku,Hawaii,KAII,KAII-TV,7
+FOX,Boise,Idaho,KNIN,KNIN-TV,9
+FOX,Idaho Falls,Idaho,KIDK,KIDK,3
+FOX,Idaho Falls,Idaho,KXPI,KXPI-LD,3
+FOX,Twin Falls,Idaho,KMVT,KMVT,11
+FOX,Twin Falls,Idaho,KSVT,KSVT-CD,43
+FOX,Champaign–Springfield,Illinois,WCCU,WCCU,27
+FOX,Champaign–Springfield,Illinois,WRSP,WRSP-TV,55
+FOX,Chicago,Illinois,WFLD,WFLD,32
+FOX,Peoria,Illinois,WYZZ,WYZZ-TV,43
+FOX,Quincy,Illinois,WGEM,WGEM-TV,10
+FOX,Rockford,Illinois,WQRF,WQRF-TV,39
+FOX,Evansville,Indiana,WEVV,WEVV-TV,44
+FOX,Fort Wayne,Indiana,WFFT,WFFT-TV,55
+FOX,Indianapolis,Indiana,WXIN,WXIN,59
+FOX,Lafayette,Indiana,WPBI,WPBI-CD,16
+FOX,South Bend,Indiana,WSBT,WSBT-TV,22
+FOX,Terre Haute,Indiana,WTHI,WTHI-TV,10
+FOX,Cedar Rapids,Iowa,KGAN,KGAN,2
+FOX,Davenport,Iowa,KLJB,KLJB,18
+FOX,Des Moines,Iowa,KDSM,KDSM-TV,17
+FOX,Ottumwa,Iowa,KYOU,KYOU-TV,15
+FOX,Sioux City,Iowa,KPTH,KPTH,44
+FOX,Garden City,Kansas,KAAS,KAAS-TV,17
+FOX,Garden City,Kansas,KSAS,KSAS-LP,17
+FOX,Hays,Kansas,KOCW,KOCW,14
+FOX,Topeka,Kansas,KSNT,KSNT,27
+FOX,Topeka,Kansas,KTMJ,KTMJ-CD,43
+FOX,Wichita,Kansas,KSAS,KSAS-TV,24
+FOX,Bowling Green,Kentucky,WBKO,WBKO,13
+FOX,Lexington,Kentucky,WDKY,WDKY-TV,56
+FOX,Louisville,Kentucky,WDRB,WDRB,41
+FOX,Paducah,Kentucky,KBSI,KBSI,23
+FOX,Alexandria,Louisiana,WNTZ,WNTZ-TV,48
+FOX,Baton Rouge,Louisiana,WGMB,WGMB-TV,44
+FOX,Lafayette,Louisiana,KADN,KADN-TV,15
+FOX,Lake Charles,Louisiana,KVHP,KVHP,29
+FOX,Monroe,Louisiana,KARD,KARD,14
+FOX,New Orleans,Louisiana,WVUE,WVUE-DT,8
+FOX,Shreveport,Louisiana,KMSS,KMSS-TV,33
+FOX,Bangor,Maine,WFVX,WFVX-LD,22
+FOX,Bangor,Maine,WVII,WVII-TV,7
+FOX,Portland,Maine,WGME,WGME-TV,13
+FOX,Presque Isle,Maine,WAGM,WAGM-TV,8
+FOX,Baltimore,Maryland,WBFF,WBFF,45
+FOX,Salisbury,Maryland,WBOC,WBOC-TV,21
+FOX,Boston,Massachusetts,WFXT,WFXT,25
+FOX,Springfield,Massachusetts,WGGB,WGGB-TV,40
+FOX,Alpena,Michigan,WBKB,WBKB-TV,11
+FOX,Detroit,Michigan,WJBK,WJBK,2
+FOX,Flint,Michigan,WSMH,WSMH,66
+FOX,Grand Rapids,Michigan,WXMI,WXMI,17
+FOX,Lansing,Michigan,WSYM,WSYM-TV,47
+FOX,Marquette,Michigan,WLUC,WLUC-TV,6
+FOX,Sault Ste. Marie,Michigan,WFUP,WFUP,45
+FOX,Traverse City,Michigan,WFQX,WFQX-TV,32
+FOX,Bemidji,Minnesota,KFTC,KFTC,26
+FOX,Duluth,Minnesota,KQDS,KQDS-TV,21
+FOX,Mankato,Minnesota,KEYC,KEYC-TV,12
+FOX,Minneapolis–Saint Paul,Minnesota,KMSP,KMSP-TV,9
+FOX,Rochester,Minnesota,KXLT,KXLT-TV,47
+FOX,Biloxi,Mississippi,WXXV,WXXV-TV,25
+FOX,Greenwood,Mississippi,WABG,WABG-TV,6
+FOX,Hattiesburg,Mississippi,WHPM,WHPM-LD,23
+FOX,Jackson,Mississippi,WDBD,WDBD,40
+FOX,Meridian,Mississippi,WGBC,WGBC,30
+FOX,Tupelo,Mississippi,WCBI,WCBI-TV,4
+FOX,Jefferson City,Missouri,KQFX,KQFX-LD,22
+FOX,Joplin,Missouri,KFJX,KFJX,14
+FOX,Kansas City,Missouri,WDAF,WDAF-TV,4
+FOX,Springfield,Missouri,KRBK,KRBK,49
+FOX,St. Joseph,Missouri,KNPN,KNPN-CD,26
+FOX,St. Louis,Missouri,KTVI,KTVI,2
+FOX,Billings,Montana,KHMT,KHMT,4
+FOX,Bozeman,Montana,KWYB,KWYB-LD,28
+FOX,Butte,Montana,KWYB,KWYB,18
+FOX,Great Falls,Montana,KFBB,KFBB-TV,5
+FOX,Helena,Montana,KHBB,KHBB-LD,21
+FOX,Missoula,Montana,KTMF,KTMF,23
+FOX,Hayes Center,Nebraska,KWNB,KWNB-TV,6
+FOX,Lincoln,Nebraska,KFXL,KFXL-TV,51
+FOX,North Platte,Nebraska,KIIT,KIIT-CD,11
+FOX,North Platte,Nebraska,KNOP,KNOP-TV,2
+FOX,Omaha,Nebraska,KPTM,KPTM,42
+FOX,Las Vegas,Nevada,KVVU,KVVU-TV,5
+FOX,Reno,Nevada,KRXI,KRXI-TV,11
+FOX,Albuquerque,New Mexico,KRQE,KRQE,13
+FOX,Roswell,New Mexico,KBIM,KBIM-TV,10
+FOX,Albany,New York,WXXA,WXXA-TV,23
+FOX,Binghamton,New York,WICZ,WICZ-TV,40
+FOX,Buffalo,New York,WUTV,WUTV,29
+FOX,Elmira,New York,WYDC,WYDC,48
+FOX,New York City,New York,WNYW,WNYW,5
+FOX,Rochester,New York,WUHF,WUHF,31
+FOX,Syracuse,New York,WSYT,WSYT-TV,68
+FOX,Utica,New York,WFXV,WFXV,33
+FOX,Watertown,New York,WNYF,WNYF-CD,28
+FOX,Watertown,New York,WWNY,WWNY-TV,7
+FOX,Charlotte,North Carolina,WJZY,WJZY,46
+FOX,Greensboro,North Carolina,WGHP,WGHP,8
+FOX,New Bern,North Carolina,WCTI,WCTI-TV,12
+FOX,Raleigh–Durham,North Carolina,WRAZ,WRAZ,50
+FOX,Wilmington,North Carolina,WSFX,WSFX-TV,26
+FOX,Bismarck,North Dakota,KFYR,KFYR-TV,5
+FOX,Dickinson,North Dakota,KQCD,KQCD-TV,7
+FOX,Fargo,North Dakota,KJRR,KJRR,7
+FOX,Fargo,North Dakota,KVRR,KVRR,15
+FOX,Grand Forks,North Dakota,KBRR,KBRR,10
+FOX,Minot,North Dakota,KMOT,KMOT,10
+FOX,Pembina,North Dakota,KNRR,KNRR,12
+FOX,Williston,North Dakota,KUMV,KUMV-TV,8
+FOX,Cincinnati,Ohio,WXIX,WXIX-TV,19
+FOX,Cleveland,Ohio,WJW,WJW,8
+FOX,Columbus,Ohio,WSYX,WSYX,6
+FOX,Dayton,Ohio,WKEF,WKEF,22
+FOX,Lima,Ohio,WLIO,WLIO,8
+FOX,Toledo,Ohio,WUPW,WUPW,36
+FOX,Youngstown,Ohio,WYFX,WYFX-LD,62
+FOX,Youngstown,Ohio,WKBN,WKBN-TV,27
+FOX,Zanesville,Ohio,WHIZ,WHIZ-TV,18
+FOX,Bend,Oregon,KFXO,KFXO-CD,39
+FOX,Bend,Oregon,KTVZ,KTVZ,21
+FOX,Eugene,Oregon,KLSR,KLSR-TV,34
+FOX,Medford,Oregon,KMVU,KMVU-DT,26
+FOX,Portland,Oregon,KPTV,KPTV,12
+FOX,Oklahoma City,Oklahoma,KOKH,KOKH-TV,25
+FOX,Tulsa,Oklahoma,KTUL,KTUL,8
+FOX,Erie,Pennsylvania,WFXP,WFXP,66
+FOX,Harrisburg,Pennsylvania,WPMT,WPMT,43
+FOX,Johnstown,Pennsylvania,WATM,WATM-TV,23
+FOX,Johnstown,Pennsylvania,WWCP,WWCP-TV,8
+FOX,Philadelphia,Pennsylvania,WTXF,WTXF-TV,29
+FOX,Pittsburgh,Pennsylvania,WPGH,WPGH-TV,53
+FOX,Scranton,Pennsylvania,WOLF,WOLF-TV,56
+FOX,Aguadilla,Puerto Rico,WSJP,WSJP-LD,26
+FOX,Providence,Rhode Island,WNAC,WNAC-TV,64
+FOX,Charleston,South Carolina,WTAT,WTAT-TV,24
+FOX,Columbia,South Carolina,WACH,WACH,57
+FOX,Greenville,South Carolina,WHNS,WHNS,21
+FOX,Myrtle Beach,South Carolina,WFXB,WFXB,43
+FOX,Lead,South Dakota,KHSD,KHSD-TV,11
+FOX,Mitchell,South Dakota,KDLV,KDLV-TV,5
+FOX,Rapid City,South Dakota,KEVN,KEVN-LD,7
+FOX,Rapid City,South Dakota,KOTA,KOTA-TV,7
+FOX,Sioux Falls,South Dakota,KDLT,KDLT-TV,46
+FOX,Chattanooga,Tennessee,WTVC,WTVC,9
+FOX,Jackson,Tennessee,WJKT,WJKT,16
+FOX,Johnson City,Tennessee,WCYB,WCYB-TV,5
+FOX,Knoxville,Tennessee,WTNZ,WTNZ,43
+FOX,Memphis,Tennessee,WHBQ,WHBQ-TV,13
+FOX,Nashville,Tennessee,WZTV,WZTV,17
+FOX,Abilene,Texas,KXVA,KXVA,15
+FOX,Amarillo,Texas,KCIT,KCIT,14
+FOX,Austin,Texas,KTBC,KTBC,7
+FOX,Beaumont–Port Arthur,Texas,KFDM,KFDM,6
+FOX,Bryan,Texas,KYLE,KYLE-TV,28
+FOX,Corpus Christi,Texas,KSCC,KSCC,38
+FOX,Dallas–Fort Worth,Texas,KDFW,KDFW,4
+FOX,El Paso,Texas,KFOX,KFOX-TV,14
+FOX,Harlingen,Texas,KFXV,KFXV,60
+FOX,Harlingen,Texas,KMBH,KMBH-LD,67
+FOX,Harlingen,Texas,KXFX,KXFX-CD,20
+FOX,Houston,Texas,KRIV,KRIV,26
+FOX,Laredo,Texas,KXOF,KXOF-CD,31
+FOX,Lubbock,Texas,KJTV,KJTV-TV,34
+FOX,Midland–Odessa,Texas,KPEJ,KPEJ-TV,24
+FOX,San Angelo,Texas,KIDY,KIDY,6
+FOX,San Antonio,Texas,KABB,KABB,29
+FOX,Sherman,Texas,KXII,KXII,12
+FOX,Tyler,Texas,KFXK,KFXK-TV,51
+FOX,Victoria,Texas,KVCT,KVCT,19
+FOX,Waco,Texas,KWKT,KWKT-TV,44
+FOX,Wichita Falls,Texas,KJTL,KJTL,18
+FOX,Charlotte Amalie,U.S. Virgin Islands,WVXF,WVXF,17
+FOX,Salt Lake City,Utah,KSTU,KSTU,13
+FOX,Burlington,Vermont,WFFF,WFFF-TV,44
+FOX,Charlottesville,Virginia,WCAV,WCAV,27
+FOX,Harrisonburg,Virginia,WSVF,WSVF-CD,43
+FOX,Lynchburg,Virginia,WWCW,WWCW,21
+FOX,Norfolk,Virginia,WVBT,WVBT,43
+FOX,Richmond,Virginia,WRLH,WRLH-TV,35
+FOX,Roanoke,Virginia,WFXR,WFXR,27
+FOX,Pasco,Washington,KEPR,KEPR-TV,19
+FOX,Seattle,Washington,KCPQ,KCPQ,13
+FOX,Spokane,Washington,KAYU,KAYU-TV,28
+FOX,Yakima,Washington,KIMA,KIMA-TV,29
+FOX,Bluefield,West Virginia,WVNS,WVNS-TV,59
+FOX,Clarksburg,West Virginia,WVFX,WVFX,10
+FOX,Huntington–Charleston,West Virginia,WCHS,WCHS-TV,8
+FOX,Parkersburg,West Virginia,WOVA,WOVA-CD,22
+FOX,Wheeling,West Virginia,WTOV,WTOV-TV,9
+FOX,Eau Claire,Wisconsin,WEUX,WEUX,48
+FOX,Eau Claire,Wisconsin,WLAX,WLAX,25
+FOX,Green Bay,Wisconsin,WLUK,WLUK-TV,11
+FOX,Madison,Wisconsin,WMSN,WMSN-TV,47
+FOX,Milwaukee,Wisconsin,WITI,WITI,6
+FOX,Wausau,Wisconsin,WZAW,WZAW-LD,33
+FOX,Wausau,Wisconsin,WSAW,WSAW-TV,7
+FOX,Casper,Wyoming,KFNB,KFNB,20
+FOX,Cheyenne,Wyoming,KLWY,KLWY,27
+FOX,Rawlins,Wyoming,KFNR,KFNR,9
+FOX,Shoshoni,Wyoming,KFNE,KFNE,10
+NBC,Birmingham,Alabama,WVTM,WVTM-TV,13
+NBC,Dothan,Alabama,WRGX,WRGX-LD,23
+NBC,Huntsville,Alabama,WAFF,WAFF,48
+NBC,Montgomery,Alabama,WSFA,WSFA,12
+NBC,Anchorage,Alaska,KTUU,KTUU-TV,2
+NBC,Fairbanks,Alaska,KTVF,KTVF,11
+NBC,Juneau,Alaska,KATH,KATH-LD,5
+NBC,Sitka–Ketchikan,Alaska,KSCT,KSCT-LD,2
+NBC,Sitka–Ketchikan,Alaska,KUBD,KUBD,
+NBC,Pago Pago,American Samoa,KVZK,KVZK-TV,5
+NBC,Flagstaff,Arizona,KNAZ,KNAZ-TV,2
+NBC,Phoenix,Arizona,KPNX,KPNX,12
+NBC,Tucson,Arizona,KVOA,KVOA,4
+NBC,Yuma,Arizona,KYMA,KYMA-DT,11
+NBC,Fayetteville,Arkansas,KNWA,KNWA-TV,51
+NBC,Fort Smith,Arkansas,KFTA,KFTA-TV,24
+NBC,Jonesboro,Arkansas,KAIT,KAIT,8
+NBC,Little Rock,Arkansas,KARK,KARK-TV,4
+NBC,Bakersfield,California,KGET,KGET-TV,17
+NBC,Chico–Redding,California,KNVN,KNVN,24
+NBC,Eureka,California,KIEM,KIEM-TV,3
+NBC,Fresno,California,KSEE,KSEE,24
+NBC,Los Angeles,California,KNBC,KNBC,4
+NBC,Monterey,California,KSBW,KSBW-TV,8
+NBC,Palm Springs,California,KMIR,KMIR-TV,36
+NBC,Sacramento,California,KCRA,KCRA-TV,3
+NBC,San Diego,California,KNSD,KNSD,39
+NBC,San Francisco,California,KNTV,KNTV,11
+NBC,San Luis Obispo,California,KSBY,KSBY,6
+NBC,Colorado Springs,Colorado,KOAA,KOAA-TV,5
+NBC,Denver,Colorado,KUSA,KUSA-TV,9
+NBC,Grand Junction,Colorado,KKCO,KKCO,11
+NBC,Hartford–New Haven,Connecticut,WVIT,WVIT,30
+NBC,Washington,District of Columbia,WRC,WRC-TV,4
+NBC,Fort Myers,Florida,WBBH,WBBH-TV,20
+NBC,Gainesville,Florida,WGFL,WGFL,28
+NBC,Jacksonville,Florida,WTLV,WTLV,12
+NBC,Miami–Fort Lauderdale,Florida,WTVJ,WTVJ,6
+NBC,Orlando,Florida,WESH,WESH,2
+NBC,Panama City,Florida,WJHG,WJHG-TV,7
+NBC,Pensacola,Florida,WEAR,WEAR-TV,3
+NBC,Tallahassee,Florida,WTWC,WTWC-TV,40
+NBC,Tampa,Florida,WFLA,WFLA-TV,8
+NBC,West Palm Beach,Florida,WPTV,WPTV-TV,5
+NBC,Albany,Georgia,WALB,WALB-TV,10
+NBC,Atlanta,Georgia,WXIA,WXIA-TV,11
+NBC,Augusta,Georgia,WAGT,WAGT-CD,26
+NBC,Columbus,Georgia,WLTZ,WLTZ,38
+NBC,Macon,Georgia,WMGT,WMGT-TV,41
+NBC,Savannah,Georgia,WSAV,WSAV-TV,3
+NBC,Hagåtña,Guam,KUAM,KUAM-TV,8
+NBC,Hilo,Hawaii,KSIX,KSIX-TV,13
+NBC,Honolulu,Hawaii,KHNL,KHNL,
+NBC,Wailuku,Hawaii,KOGG,KOGG,
+NBC,Boise,Idaho,KTVB,KTVB,7
+NBC,Idaho Falls,Idaho,KPVI,KPVI-DT,6
+NBC,Twin Falls,Idaho,KTFT,KTFT-LD,7
+NBC,Champaign–Springfield,Illinois,WAND,WAND,17
+NBC,Chicago,Illinois,WMAQ,WMAQ-TV,5
+NBC,Peoria,Illinois,WEEK,WEEK-TV,25
+NBC,Quincy,Illinois,WGEM,WGEM-TV,10
+NBC,Rockford,Illinois,WREX,WREX,13
+NBC,Evansville,Indiana,WFIE,WFIE,14
+NBC,Fort Wayne,Indiana,WPTA,WPTA,21
+NBC,Indianapolis,Indiana,WTHR,WTHR,13
+NBC,Lafayette,Indiana,WPBI,WPBI-CD,16
+NBC,South Bend,Indiana,WNDU,WNDU-TV,16
+NBC,Terre Haute,Indiana,WTWO,WTWO,2
+NBC,Cedar Rapids,Iowa,KWWL,KWWL-TV,7
+NBC,Davenport,Iowa,KWQC,KWQC-TV,6
+NBC,Des Moines,Iowa,WHO,WHO-DT,13
+NBC,Ottumwa,Iowa,KYOU,KYOU-TV,15
+NBC,Sioux City,Iowa,KTIV,KTIV,4
+NBC,Garden City,Kansas,KSNG,KSNG,11
+NBC,Goodland,Kansas,KSNK,KSNK,8
+NBC,Hays,Kansas,KSNC,KSNC,2
+NBC,Salina,Kansas,KSNL,KSNL-LD,6
+NBC,Topeka,Kansas,KSNT,KSNT,27
+NBC,Wichita,Kansas,KSNW,KSNW,3
+NBC,Bowling Green,Kentucky,WNKY,WNKY,40
+NBC,Lexington,Kentucky,WLEX,WLEX-TV,18
+NBC,Louisville,Kentucky,WAVE,WAVE,3
+NBC,Paducah,Kentucky,WPSD,WPSD-TV,6
+NBC,Alexandria,Louisiana,KALB,KALB-TV,5
+NBC,Baton Rouge,Louisiana,WVLA,WVLA-TV,33
+NBC,Lafayette,Louisiana,KLAF,KLAF-LD,14
+NBC,Lake Charles,Louisiana,KPLC,KPLC,7
+NBC,Monroe,Louisiana,KTVE,KTVE,10
+NBC,New Orleans,Louisiana,WDSU,WDSU,6
+NBC,Shreveport,Louisiana,KTAL,KTAL-TV,6
+NBC,Bangor,Maine,WLBZ,WLBZ,2
+NBC,Portland,Maine,WCSH,WCSH-TV,6
+NBC,Presque Isle,Maine,WWPI,WWPI-LD,16
+NBC,Baltimore,Maryland,WBAL,WBAL-TV,11
+NBC,Salisbury,Maryland,WRDE,WRDE-LD,31
+NBC,Boston,Massachusetts,WBTS,WBTS-CD,15
+NBC,Springfield,Massachusetts,WWLP,WWLP,22
+NBC,Alpena,Michigan,WBKB,WBKB-TV,11
+NBC,Detroit,Michigan,WDIV,WDIV-TV,4
+NBC,Flint,Michigan,WSMH,WSMH,66
+NBC,Grand Rapids,Michigan,WOOD,WOOD-TV,8
+NBC,Lansing,Michigan,WILX,WILX-TV,10
+NBC,Marquette,Michigan,WLUC,WLUC-TV,6
+NBC,Sault Ste. Marie,Michigan,WGTQ,WGTQ,9
+NBC,Sault Ste. Marie,Michigan,WTOM,WTOM-TV,4
+NBC,Traverse City,Michigan,WGTU,WGTU,28
+NBC,Traverse City,Michigan,WPBN,WPBN-TV,7
+NBC,Duluth,Minnesota,KBJR,KBJR-TV,6
+NBC,Hibbing,Minnesota,KRII,KRII,11
+NBC,Mankato,Minnesota,KMNF,KMNF-LD,7
+NBC,Minneapolis–Saint Paul,Minnesota,KARE,KARE,11
+NBC,Rochester,Minnesota,KTTC,KTTC,10
+NBC,Biloxi,Mississippi,WXXV,WXXV-TV,25
+NBC,Greenwood,Mississippi,WNBD,WNBD-LD,33
+NBC,Hattiesburg,Mississippi,WDAM,WDAM-TV,7
+NBC,Jackson,Mississippi,WLBT,WLBT,3
+NBC,Meridian,Mississippi,WGBC,WGBC,30
+NBC,Tupelo,Mississippi,WTVA,WTVA,9
+NBC,Jefferson City,Missouri,KOMU,KOMU-TV,8
+NBC,Joplin,Missouri,KSNF,KSNF,16
+NBC,Kansas City,Missouri,KSHB,KSHB-TV,41
+NBC,Springfield,Missouri,KYTV,KYTV,3
+NBC,St. Joseph,Missouri,KNPG,KNPG-CD,21
+NBC,St. Louis,Missouri,KSDK,KSDK,5
+NBC,Billings,Montana,KULR,KULR-TV,8
+NBC,Bozeman,Montana,KDBZ,KDBZ-CD,29
+NBC,Butte,Montana,KTVM,KTVM-TV,6
+NBC,Great Falls,Montana,KTGF,KTGF-LD,50
+NBC,Helena,Montana,KTVH,KTVH-DT,12
+NBC,Kalispell,Montana,KCFW,KCFW-TV,9
+NBC,Missoula,Montana,KECI,KECI-TV,13
+NBC,Grand Island,Nebraska,KGIN,KGIN,11
+NBC,Lincoln,Nebraska,KSNB,KSNB-TV,4
+NBC,North Platte,Nebraska,KNOP,KNOP-TV,2
+NBC,Omaha,Nebraska,WOWT,WOWT,6
+NBC,Scottsbluff,Nebraska,KNEP,KNEP,4
+NBC,Las Vegas,Nevada,KSNV,KSNV,3
+NBC,Reno,Nevada,KRXI,KRXI-TV,11
+NBC,Albuquerque,New Mexico,KOB,KOB,4
+NBC,Farmington,New Mexico,KOBF,KOBF,12
+NBC,Roswell,New Mexico,KOBR,KOBR,8
+NBC,Albany,New York,WNYT,WNYT,13
+NBC,Binghamton,New York,WBGH,WBGH-CD,20
+NBC,Buffalo,New York,WGRZ,WGRZ,2
+NBC,Elmira,New York,WETM,WETM-TV,18
+NBC,New York City,New York,WNBC,WNBC,4
+NBC,Rochester,New York,WHEC,WHEC-TV,10
+NBC,Syracuse,New York,WSTM,WSTM-TV,3
+NBC,Utica,New York,WKTV,WKTV,2
+NBC,Watertown,New York,WVNC,WVNC-LD,45
+NBC,Charlotte,North Carolina,WCNC,WCNC-TV,36
+NBC,Greensboro,North Carolina,WXII,WXII-TV,12
+NBC,Greenville,North Carolina,WITN,WITN-TV,7
+NBC,Raleigh–Durham,North Carolina,WRAL,WRAL-TV,5
+NBC,Wilmington,North Carolina,WECT,WECT,6
+NBC,Bismarck,North Dakota,KFYR,KFYR-TV,5
+NBC,Dickinson,North Dakota,KQCD,KQCD-TV,7
+NBC,Fargo,North Dakota,KVLY,KVLY-TV,11
+NBC,Minot,North Dakota,KMOT,KMOT,10
+NBC,Williston,North Dakota,KUMV,KUMV-TV,8
+NBC,Cincinnati,Ohio,WLWT,WLWT,5
+NBC,Cleveland,Ohio,WKYC,WKYC,3
+NBC,Columbus,Ohio,WCMH,WCMH-TV,4
+NBC,Dayton,Ohio,WDTN,WDTN,2
+NBC,Lima,Ohio,WLIO,WLIO,8
+NBC,Toledo,Ohio,WNWO,WNWO-TV,24
+NBC,Youngstown,Ohio,WFMJ,WFMJ-TV,21
+NBC,Zanesville,Ohio,WHIZ,WHIZ-TV,18
+NBC,Oklahoma City,Oklahoma,KFOR,KFOR-TV,4
+NBC,Tulsa,Oklahoma,KJRH,KJRH-TV,2
+NBC,Bend,Oregon,KTVZ,KTVZ,21
+NBC,Coos Bay,Oregon,KMCB,KMCB,23
+NBC,Eugene,Oregon,KMTR,KMTR,16
+NBC,Klamath Falls,Oregon,KOTI,KOTI,2
+NBC,Medford,Oregon,KOBI,KOBI,5
+NBC,Portland,Oregon,KGW,KGW,8
+NBC,Roseburg,Oregon,KTCW,KTCW,46
+NBC,Erie,Pennsylvania,WICU,WICU-TV,12
+NBC,Harrisburg,Pennsylvania,WGAL,WGAL,8
+NBC,Johnstown,Pennsylvania,WJAC,WJAC-TV,6
+NBC,Philadelphia,Pennsylvania,WCAU,WCAU,10
+NBC,Pittsburgh,Pennsylvania,WPXI,WPXI,11
+NBC,Scranton,Pennsylvania,WBRE,WBRE-TV,28
+NBC,San Juan,Puerto Rico,WKAQ,WKAQ-TV,2
+NBC,Providence,Rhode Island,WJAR,WJAR,10
+NBC,Charleston,South Carolina,WCBD,WCBD-TV,2
+NBC,Columbia,South Carolina,WIS,WIS,10
+NBC,Greenville,South Carolina,WYFF,WYFF,4
+NBC,Myrtle Beach,South Carolina,WMBF,WMBF-TV,32
+NBC,Mitchell,South Dakota,KDLV,KDLV-TV,5
+NBC,Rapid City,South Dakota,KNBN,KNBN,21
+NBC,Sioux Falls,South Dakota,KDLT,KDLT-TV,46
+NBC,Chattanooga,Tennessee,WRCB,WRCB,3
+NBC,Jackson,Tennessee,WNBJ,WNBJ-LD,39
+NBC,Johnson City,Tennessee,WCYB,WCYB-TV,5
+NBC,Knoxville,Tennessee,WBIR,WBIR-TV,10
+NBC,Memphis,Tennessee,WMC,WMC-TV,5
+NBC,Nashville,Tennessee,WSMV,WSMV-TV,4
+NBC,Abilene,Texas,KRBC,KRBC-TV,9
+NBC,Amarillo,Texas,KAMR,KAMR-TV,4
+NBC,Austin,Texas,KXAN,KXAN-TV,36
+NBC,Beaumont–Port Arthur,Texas,KBMT,KBMT,12
+NBC,Bryan,Texas,KAGS,KAGS-LD,23
+NBC,Corpus Christi,Texas,KRIS,KRIS-TV,6
+NBC,El Paso,Texas,KTSM,KTSM-TV,9
+NBC,Fort Worth–Dallas,Texas,KXAS,KXAS-TV,5
+NBC,Harlingen,Texas,KVEO,KVEO-TV,23
+NBC,Houston,Texas,KPRC,KPRC-TV,2
+NBC,Laredo,Texas,KGNS,KGNS-TV,8
+NBC,Lubbock,Texas,KCBD,KCBD,11
+NBC,Midland–Odessa,Texas,KWES,KWES-TV,9
+NBC,San Angelo,Texas,KSAN,KSAN-TV,3
+NBC,San Antonio,Texas,WOAI,WOAI-TV,4
+NBC,Sherman,Texas,KTEN,KTEN,10
+NBC,Tyler,Texas,KETK,KETK-TV,56
+NBC,Victoria,Texas,KMOL,KMOL-LD,17
+NBC,Waco,Texas,KCEN,KCEN-TV,6
+NBC,Wichita Falls,Texas,KFDX,KFDX-TV,3
+NBC,Charlotte Amalie,U.S. Virgin Islands,WVGN,WVGN-LD,19
+NBC,Salt Lake City,Utah,KSL,KSL-TV,5
+NBC,Burlington,Vermont,WPTZ,WPTZ,5
+NBC,Charlottesville,Virginia,WVIR,WVIR-TV,29
+NBC,Charlottesville,Virginia,WVIR,WVIR-CD,29
+NBC,Harrisonburg,Virginia,WHSV,WHSV-TV,3
+NBC,Harrisonburg,Virginia,WSVW,WSVW-LD,30
+NBC,Norfolk,Virginia,WAVY,WAVY-TV,10
+NBC,Richmond,Virginia,WWBT,WWBT,12
+NBC,Roanoke,Virginia,WSLS,WSLS-TV,10
+NBC,Kennewick,Washington,KNDU,KNDU,25
+NBC,Seattle,Washington,KING,KING-TV,5
+NBC,Spokane,Washington,KHQ,KHQ-TV,6
+NBC,Yakima,Washington,KNDO,KNDO,23
+NBC,Bluefield,West Virginia,WVVA,WVVA,6
+NBC,Clarksburg,West Virginia,WBOY,WBOY-TV,12
+NBC,Huntington–Charleston,West Virginia,WSAZ,WSAZ-TV,3
+NBC,Parkersburg,West Virginia,WTAP,WTAP-TV,15
+NBC,Wheeling,West Virginia,WTOV,WTOV-TV,9
+NBC,Eau Claire,Wisconsin,WEAU,WEAU,13
+NBC,Green Bay,Wisconsin,WGBA,WGBA-TV,26
+NBC,Madison,Wisconsin,WMTV,WMTV,15
+NBC,Milwaukee,Wisconsin,WTMJ,WTMJ-TV,4
+NBC,Wausau,Wisconsin,WJFW,WJFW-TV,12
+NBC,Casper,Wyoming,KCWY,KCWY-DT,13
+NBC,Cheyenne,Wyoming,KGWN,KGWN-TV,5
+PBS,Fairbanks,,KUAC,KUAC-TV,9
+PBS,Pago Pago,American Samoa,KVZK,KVZK-TV,7
+PBS,Chico–Redding,California,KIXE,KIXE-TV,9
+PBS,Eureka,California,KEET,KEET,13
+PBS,Eureka,California,KLCS,KLCS,58
+PBS,Monterey,California,KQET,KQET,25
+PBS,Sacramento,California,KVIE,KVIE,6
+PBS,San Bernardino,California,KVCR,KVCR-DT,24
+PBS,San Diego,California,KPBS,KPBS,15
+PBS,Denver,California,KBDI,KBDI-TV,12
+PBS,Seaford,Delaware,WDPB,WDPB,64
+PBS,Washington,District of Columbia,WETA,WETA-TV,26
+PBS,Washington,District of Columbia,WHUT,WHUT-TV,32
+PBS,Fort Myers,Florida,WGCU,WGCU,30
+PBS,Fort Walton Beach–Pensacola,Florida,WPAN,WPAN,53
+PBS,Gainesville,Florida,WUFT,WUFT,5
+PBS,Jacksonville,Florida,WJCT,WJCT,7
+PBS,Miami-Fort Lauderdale,Florida,WLRN,WLRN-TV,17
+PBS,Orlando,Florida,WUCF,WUCF-TV,24
+PBS,Panama City,Florida,WFSG,WFSG,56
+PBS,Tallahassee,Florida,WFSU,WFSU-TV,11
+PBS,Atlanta,Florida,WABE,WABE-TV,30
+PBS,Jacksonville,Florida,WSEC,WSEC,14
+PBS,Macomb,Florida,WMEC,WMEC,22
+PBS,Moline,Florida,WQPT,WQPT-TV,24
+PBS,Peoria,Florida,WTVP,WTVP,47
+PBS,Quincy,Florida,WQEC,WQEC,27
+PBS,Bloomington,Indiana,WTIU,WTIU,30
+PBS,Evansville,Indiana,WNIN,WNIN,9
+PBS,Indianapolis,Indiana,WFYI,WFYI,20
+PBS,Topeka,Indiana,KTWU,KTWU,11
+PBS,New Orleans,Indiana,WYES,WYES-TV,12
+PBS,East Lansing,Indiana,WKAR,WKAR-TV,23
+PBS,Marquette,Indiana,WNMU,WNMU,13
+PBS,Rochester,Indiana,KSMQ,KSMQ-TV,15
+PBS,Jefferson City,Indiana,KMOS,KMOS-TV,6
+PBS,St. Louis,Indiana,KETC,KETC,9
+PBS,Newark-New York City,Indiana,WNET,WNET,13
+PBS,Las Cruces,Indiana,KRWG,KRWG-TV,22
+PBS,Portales,Indiana,KENW,KENW,3
+PBS,Albany-Schenectady-Troy,New York,WMHT,WMHT,17
+PBS,Binghamton,New York,WSKG,WSKG-TV,46
+PBS,Elmira,New York,WSKA,WSKA,30
+PBS,Long Island-New York City,New York,WLIW,WLIW,21
+PBS,Rochester,New York,WXXI,WXXI-TV,21
+PBS,Syracuse,New York,WCNY,WCNY-TV,24
+PBS,Bowling Green,New York,WBGU,WBGU-TV,27
+PBS,Cincinnati,New York,WCET,WCET,48
+PBS,Columbus,New York,WOSU,WOSU-TV,34
+PBS,Toledo,New York,WGTE,WGTE-TV,30
+PBS,Erie,New York,WQLN,WQLN,54
+PBS,Harrisburg,New York,WITF,WITF-TV,33
+PBS,Philadelphia,New York,WHYY,WHYY-TV,12
+PBS,Pittsburgh,New York,WQED,WQED,13
+PBS,Scranton,New York,WVIA,WVIA-TV,44
+PBS,State College–Johnstown,New York,WPSU,WPSU-TV,3
+PBS,Chattanooga,Tennessee,WTCI,WTCI,45
+PBS,Memphis,Tennessee,WKNO,WKNO,10
+PBS,Memphis,Tennessee,WCTE,WCTE,22
+PBS,Bryan–College Station,Tennessee,KAMU,KAMU-TV,12
+PBS,Corpus Christi,Tennessee,KEDT,KEDT,16
+PBS,Dallas–Fort Worth,Tennessee,KERA,KERA-TV,13
+PBS,San Antonio,Tennessee,KLRN,KLRN,9
+PBS,Charlotte Amalie,U.S. Virgin Islands,WTJX,WTJX-TV,12
+PBS,Norfolk,Virginia,WHRO,WHRO-TV,15
+PBS,Spokane,Virginia,KSPS,KSPS-TV,7
+TELEMUNDO,Birmingham,Alabama,WTBM,WTBM-CD,24
+TELEMUNDO,Huntsville,Alabama,WTHV,WTHV-LD,29
+TELEMUNDO,Mobile,Alabama,WMBP,WMBP-LD,31
+TELEMUNDO,Montgomery,Alabama,WBXM,WBXM-CD,15
+TELEMUNDO,Phoenix,Arizona,KTAZ,KTAZ,39
+TELEMUNDO,Tucson,Arizona,KHRR,KHRR,40
+TELEMUNDO,Yuma,Arizona,KECY,KECY-TV,9
+TELEMUNDO,Yuma,Arizona,KESE,KESE-LD,35
+TELEMUNDO,Fayetteville,Arkansas,KEGW,KEGW-CD,33
+TELEMUNDO,Jonesboro,Arkansas,KJTB,KJTB-LD,36
+TELEMUNDO,Little Rock,Arkansas,KKYK,KKYK-CD,30
+TELEMUNDO,Bakersfield,California,KGET,KGET-TV,17
+TELEMUNDO,Bakersfield,California,KKEY,KKEY-LD,13
+TELEMUNDO,Chico–Redding–Eureka,California,KNVN,KNVN,24
+TELEMUNDO,Fresno,California,KNSO,KNSO,51
+TELEMUNDO,Los Angeles,California,KVEA,KVEA,52
+TELEMUNDO,Palm Desert,California,KESQ,KESQ-TV,42
+TELEMUNDO,Palm Desert,California,KUNA,KUNA-LD,15
+TELEMUNDO,Sacramento,California,KCSO,KCSO-LD,33
+TELEMUNDO,Sacramento,California,KMUM,KMUM-CD,33
+TELEMUNDO,Sacramento,California,KMAX,KMAX-TV,31
+TELEMUNDO,Salinas–Monterey,California,KMUV,KMUV-LD,23
+TELEMUNDO,San Diego,California,KUAN,KUAN-LD,48
+TELEMUNDO,San Francisco,California,KSTS,KSTS,48
+TELEMUNDO,Santa Barbara,California,KCOY,KCOY-TV,12
+TELEMUNDO,Colorado Springs–Pueblo,Colorado,KTLO,KTLO-LD,46
+TELEMUNDO,Colorado Springs–Pueblo,Colorado,KRDO,KRDO-TV,13
+TELEMUNDO,Denver,Colorado,KDEN,KDEN-TV,25
+TELEMUNDO,Grand Junction,Colorado,KKCO,KKCO,11
+TELEMUNDO,Hartford–New Britain,Connecticut,WRDM,WRDM-CD,19
+TELEMUNDO,Washington,District of Columbia,WZDC,WZDC-CD,44
+TELEMUNDO,Fort Myers,Florida,WWDT,WWDT-CD,43
+TELEMUNDO,Gainesville,Florida,WTGB,WTGB-LD,34
+TELEMUNDO,Jacksonville,Florida,WFOX,WFOX-TV,30
+TELEMUNDO,Miami–Fort Lauderdale,Florida,WSCV,WSCV,51
+TELEMUNDO,Orlando,Florida,WTMO,WTMO-CD,31
+TELEMUNDO,Tampa-St. Petersburg,Florida,WRMD,WRMD-CD,49
+TELEMUNDO,Atlanta,Georgia,WKTB,WKTB-CD,47
+TELEMUNDO,Columbus,Georgia,WGAT,WGAT-LD,17
+TELEMUNDO,Kailua-Kona,Hawaii,KFVE,KFVE,6
+TELEMUNDO,Boise,Idaho,KKJB,KKJB,39
+TELEMUNDO,Idaho Falls,Idaho,KIFI,KIFI-TV,8
+TELEMUNDO,Chicago,Illinois,WSNS,WSNS-TV,44
+TELEMUNDO,Rockford,Illinois,WFBN,WFBN-LD,35
+TELEMUNDO,Evansville,Indiana,WYYW,WYYW-CD,15
+TELEMUNDO,Indianapolis,Indiana,WDNI,WDNI-CD,19
+TELEMUNDO,South Bend,Indiana,WMYS,WMYS-LD,69
+TELEMUNDO,Garden City,Kansas,KSNG,KSNG,11
+TELEMUNDO,Wichita,Kansas,KSNW,KSNW,3
+TELEMUNDO,Bowling Green,Kentucky,WBGS,WBGS-LD,34
+TELEMUNDO,Paducah,Kentucky,WQWQ,WQWQ-LD,18
+TELEMUNDO,Baton Rouge,Louisiana,WLFT,WLFT-CD,30
+TELEMUNDO,Lafayette,Louisiana,KLWB,KLWB,50
+TELEMUNDO,Lake Charles,Louisiana,KWWE,KWWE-LD,19
+TELEMUNDO,New Orleans,Louisiana,KGLA,KGLA-DT,42
+TELEMUNDO,Shreveport,Louisiana,KTSH,KTSH-CD,19
+TELEMUNDO,Salisbury,Maryland,WBOC,WBOC-LD,42
+TELEMUNDO,Salisbury,Maryland,WSJZ,WSJZ-LD,42
+TELEMUNDO,Boston,Massachusetts,WNEU,WNEU,60
+TELEMUNDO,Springfield,Massachusetts,WDMR,WDMR-LD,14
+TELEMUNDO,Minneapolis,Minnesota,KJNK,KJNK-LD,25
+TELEMUNDO,Kansas City,Missouri,KGKC,KGKC-LD,39
+TELEMUNDO,St. Joseph,Missouri,KNPG,KNPG-LD,21
+TELEMUNDO,St. Louis,Missouri,WODK,WODK-LD,45
+TELEMUNDO,Columbus,Nebraska,KMJF,KMJF-LD,48
+TELEMUNDO,Grand Island,Nebraska,KMLF,KMLF-LD,21
+TELEMUNDO,Hastings,Nebraska,KGHK,KGHK-LD,30
+TELEMUNDO,Lincoln,Nebraska,KFDY,KFDY-LD,27
+TELEMUNDO,Omaha,Nebraska,KOHA,KOHA-LD,27
+TELEMUNDO,South Sioux City,Nebraska,KBWF,KBWF-LD,15
+TELEMUNDO,Las Vegas,Nevada,KBLR,KBLR,39
+TELEMUNDO,Santa Fe–Albuquerque,New Mexico,KASA,KASA-TV,2
+TELEMUNDO,New York City,New York,WNJU,WNJU,47
+TELEMUNDO,Charlotte,North Carolina,WSOC,WSOC-TV,9
+TELEMUNDO,Hendersonville,North Carolina,WDKT,WDKT-LD,31
+TELEMUNDO,Raleigh–Durham,North Carolina,WRTD,WRTD-CD,54
+TELEMUNDO,Wilmington,North Carolina,WTWL,WTWL-LD,31
+TELEMUNDO,Cincinnati,Ohio,WBQC,WBQC-LD,25
+TELEMUNDO,Cleveland,Ohio,WTCL,WTCL-LD,6
+TELEMUNDO,Columbus,Ohio,WQMC,WQMC-LD,23
+TELEMUNDO,Dayton,Ohio,WZCD,WZCD-LD,32
+TELEMUNDO,Lawton,Oklahoma,KSWO,KSWO-TV,7
+TELEMUNDO,Oklahoma City,Oklahoma,KTUZ,KTUZ-TV,30
+TELEMUNDO,Tulsa,Oklahoma,KUTU,KUTU-CD,25
+TELEMUNDO,Bend,Oregon,KQRE,KQRE-LD,20
+TELEMUNDO,Bend,Oregon,KFXO,KFXO-CD,39
+TELEMUNDO,Portland,Oregon,KJWY,KJWY-LD,21
+TELEMUNDO,Salem,Oregon,KJYY,KJYY-LD,29
+TELEMUNDO,Philadelphia,Pennsylvania,WWSI,WWSI,62
+TELEMUNDO,Mayagüez,Puerto Rico,WNJX,WNJX-TV,2
+TELEMUNDO,Ponce,Puerto Rico,WTIN,WTIN-TV,2
+TELEMUNDO,San Juan,Puerto Rico,WKAQ,WKAQ-TV,2
+TELEMUNDO,Providence,Rhode Island,WRIW,WRIW-CD,51
+TELEMUNDO,Providence,Rhode Island,WYCN,WYCN-LD,8
+TELEMUNDO,Columbia,South Carolina,WKTC,WKTC,63
+TELEMUNDO,Myrtle Beach,South Carolina,WXIV,WXIV-LD,14
+TELEMUNDO,Knoxville,Tennessee,WBXX,WBXX-TV,20
+TELEMUNDO,Memphis,Tennessee,WTME,WTME-LD,14
+TELEMUNDO,Nashville,Tennessee,WTNX,WTNX-LD,29
+TELEMUNDO,Abilene,Texas,KTAB,KTAB-TV,32
+TELEMUNDO,Amarillo,Texas,KEYU,KEYU,31
+TELEMUNDO,Amarillo,Texas,KFDA,KFDA-TV,10
+TELEMUNDO,Austin,Texas,KEYE,KEYE-TV,42
+TELEMUNDO,Beaumont - Port Arthur,Texas,KGEW,KGEW-LD,33
+TELEMUNDO,Big Spring,Texas,KCWO,KCWO-TV,4
+TELEMUNDO,Dallas–Fort Worth,Texas,KXTX,KXTX-TV,39
+TELEMUNDO,El Paso,Texas,KTDO,KTDO,48
+TELEMUNDO,Houston,Texas,KTMD,KTMD,47
+TELEMUNDO,Laredo,Texas,KXNU,KXNU-LD,10
+TELEMUNDO,Lubbock,Texas,KXTQ,KXTQ-CD,46
+TELEMUNDO,Odessa–Midland,Texas,KOSA,KOSA-TV,7
+TELEMUNDO,Odessa–Midland,Texas,KTLE,KTLE-LD,20
+TELEMUNDO,Rio Grande City,Texas,KTLM,KTLM,40
+TELEMUNDO,San Antonio,Texas,KVDA,KVDA,60
+TELEMUNDO,Sherman,Texas,KAQI,KAQI-LD,28
+TELEMUNDO,Tyler–Longview,Texas,KLTV,KLTV,7
+TELEMUNDO,Victoria,Texas,KVTX,KVTX-LD,45
+TELEMUNDO,Waco,Texas,KWTX,KWTX-TV,10
+TELEMUNDO,Salt Lake City,Utah,KEJT,KEJT-CD,50
+TELEMUNDO,Salt Lake City,Utah,KTMW,KTMW,20
+TELEMUNDO,Salt Lake City,Utah,KULX,KULX-CD,10
+TELEMUNDO,Richmond,Virginia,WZTD,WZTD-LD,45
+TELEMUNDO,Kennewick,Washington,KFFX,KFFX-TV,11
+TELEMUNDO,Seattle–Tacoma,Washington,KIRO,KIRO-TV,7
+TELEMUNDO,Spokane,Washington,KDYS,KDYS-LD,32
+TELEMUNDO,Yakima,Washington,KCYU,KCYU-LD,41
+TELEMUNDO,Green Bay,Wisconsin,WMEI,WMEI,31
+TELEMUNDO,Milwaukee,Wisconsin,WDJT,WDJT-TV,58
+TELEMUNDO,Milwaukee,Wisconsin,WYTU,WYTU-LD,63
+UNIVISION,Phoenix,Arizona,KTVW,KTVW-DT,33
+UNIVISION,Tucson,Arizona,KUVE,KUVE-CD,42
+UNIVISION,Tucson,Arizona,KUVE,KUVE-DT,46
+UNIVISION,Yuma,Arizona,KVYE,KVYE,7
+UNIVISION,Fort Smith,Arkansas,KXUN,KXUN-LD,14
+UNIVISION,Fayetteville,Arkansas,KWNL,KWNL-CD,14
+UNIVISION,Little Rock,Arkansas,KLRA,KLRA-CD,20
+UNIVISION,Bakersfield,California,KABE,KABE-CD,39
+UNIVISION,Chico–Redding,California,KUCO,KUCO-LD,27
+UNIVISION,Eureka,California,KEUV,KEUV-LD,35
+UNIVISION,Fresno,California,KFTV,KFTV-DT,21
+UNIVISION,Los Angeles,California,KMEX,KMEX-DT,34
+UNIVISION,Monterey,California,KSMS,KSMS-TV,67
+UNIVISION,Palm Springs,California,KVER,KVER-CD,41
+UNIVISION,Sacramento,California,KUVS,KUVS-DT,19
+UNIVISION,San Diego,California,KBNT,KBNT-CD,17
+UNIVISION,San Diego,California,KDTF,KDTF-LD,36
+UNIVISION,San Francisco,California,KDTV,KDTV-DT,14
+UNIVISION,Santa Barbara,California,KPMR,KPMR,38
+UNIVISION,Colorado Springs,Colorado,KVSN,KVSN-DT,48
+UNIVISION,Denver,Colorado,KCEC,KCEC,14
+UNIVISION,Hartford–New Haven,Connecticut,WUVN,WUVN,18
+UNIVISION,Washington,District of Columbia,WFDC,WFDC-DT,14
+UNIVISION,Fort Myers,Florida,WUVF,WUVF-LD,2
+UNIVISION,Fort Myers,Florida,WLZE,WLZE-LD,51
+UNIVISION,Miami–Fort Lauderdale,Florida,WLTV,WLTV-DT,23
+UNIVISION,Orlando,Florida,WVEN,WVEN-TV,43
+UNIVISION,Panama City,Florida,WSDW,WSDW-LD,20
+UNIVISION,Tallahassee,Florida,WXTL,WXTL-LD,36
+UNIVISION,Tampa,Florida,WVEA,WVEA-TV,50
+UNIVISION,Atlanta,Georgia,WUVG,WUVG-DT,34
+UNIVISION,Boise,Idaho,KEVA,KEVA-LD,34
+UNIVISION,Chicago,Illinois,WGBO,WGBO-DT,66
+UNIVISION,Indianapolis,Indiana,WHMB,WHMB-TV,40
+UNIVISION,South Bend,Indiana,WHME,WHME-TV,46
+UNIVISION,Wichita,Kansas,KDCU,KDCU-DT,46
+UNIVISION,Boston,Massachusetts,WUNI,WUNI,66
+UNIVISION,Springfield,Massachusetts,WHTX,WHTX-LD,43
+UNIVISION,Kansas City,Missouri,KUKC,KUKC-LD,14
+UNIVISION,Minneapolis–St. Paul,Minnesota,WUMN,WUMN-LD,21
+UNIVISION,Las Vegas,Nevada,KINC,KINC,15
+UNIVISION,Reno,Nevada,KREN,KREN-TV,27
+UNIVISION,Albuquerque,New Mexico,KLUZ,KLUZ-TV,14
+UNIVISION,New York City,New York,WXTV,WXTV-DT,41
+UNIVISION,Raleigh–Durham,North Carolina,WUVC,WUVC-DT,40
+UNIVISION,Cleveland,Ohio,WQHS,WQHS-DT,61
+UNIVISION,Columbus,Ohio,WXOH,WXOH-LD,25
+UNIVISION,Oklahoma City,Oklahoma,KUOK,KUOK-CD,36
+UNIVISION,Tulsa,Oklahoma,KUTU,KUTU-CD,25
+UNIVISION,Woodward,Oklahoma,KUOK,KUOK,36
+UNIVISION,Harrisburg,Pennsylvania,WXBU,WXBU,15
+UNIVISION,Philadelphia,Pennsylvania,WUVP,WUVP-DT,65
+UNIVISION,Ponce-San Juan,Puerto Rico,WSTE,WSTE-DT,7
+UNIVISION,Nashville,Tennessee,WLLC,WLLC-LD,42
+UNIVISION,Austin,Texas,KAKW,KAKW-DT,62
+UNIVISION,Corpus Christi,Texas,KORO,KORO,28
+UNIVISION,Dallas–Fort Worth,Texas,KUVN,KUVN-DT,23
+UNIVISION,El Paso,Texas,KINT,KINT-TV,26
+UNIVISION,Harlingen,Texas,KNVO,KNVO,48
+UNIVISION,Houston,Texas,KXLN,KXLN-DT,45
+UNIVISION,Laredo,Texas,KLDO,KLDO-TV,27
+UNIVISION,Midland,Texas,KUPB,KUPB,18
+UNIVISION,San Angelo,Texas,KEUS,KEUS-LD,41
+UNIVISION,San Antonio,Texas,KWEX,KWEX-DT,41
+UNIVISION,Victoria,Texas,KUNU,KUNU-LD,21
+UNIVISION,Salt Lake City,Utah,KUTH,KUTH-DT,32
+UNIVISION,Bellingham–Seattle,Washington,KVOS,KVOS-TV,12
+UNIVISION,Kennewick,Washington,KVVK,KVVK-CD,15
+UNIVISION,Walla Walla,Washington,KORX,KORX-CD,16
+UNIVISION,Yakima,Washington,KUNW,KUNW-CD,2
