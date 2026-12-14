@@ -1,11 +1,18 @@
 {
   "playlist": "tests/sample.m3u",
   "sources": [
-    { "name": "provider", "url": "${PROVIDER_EPG_URL}" },
-    { "name": "sample", "url": "tests/sample_epg.xml" }
+    {
+      "name": "provider",
+      "url": "${PROVIDER_EPG_URL}"
+    },
+    {
+      "name": "sample",
+      "url": "tests/sample_epg.xml"
+    }
   ],
   "days": 3,
   "fuzzy_cutoff": 0.86,
   "map": "cache/test_map.csv",
-  "output": "cache/test_guide.xml.gz"
+  "output": "cache/test_guide.xml.gz",
+  "skip_empty_channels": false
 }

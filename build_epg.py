@@ -250,13 +250,22 @@ def stream_elements(path, tag):
                 root.clear()
 
 
+SKIP_EMPTY = True  # config "skip_empty_channels": false turns it off (tests)
 SRC_ICONS = {}  # (source, epg_id) -> logo URL from that guide feed
 CALL_LOGOS = {}  # call sign -> (rank, logo URL); lower rank = more specific
 
 
 def scan_channels(path, src):
-    out = {}
-    for el in stream_elements(path, "channel"):
+    """-> {id: [names]} for channels that have listings from 6 h ago on. An entry with no current listings
+    (Strong8K's own KTVT.us) must not win a match: the next source with real listings gets the channel."""
+    out, live = {}, set()
+    lo = dt.datetime.now(UTC) - dt.timedelta(hours=6)
+    for el in channel_and_programme_elements(path):
+        if el.tag == "programme":
+            end = parse_time(el.get("stop", "")) or parse_time(el.get("start", ""))
+            if end and end > lo:
+                live.add(el.get("channel"))
+            continue
         cid = el.get("id")
         if cid:
             out[cid] = [d.text.strip() for d in el.findall("display-name") if d.text and d.text.strip()]
@@ -274,7 +283,22 @@ def scan_channels(path, src):
                         continue
                     if cs not in CALL_LOGOS or rank < CALL_LOGOS[cs][0]:
                         CALL_LOGOS[cs] = (rank, url)
-    return out
+    if not SKIP_EMPTY:  # tests: fixed-date sample listings
+        return out
+    empty = len(out) - len([c for c in out if c in live])
+    if empty:
+        print(f"Source {src}: {empty} channels have no current listings, not used for matching")
+    return {cid: names for cid, names in out.items() if cid in live}
+
+
+def channel_and_programme_elements(path):
+    with open_maybe_gz(path) as f:
+        ctx = ET.iterparse(f, events=("start", "end"))
+        _, root = next(ctx)
+        for ev, el in ctx:
+            if ev == "end" and el.tag in ("channel", "programme"):
+                yield el
+                root.clear()
 
 
 # ---------------------------------------------------------------- sports titles
@@ -477,6 +501,8 @@ def main():
     cfg_path = cfg_path if os.path.isabs(cfg_path) else os.path.join(ROOT, cfg_path)
     with open(cfg_path, encoding="utf-8-sig") as f:  # -sig: tolerate Notepad's BOM
         cfg = json.load(f)
+    global SKIP_EMPTY
+    SKIP_EMPTY = cfg.get("skip_empty_channels", True)
     load_stations()
     tmp = tempfile.mkdtemp(prefix="epg_")
 
@@ -594,7 +620,7 @@ def main():
     # 4. programmes
     now = dt.datetime.now(UTC)
     lo, hi = now - dt.timedelta(hours=6), now + dt.timedelta(days=int(cfg.get("days", 3)))
-    progs, with_data = [], set()
+    listings = {}  # playlist key -> [programme XML with channel="@@KEY@@"]
     for src, ids in wanted.items():
         for el in stream_elements(paths[src], "programme"):
             keys = ids.get(el.get("channel"))
@@ -604,10 +630,41 @@ def main():
             if not start or start >= hi or (stop and stop <= lo):
                 continue
             enrich_game_title(el)
+            el.set("channel", "@@KEY@@")
+            p = ET.tostring(el, encoding="unicode").strip()
             for k in keys:
-                el.set("channel", k)
-                progs.append(ET.tostring(el, encoding="unicode").strip())
-                with_data.add(k)
+                listings.setdefault(k, []).append(p)
+
+    # same channel listed twice ('TV: DALLAS, TX KTVT CBS 11' / 'US: CBS (KTVT)'): a channel left without
+    # listings copies the listings of the one that has them (same call sign, or same cleaned-up name)
+    def station_keys(name):
+        cs = call_signs(PREFIX.sub("", name))
+        return cs or [c for c in [station_call(name)] if c]
+
+    donors_call, donors_name = {}, {}
+    for r in rows:
+        if r["key"] in listings:
+            for cs in station_keys(r["name"]):
+                donors_call.setdefault(cs, r["key"])
+            donors_name.setdefault(norm(r["name"]), r["key"])
+    copied = 0
+    for r in rows:
+        if r["key"] in listings or r["method"] in ("skip", "divider"):
+            continue
+        donor = next((donors_call[cs] for cs in station_keys(r["name"]) if cs in donors_call), None) \
+            or donors_name.get(norm(r["name"]))
+        if not donor and station_keys(r["name"]):  # small Spanish-network repeaters air the national feed
+            net = re.search(r"UNIVISION|UNIM[AÁ]S|TELEMUNDO", r["name"].upper())
+            if net:
+                n = "unimas" if net.group(0).startswith("UNIM") else net.group(0).lower()
+                donor = next((donors_name[k] for k in (n + "east", n) if k in donors_name), None)
+        if donor:
+            listings[r["key"]] = listings[donor]
+            copied += 1
+    if copied:
+        print(f"Copied: {copied} channels without listings got the listings of the same channel elsewhere in the list")
+    with_data = set(listings)
+    progs = [p.replace('channel="@@KEY@@"', "channel=" + quoteattr(k), 1) for k in listings for p in listings[k]]
 
     # 5. write
     out_path = os.path.join(ROOT, cfg.get("output", "public/guide.xml.gz"))
