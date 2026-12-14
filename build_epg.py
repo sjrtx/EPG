@@ -97,6 +97,9 @@ def call_signs(text):
     # clearly marked stations: '(WLS)', '(KING)', 'WLS-DT' (even 3-letter ones and stop-list words like KING/WEEK)
     found += [c for pair in re.findall(r"\(([KW][A-Z]{2,3})\d?\)|\b([KW][A-Z]{2})-(?:DT|TV|LD|CD)\b", t)
               for c in pair if c and c not in found]
+    # call sign right before its network: 'WSB ABC 2', 'KING NBC 5' (unambiguous, so stop-list words allowed)
+    found += [c for c in re.findall(r"\b([KW][A-Z]{2,3})\s+(?:ABC|CBS|NBC|FOX|PBS|CW|IND|MNT|MYN|TEL|UNI)\b", t)
+              if c not in found]
     return found
 
 
@@ -104,7 +107,7 @@ def call_signs(text):
 # Locals named without a call sign ('US: FOX 8 HD [GREENSBORO]', 'US| CW ATLANTA HD'): network + city (+ channel
 # number) -> call sign from stations.csv (Wikipedia affiliate lists; refresh with tools\fetch_stations.ps1).
 STATIONS = []
-NETWORK = re.compile(r"^(ABC|CBS|NBC|FOX|CW|PBS|TELEMUNDO|UNIVISION|MY\s?NETWORK\s?TV|MNTV|MYTV)\b")
+NETWORK = re.compile(r"^(ABC|CBS|NBC|FOX|CW|PBS|TELEMUNDO|UNIVISION|MY\s?NETWORK\s?TV|MNTV|MYTV)(?=\d|\b)")  # 'ABC7 CHICAGO'
 NOT_LOCAL = re.compile(r"\b(PLUS|NEWS|SPORTS?|WEATHER|DEPORTES|BUSINESS|LIVE|NOW|KIDS|CLASSICS?|MOVIES?|SOUL|"
                        r"COMEDY|CRIME|ALTERNATE|OVERFLOW|EXTRA|LATINO|DOCS?|EAST|WEST|PACIFIC|MOUNTAIN)\b")
 NET_ALIAS = {"MYNETWORKTV": "MNT", "MNTV": "MNT", "MYTV": "MNT"}
