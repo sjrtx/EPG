@@ -88,7 +88,12 @@ def prefix_country(text):
 CALL = re.compile(r"\b([KWXC][A-Z]{2,3})(?:-?(?:DT|TV|LD|CD|LP|CA)\d?)?\b")
 CALL_STOP = {"WEST", "WILD", "WORLD", "WWE", "KIDS", "KING", "WEEK", "CNBC", "CMT", "CNN", "CBS", "CW",
              "WAR", "WOW", "KISS", "CSPAN", "CINE", "COZI", "COMET", "CHARGE", "CLASSIC", "CRIME", "COURT",
-             "XTRA", "CBC", "CTV", "CPAC", "CLIP", "WINE", "WEB", "WEATHER", "WOMEN", "CARS", "CASH"}
+             "XTRA", "CBC", "CTV", "CPAC", "CLIP", "WINE", "WEB", "WEATHER", "WOMEN", "CARS", "CASH",
+             # ordinary words in channel names (CITY is Citytv Toronto: 'SPACE CITY' got its logo)
+             "CITY", "WITH", "XITE", "WACO", "CAPE", "CLUB", "WNBA", "CENT", "COLD", "CASE", "CLEO", "CGTN",
+             "KONG", "CHEF", "COMO", "COOK", "CASA", "CASO", "COME", "COPS", "CURB", "WARS", "XENA", "CUBS",
+             "CLIO", "CRMZ", "CNNI", "CBBC", "CITV", "WETV", "WION", "WAPA", "CHILL", "CAFE", "CARE", "COOL",
+             "CORE", "CUBE", "KICK", "KNOW", "WAVE", "WILL", "WISE", "WORD", "WORK", "XBOX"}
 
 
 def call_signs(text):
