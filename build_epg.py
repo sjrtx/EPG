@@ -369,7 +369,8 @@ class Index:
                     m = CALL.match(n.strip().upper())  # station guides start with the call sign
                     if m and m.group(1) not in CALL_STOP and len(m.group(1)) >= 4:
                         self.by_call.setdefault(m.group(1), (src, cid))
-                m3 = re.match(r"([KW][A-Z]{2})-(?:DT|TV|LD|CD)\b", cid.upper())  # 3-letter: 'WLS-DT.us_locals1'
+                # 'WLS-DT.us_locals1', 'KONG-DT.us_locals1': a station id, so stop-list words (KONG, KING) count
+                m3 = re.match(r"([KW][A-Z]{2,3})-(?:DT|TV|LD|CD)\b", cid.upper())
                 if m3:
                     self.by_call.setdefault(m3.group(1), (src, cid))
         self.keys = list(self.by_norm)
