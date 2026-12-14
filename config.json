@@ -48,16 +48,36 @@
     {
       "name": "plex-es",
       "url": "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz"
+    },
+    {
+      "name": "epgshare-uk",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz"
+    },
+    {
+      "name": "epgshare-ca",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz"
+    },
+    {
+      "name": "epgshare-ie",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz"
     }
   ],
   "include_groups": [
-    "^US\\| (ABC|CBS|CW|FOX|NBC|ENTERTAINMENT|MOVIES|NEWS|SPORT|KIDS|SPECTRUM NETWORK|AT&T|TV|TELEMUNDO NETWORK|LATIN UNIVISION|LATIN UNIMAS|BALLY SPORTS|HBO MAX NETWORK)\\b"
+    "^US\\| (ABC|CBS|CW|FOX|NBC|ENTERTAINMENT|MOVIES|NEWS|SPORT|KIDS|SPECTRUM NETWORK|AT&T|TV|TELEMUNDO NETWORK|LATIN UNIVISION|LATIN UNIMAS|BALLY SPORTS|HBO MAX NETWORK)\\b",
+    "^UK\\| (GENERAL|KIDS|MUSIC|NEWS|DOCUMENTARY|DISCOVERY\\+|NOW TV|SKY CINEMA|SPORT|TNT SPORT(?! EVENT))",
+    "^CA\\| (CANADA\\b|GENERAL|KIDS|MUSIC|NEWS|DOCUMENTARY|CINEMA|SPORTS (EN|FR)|TSN SPORT|ROGERS)",
+    "^IE\\| IRELAND"
   ],
   "exclude_groups": [
     "PPV",
     "24/7",
     "REPLAY",
-    "TV ᶜᶦᵗʸ"
+    "TV ᶜᶦᵗʸ",
+    "HEVC",
+    "ʰᵉᵛᶜ",
+    "VIP",
+    "EVENT",
+    "RED BUTTON"
   ],
   "save_logos_from": [
     "logos.myepg.top"

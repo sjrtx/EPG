@@ -73,13 +73,14 @@ def parse_time(s):
 
 
 JUNK = re.compile(r"\b(uhd|fhd|hd|sd|4k|8k|hevc|h265|h264|raw|backup|vip|live|tv\s*channel|channel)\b")
-PREFIX = re.compile(r"^\s*([a-z&+]{2,6})\s*[:|]\s*", re.I)  # 'US: ', 'UK | ', 'AT&T: ', 'TV: '
+# 'US: ', 'UK | ', 'AT&T: ', 'TV: ', 'CA EN: ', 'UK-NOWTV| '
+PREFIX = re.compile(r"^\s*([a-z&+]{2,6}(?:[ -][a-z0-9]{2,6})?)\s*[:|]\s*", re.I)
 NOT_COUNTRY = {"tv"}
 
 
 def prefix_country(text):
     m = PREFIX.match(text or "")
-    cc = m.group(1).lower() if m else ""
+    cc = re.split(r"[ -]", m.group(1).lower())[0] if m else ""
     return cc if re.fullmatch(r"[a-z]{2}", cc) and cc not in NOT_COUNTRY else ""
 
 
