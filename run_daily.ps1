@@ -30,9 +30,10 @@ try {
 
     # 2. keep the channel maps (your fixes + new matches) in the repo
     foreach ($p in $Profiles) { if (Test-Path $p.Map) { & $Git add $p.Map } }
+    if (Test-Path "$Root\logos") { & $Git add logos }   # saved logos are served from the repo
     & $Git diff --cached --quiet
     if ($LASTEXITCODE -ne 0) {
-        & $Git commit -q -m "Update channel maps"
+        & $Git commit -q -m "Update channel maps and saved logos"
         & $Git push -q origin main
     }
 

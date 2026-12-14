@@ -91,7 +91,11 @@ CALL_STOP = {"WEST", "WILD", "WORLD", "WWE", "KIDS", "KING", "WEEK", "CNBC", "CM
 
 
 def call_signs(text):
-    return [c for c in CALL.findall((text or "").upper()) if c not in CALL_STOP and len(c) >= 4]
+    t = (text or "").upper()
+    found = [c for c in CALL.findall(t) if c not in CALL_STOP and len(c) >= 4]
+    # 3-letter stations (KOB, WLS, WJZ) only when clearly marked: '(WLS)' or 'WLS-DT'
+    found += [c for pair in re.findall(r"\(([KW][A-Z]{2})\)|\b([KW][A-Z]{2})-(?:DT|TV|LD|CD)\b", t) for c in pair if c]
+    return found
 
 
 def norm(name):
@@ -99,6 +103,7 @@ def norm(name):
     s = unicodedata.normalize("NFKD", name or "")
     s = "".join(c for c in s if not unicodedata.combining(c)).lower()  # 'Español' -> 'espanol'
     s = PREFIX.sub("", s)
+    s = re.sub(r"\(\s*[a-z]\s*\)", " ", s)  # feed tags '(A)', '(D)', '(H)'
     s = s.replace("&", " and ").replace("+", " plus ")
     s = re.sub(r"[^a-z0-9 ]", " ", s)
     s = JUNK.sub(" ", s)
@@ -286,6 +291,9 @@ class Index:
                     m = CALL.match(n.strip().upper())  # station guides start with the call sign
                     if m and m.group(1) not in CALL_STOP and len(m.group(1)) >= 4:
                         self.by_call.setdefault(m.group(1), (src, cid))
+                m3 = re.match(r"([KW][A-Z]{2})-(?:DT|TV|LD|CD)\b", cid.upper())  # 3-letter: 'WLS-DT.us_locals1'
+                if m3:
+                    self.by_call.setdefault(m3.group(1), (src, cid))
         self.keys = list(self.by_norm)
 
     def _pick(self, cands, cc):
@@ -302,7 +310,8 @@ class Index:
         if ch["tvg_id"] and ch["tvg_id"].lower() in self.by_id:
             src, cid = self.by_id[ch["tvg_id"].lower()]
             return src, cid, "id", 1.0, ""
-        for nm in (ch["tvg_name"], ch["name"]):
+        east = re.sub(r"\s*\(?\beast\b\)?", "", ch["name"], flags=re.I)  # 'X EAST' is the main feed of X
+        for nm in (ch["tvg_name"], ch["name"], east if east != ch["name"] else ""):
             k = norm(nm)
             if k in self.by_norm:
                 hit = self._pick(self.by_norm[k], ch["cc"])
@@ -329,6 +338,67 @@ class Index:
             return best[0], best[1], "fuzzy", round(best_score, 2), ""
         sugg = f"{best[1]} ({best_score:.2f})" if best else ""
         return "", "", "none", 0.0, sugg
+
+
+# ---------------------------------------------------------------- saved logos
+# Logos from hosts that may disappear (myepg) are downloaded once into logos/ (committed to the repo) and served
+# from GitHub. logos/index.json remembers each channel's logo, so it survives days when that source is down.
+LOGO_DIR = os.path.join(ROOT, "logos")
+LOGO_INDEX = os.path.join(LOGO_DIR, "index.json")
+
+
+def save_logos(chans_by_key, cfg):
+    hosts = [h.lower() for h in cfg.get("save_logos_from", [])]
+    base = cfg.get("logo_base", "")
+    if not hosts or not base:
+        return
+    import hashlib
+    from concurrent.futures import ThreadPoolExecutor
+    os.makedirs(LOGO_DIR, exist_ok=True)
+    idx = {"by_url": {}, "by_key": {}}
+    if os.path.exists(LOGO_INDEX):
+        with open(LOGO_INDEX, encoding="utf-8") as f:
+            idx = json.load(f)
+
+    def host(u):
+        return urllib.parse.urlsplit(u).netloc.lower()
+
+    todo = {c["logo"] for c in chans_by_key.values()
+            if c["logo"] and host(c["logo"]) in hosts and c["logo"] not in idx["by_url"]}
+
+    def grab(url):
+        ext = os.path.splitext(urllib.parse.urlsplit(url).path)[1].lower()
+        name = hashlib.sha1(url.encode()).hexdigest()[:12] + (ext if ext in (".png", ".jpg", ".jpeg", ".svg", ".webp") else ".png")
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (iptv-epg builder)"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                data = r.read()
+            if len(data) < 100:
+                return url, None
+            with open(os.path.join(LOGO_DIR, name), "wb") as f:
+                f.write(data)
+            return url, name
+        except Exception:
+            return url, None
+
+    saved = 0
+    with ThreadPoolExecutor(8) as pool:
+        for url, name in pool.map(grab, sorted(todo)):
+            if name:
+                idx["by_url"][url] = name
+                saved += 1
+    for key, c in chans_by_key.items():
+        url = c["logo"]
+        if url in idx["by_url"]:
+            idx["by_key"][key] = idx["by_url"][url]
+            c["logo"] = base + idx["by_url"][url]
+        elif key in idx["by_key"] and (not url or host(url) in hosts):
+            c["logo"] = base + idx["by_key"][key]  # source down today: last saved logo for this channel
+        elif key in idx["by_key"] and call_signs(c["name"]):
+            c["logo"] = base + idx["by_key"][key]  # keep the saved station logo over a generic one
+    with open(LOGO_INDEX, "w", encoding="utf-8") as f:
+        json.dump(idx, f, indent=0, sort_keys=True)
+    print(f"Logos: {saved} newly saved, {len(idx['by_url'])} kept in logos/")
 
 
 # ---------------------------------------------------------------- main
@@ -421,6 +491,27 @@ def main():
             row = {"key": ch["key"], "name": ch["name"], "group": ch["group"], "source": src,
                    "epg_id": cid, "method": method, "score": score, "suggestion": sugg}
         rows.append(row)
+    # same network listed twice ('AT&T: PARAMOUNT NETWORK' / 'US: PARAMOUNT NETWORK HD'): an unmatched
+    # channel borrows its twin's match (same cleaned-up name, or same station call sign)
+    twins, twin_calls = {}, {}
+    for r in rows:
+        if r["epg_id"] and r["method"] not in ("none", "divider", "skip"):
+            twins.setdefault(norm(r["name"]), r)
+            for cs in call_signs(PREFIX.sub("", r["name"])):
+                twin_calls.setdefault(cs, r)
+    borrowed = 0
+    for r in rows:
+        if r["method"] != "none":
+            continue
+        t = twins.get(norm(r["name"]))
+        if not t:
+            t = next((twin_calls[cs] for cs in call_signs(PREFIX.sub("", r["name"])) if cs in twin_calls), None)
+        if t and t["key"] != r["key"]:
+            r.update(source=t["source"], epg_id=t["epg_id"], method="twin", score=t["score"],
+                     suggestion=f"same as {t['name']}")
+            borrowed += 1
+    if borrowed:
+        print(f"Twins: {borrowed} unmatched channels borrowed the match of the same channel in another group")
     if old:  # report channel-list changes since the last run
         new_keys = {c["key"] for c in chans}
         added = [r["name"] for r in rows if r["key"] not in old]
@@ -478,6 +569,7 @@ def main():
                 if cs in CALL_LOGOS:
                     by_key[r["key"]]["logo"] = CALL_LOGOS[cs][1]
                     break
+    save_logos(by_key, cfg)
     with gzip.open(out_path, "wt", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="iptv-epg">\n')
         for k in sorted(with_data, key=lambda k: by_key[k]["name"].lower()):
