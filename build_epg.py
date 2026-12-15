@@ -256,6 +256,14 @@ def stream_elements(path, tag):
 
 
 SKIP_EMPTY = True  # config "skip_empty_channels": false turns it off (tests)
+# filler some guides put on dead or part-time channels: not real listings (the channel counts as empty)
+PLACEHOLDER = re.compile(r"^\s*(sign[\s-]?off|no events? today|no events?|channel no longer available|off[\s-]?air|"
+                         r"no (programme |program )?information( available)?)\s*$", re.I)
+
+
+def is_placeholder(el):
+    t = el.find("title")
+    return t is not None and bool(PLACEHOLDER.match(t.text or ""))
 SRC_ICONS = {}  # (source, epg_id) -> logo URL from that guide feed
 CALL_LOGOS = {}  # call sign -> (rank, logo URL); lower rank = more specific
 
@@ -268,7 +276,7 @@ def scan_channels(path, src):
     for el in channel_and_programme_elements(path):
         if el.tag == "programme":
             end = parse_time(el.get("stop", "")) or parse_time(el.get("start", ""))
-            if end and end > lo:
+            if end and end > lo and not is_placeholder(el):
                 live.add(el.get("channel"))
             continue
         cid = el.get("id")
@@ -354,6 +362,15 @@ def enrich_game_title(el):
         teams = game_teams(el.findtext("desc"))
     if teams and teams.lower() not in title.lower():
         title_el.text = f"{title}: {teams}"
+# norm(name) -> norm name of what the channel is now, or an UPPERCASE call sign
+RENAMED = {
+    "nbcsportschicago": "chicagosportsnetwork",          # became Chicago Sports Network (CHSN) in 2024
+    "nbcsportschicagoplus": "chicagosportsnetworkplus",
+    "attsportsnetsouthwest": "spacecityhomenetwork",     # became Space City Home Network in 2023
+    "cbs": "WCBS", "nbc": "WNBC", "abc": "WABC", "fox": "WNYW",  # bare network feeds are the New York stations
+}
+
+
 class Index:
     def __init__(self, sources):  # sources: [(src_name, {id: [names]})] in priority order
         self.by_id, self.by_norm, self.by_call = {}, {}, {}
@@ -362,7 +379,9 @@ class Index:
                 self.by_id.setdefault(cid.lower(), (src, cid))
                 from_id = name_from_id(cid)
                 no_league = re.sub(r"^(mlb|milb|nba|wnba|nhl|nfl|mls|nwsl|ncaa|mma)-", "", from_id)  # MLB-AtlantaBraves
-                for n in dict.fromkeys(names + [from_id, no_league]):
+                camel = name_from_id(re.sub(r"(?<=[a-z])(?=[A-Z])", " ", cid))  # 'HuntChannel.us' -> 'hunt channel'
+                no_dash = [re.sub(r"^\s*[a-z]{2}\s+-\s+", "", n, flags=re.I) for n in names]  # 'US - Hunt Channel'
+                for n in dict.fromkeys(names + no_dash + [from_id, no_league, camel]):
                     k = norm(n)
                     if k:
                         self.by_norm.setdefault(k, []).append((src, cid))
@@ -380,8 +399,10 @@ class Index:
             same = [c for c in cands if country_of_id(c[1]) == cc]
             if same:
                 return same[0]
-            if any(country_of_id(c[1]) for c in cands):
-                return None  # only other countries' channels: don't guess
+            neutral = [c for c in cands if not country_of_id(c[1])]  # Pluto/Plex/Roku ids carry no country
+            if neutral:
+                return neutral[0]
+            return None  # only other countries' channels: don't guess
         return cands[0]
 
     def match(self, ch, cutoff):
@@ -389,6 +410,12 @@ class Index:
         if ch["tvg_id"] and ch["tvg_id"].lower() in self.by_id:
             src, cid = self.by_id[ch["tvg_id"].lower()]
             return src, cid, "id", 1.0, ""
+        alias = RENAMED.get(norm(ch["name"]))  # renamed networks, plain 'CBS HD' = the New York station
+        if alias:
+            hit = self.by_call.get(alias) if alias.isupper() else \
+                (self._pick(self.by_norm[alias], ch["cc"]) if alias in self.by_norm else None)
+            if hit:
+                return hit[0], hit[1], "name", 0.95, f"alias {alias}"
         east = re.sub(r"\s*\(?\beast\b\)?", "", ch["name"], flags=re.I)  # 'X EAST' is the main feed of X
         for nm in (ch["tvg_name"], ch["name"], east if east != ch["name"] else ""):
             k = norm(nm)
@@ -633,7 +660,7 @@ def main():
             if not keys:
                 continue
             start, stop = parse_time(el.get("start", "")), parse_time(el.get("stop", ""))
-            if not start or start >= hi or (stop and stop <= lo):
+            if not start or start >= hi or (stop and stop <= lo) or is_placeholder(el):
                 continue
             enrich_game_title(el)
             el.set("channel", "@@KEY@@")
