@@ -156,8 +156,10 @@ def norm(name):
     """'US: ESPN 2 FHD ᴿᴬᵂ' -> 'espn2'. Keeps east/west/pacific (different schedules)."""
     s = unicodedata.normalize("NFKD", name or "")
     s = "".join(c for c in s if not unicodedata.combining(c)).lower()  # 'Español' -> 'espanol'
+    s = re.sub(r"^\s*4k\s*[:|]\s*", "", s)  # '4K: ESPN UHD 3840P' group prefix
     s = PREFIX.sub("", s)
     s = re.sub(r"\(\s*[a-z]\s*\)", " ", s)  # feed tags '(A)', '(D)', '(H)'
+    s = re.sub(r"\b(\d{3,4}p|hdr|uhd/4k)\b", " ", s)  # '3840P', 'HDR/UHD/4K'
     s = s.replace("&", " and ").replace("+", " plus ")
     s = re.sub(r"[^a-z0-9 ]", " ", s)
     s = JUNK.sub(" ", s)
@@ -258,7 +260,7 @@ def stream_elements(path, tag):
 SKIP_EMPTY = True  # config "skip_empty_channels": false turns it off (tests)
 # filler some guides put on dead or part-time channels: not real listings (the channel counts as empty)
 PLACEHOLDER = re.compile(r"^\s*(sign[\s-]?off|no events? today|no events?|channel no longer available|off[\s-]?air|"
-                         r"no (programme |program )?information( available)?)\s*$", re.I)
+                         r"no data( available)?|no (programme |program )?information( available)?)\s*$", re.I)
 
 
 def is_placeholder(el):
