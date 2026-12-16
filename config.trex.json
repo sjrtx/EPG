@@ -155,5 +155,6 @@
   "fuzzy_cutoff": 0.88,
   "map": "channel_map.trex.csv",
   "output": "public/trex.xml.gz",
-  "plain_output": "public/trex.xml"
+  "plain_output": "public/trex.xml",
+  "other_channels_from": "trex"
 }

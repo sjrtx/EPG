@@ -155,5 +155,6 @@
   "fuzzy_cutoff": 0.88,
   "map": "channel_map.csv",
   "output": "public/guide.xml.gz",
-  "plain_output": "public/guide.xml"
+  "plain_output": "public/guide.xml",
+  "other_channels_from": "provider"
 }

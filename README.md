@@ -38,3 +38,5 @@ or `skip` for channels that should have no guide. Those rows are never overwritt
 
 ## TiviMate
 Settings > Playlists > (your playlist) > EPG sources > add `https://sjrtx.github.io/EPG/guide.xml.gz`, update every 24 hours.
+
+Channels outside `include_groups` (other countries, PPV, 24/7) get the service's own listings (about 1 day), in the zipped guides only (`other_channels_from`).

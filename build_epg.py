@@ -665,6 +665,37 @@ def group_ok(group, cfg):
     return not any(re.search(p, group, re.I) for p in exc)
 
 
+def service_listings(path, chans, lo, hi):
+    """{playlist key: [(start, stop, XML)]} for chans, linked by guide id or by the exact channel name."""
+    by_id, by_name, links = {}, {}, {}
+    for k, c in chans.items():
+        (by_id if c["tvg_id"] else by_name).setdefault((c["tvg_id"] or c["name"]).lower(), []).append(k)
+    for el in stream_elements(path, "channel"):
+        cid = el.get("id") or ""
+        keys = list(by_id.get(cid.lower(), [])) + [k for d in el.findall("display-name")
+                                                  for k in by_name.get((d.text or "").strip().lower(), [])]
+        if keys:
+            links.setdefault(cid, set()).update(keys)
+    found = {}
+    for el in stream_elements(path, "programme"):
+        cid = el.get("channel")
+        if cid not in links:
+            continue
+        start, stop = parse_time(el.get("start", "")), parse_time(el.get("stop", ""))
+        if not start or start >= hi or (stop and stop <= lo) or is_placeholder(el):
+            continue
+        slim(el)
+        el.set("channel", "@@KEY@@")
+        found.setdefault(cid, []).append((start, stop or start, ET.tostring(el, encoding="unicode").strip()))
+    out = {}
+    for cid, ps in found.items():
+        ps = no_overlaps(sorted(ps, key=lambda p: p[0]))
+        for k in links[cid]:
+            if len(ps) > len(out.get(k, [])):
+                out[k] = ps
+    return out
+
+
 def main():
     cfg_path = sys.argv[sys.argv.index("--config") + 1] if "--config" in sys.argv else "config.json"
     cfg_path = cfg_path if os.path.isabs(cfg_path) else os.path.join(ROOT, cfg_path)
@@ -853,6 +884,14 @@ def main():
             copied += 1
     if copied:
         print(f"Copied: {copied} channels without listings got the listings of the same channel elsewhere in the list")
+    # every other channel in the playlist (other countries, PPV, 24/7): the service's own listings as they are
+    rest, rest_listings = {}, {}
+    own = cfg.get("other_channels_from")
+    if own in paths:
+        rest = {c["key"]: c for c in all_chans if c["key"] not in by_key and not re.match(r"\s*#{3,}", c["name"])}
+        rest_listings = service_listings(paths[own], rest, lo, hi)
+        n = sum(1 for ps in rest_listings.values() if any(p[0] <= now < p[1] for p in ps))
+        print(f"Other channels: {len(rest_listings)} of {len(rest)} have listings in the service's own guide ({n} have a show on now)")
     with_data = set(listings)
     # GitHub refuses files over 100 MB: if the guide gets close, drop the furthest hours
     limit = float(cfg.get("max_mb", 92)) * 1e6
@@ -888,15 +927,16 @@ def main():
                     by_key[r["key"]]["logo"] = CALL_LOGOS[cs][1]
                     break
     save_logos(by_key, cfg)
-    def write(f, before):
+    def write(f, before, also=None):
+        shown = {k: by_key[k] for k in with_data}
+        shown.update({k: rest[k] for k in also or {}})
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="iptv-epg">\n')
-        for k in sorted(with_data, key=lambda k: by_key[k]["name"].lower()):
-            c = by_key[k]
+        for k, c in sorted(shown.items(), key=lambda kc: kc[1]["name"].lower()):
             f.write(f"<channel id={quoteattr(k)}><display-name>{escape(c['name'])}</display-name>")
             if c["logo"]:
                 f.write(f"<icon src={quoteattr(c['logo'])}/>")
             f.write("</channel>\n")
-        for k, ps in listings.items():
+        for k, ps in list(listings.items()) + list((also or {}).items()):
             chan = "channel=" + quoteattr(k)
             for start, _, p in ps:
                 if start < before:
@@ -904,7 +944,7 @@ def main():
         f.write("</tv>\n")
 
     with gzip.open(out_path, "wt", encoding="utf-8") as f:
-        write(f, hi)
+        write(f, hi, rest_listings)  # the plain copy has no room for the other channels
     if cfg.get("plain_output"):
         with open(os.path.join(ROOT, cfg["plain_output"]), "w", encoding="utf-8", newline="\n") as f:
             write(f, cut)
