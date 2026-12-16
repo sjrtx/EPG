@@ -522,7 +522,16 @@ class Index:
                     out += self.all_call.get(calls[0], [])
         return [c for c in dict.fromkeys(out) if c != (src, cid)][:limit]
 
-    def _pick(self, cands, cc):
+    def _pick(self, cands, cc, want=""):
+        # feeds mislabel channels (AMC.us named 'AMC PLUS', MeTvToons.us named 'ME TV'): an id that says the
+        # channel's own name wins over one that only carries it as a label
+        if want:
+            cands = sorted(cands, key=lambda c: norm(name_from_id(c[1])) != want)
+        if cc in ("uk", "ie"):  # US and Latin American feeds use ids without a country
+            cands = [c for c in cands if country_of_id(c[1]) or not (c[0].endswith("-us") or c[0].startswith("epgtalk")
+                     or re.match(r"(?!UK|IE)[A-Z]{2,4}\||(la|mx|ca|us)\.", c[1]))]
+            if not cands:
+                return None
         if cc:
             same = [c for c in cands if country_of_id(c[1]) == cc]
             if same:
@@ -547,7 +556,7 @@ class Index:
         for nm in (ch["tvg_name"], ch["name"], east if east != ch["name"] else ""):
             k = norm(nm)
             if k in self.by_norm:
-                hit = self._pick(self.by_norm[k], ch["cc"])
+                hit = self._pick(self.by_norm[k], ch["cc"], k)
                 if hit:
                     return hit[0], hit[1], "name", 0.95, ""
         if ch["cc"] in ("", "us", "ca", "mx"):
@@ -567,7 +576,7 @@ class Index:
                 continue
             if cand[:3] != k[:3]:  # 'NHL Network' is not 'MLB Network', 'Cine' is not 'CNN'
                 continue
-            hit = self._pick(self.by_norm[cand], ch["cc"])
+            hit = self._pick(self.by_norm[cand], ch["cc"], cand)
             score = difflib.SequenceMatcher(None, k, cand).ratio()
             if hit and score > best_score:
                 best, best_score = hit, score
