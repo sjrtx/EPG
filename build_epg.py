@@ -40,6 +40,7 @@ def expand(s):
 
 RETRY_WAITS = (60, 120)  # seconds before the 2nd and 3rd try of a failed download
 RETRY_BUDGET = 8 * 60    # most seconds one build may lose to failed downloads (the daily task is stopped after 1 h)
+MAX_DOWNLOAD = 12 * 60   # a download crawling longer than this counts as failed (Strong8K's took 10 min on 12/15)
 retry_spent = 0.0
 
 
@@ -53,13 +54,18 @@ def describe_error(e):
 
 
 def download(url, dest):
+    stop_at = time.monotonic() + MAX_DOWNLOAD
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (iptv-epg builder)"})
     with urllib.request.urlopen(req, timeout=300) as r, open(dest, "wb") as f:
         while True:
-            chunk = r.read(1 << 20)
+            chunk = r.read1(1 << 20)  # read1: whatever has arrived, so the time limit is checked on slow links too
             if not chunk:
                 break
             f.write(chunk)
+            if time.monotonic() > stop_at:
+                raise TimeoutError
+        if r.length:  # read1 does not complain when the server hangs up early
+            raise http.client.IncompleteRead(b"", r.length)
 
 
 def fetch(src, dest, label="download"):
