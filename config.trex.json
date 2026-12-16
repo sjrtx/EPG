@@ -6,10 +6,6 @@
       "url": "${TREX_EPG_URL}"
     },
     {
-      "name": "myepg",
-      "url": "${MYEPG_URL}"
-    },
-    {
       "name": "epgshare-us",
       "url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"
     },
@@ -20,6 +16,22 @@
     {
       "name": "epgshare-us-locals",
       "url": "https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz"
+    },
+    {
+      "name": "iptvepg-us",
+      "url": "https://iptv-epg.org/files/epg-us.xml.gz"
+    },
+    {
+      "name": "epgtalk-us",
+      "url": "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/US_guide.xml.gz"
+    },
+    {
+      "name": "epgtalk-sports",
+      "url": "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Sports_guide.xml.gz"
+    },
+    {
+      "name": "provider",
+      "url": "${PROVIDER_EPG_URL}"
     },
     {
       "name": "pluto",
@@ -60,6 +72,62 @@
     {
       "name": "epgshare-ie",
       "url": "https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz"
+    },
+    {
+      "name": "xumo",
+      "url": "https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz"
+    },
+    {
+      "name": "tubi",
+      "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml"
+    },
+    {
+      "name": "lg",
+      "url": "https://raw.githubusercontent.com/BuddyChewChew/fast-channels/main/lg/epg.xml"
+    },
+    {
+      "name": "localnow",
+      "url": "https://raw.githubusercontent.com/BuddyChewChew/fast-channels/main/localnow/epg.xml"
+    },
+    {
+      "name": "roku2",
+      "url": "https://raw.githubusercontent.com/BuddyChewChew/fast-channels/main/roku/roku-epg.xml"
+    },
+    {
+      "name": "tcl",
+      "url": "https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/main/tcl_epg.xml"
+    },
+    {
+      "name": "airy",
+      "url": "https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.xml"
+    },
+    {
+      "name": "plexus2",
+      "url": "https://raw.githubusercontent.com/BuddyChewChew/plex-alt-fast-channels/main/playlists/plex_us.xml.gz"
+    },
+    {
+      "name": "epgtalk-free",
+      "url": "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/FreeTV_guide.xml.gz"
+    },
+    {
+      "name": "es-fanduel",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_FANDUEL1.xml.gz"
+    },
+    {
+      "name": "es-peacock",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_PEACOCK1.xml.gz"
+    },
+    {
+      "name": "epgtalk-local",
+      "url": "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/US_local_guide.xml.gz"
+    },
+    {
+      "name": "epgpw-us",
+      "url": "https://epg.pw/xmltv/epg_US.xml.gz"
+    },
+    {
+      "name": "epgtalk-latino",
+      "url": "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Latino_guide.xml.gz"
     }
   ],
   "include_groups": [
@@ -83,8 +151,9 @@
     "logos.myepg.top"
   ],
   "logo_base": "https://raw.githubusercontent.com/sjrtx/EPG/main/logos/",
-  "days": 7,
+  "days": 3,
   "fuzzy_cutoff": 0.88,
   "map": "channel_map.trex.csv",
-  "output": "public/trex.xml.gz"
+  "output": "public/trex.xml.gz",
+  "plain_output": "public/trex.xml"
 }

@@ -7,7 +7,7 @@ Builds guides on this PC every day at 12:00 and publishes them for TiviMate:
 Each run re-reads both channel lists, so new, removed and renamed channels are picked up automatically;
 the log lists what changed. If one service fails, its previous guide stays online.
 
-Listings reach about 2 days ahead (that is all myepg/epgshare publish; `days` in config.json is only a cap),
+Guides go up to 3 days ahead (`days` in config.json), as far as the sources publish for each channel. `s.xml.gz` / `t.xml.gz` (zipped, all days) and `s.xml` / `t.xml` (plain, cut to fit GitHub's 100 MB limit),
 so TiviMate must refresh every 24 hours. Two missed daily runs in a row = blank guide until the next run.
 
 The provider blocks GitHub's servers, so the build runs here; GitHub only hosts the finished file
@@ -22,7 +22,7 @@ The provider blocks GitHub's servers, so the build runs here; GitHub only hosts 
 - Scheduled task **IPTV EPG daily** (Task Scheduler): runs `run_daily.ps1` at 12:00; if the PC was off, as soon as it is on.
 
 ## Matching order
-1. myepg (built for this provider: names match exactly), then provider EPG, then epgshare US / sports / locals.
+1. The service's own EPG, then epgshare US / sports / locals, iptv-epg.org, EPGTalk, the other service's EPG, then the free-streaming guides. myepg ended 12/16/26. Name fixes live in `aliases.csv`.
 2. Per channel: same ID, then same cleaned-up name, then station call sign (KHOU, KPRC...), then close spelling.
 
 ## Fixing a channel

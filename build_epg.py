@@ -300,9 +300,22 @@ def stream_elements(path, tag):
                 root.clear()
 
 
+def no_overlaps(progs):
+    """[(start, stop, XML)] sorted by start: one show per start time, each ending when the next begins."""
+    out = []
+    for p in progs:
+        if out and p[0] <= out[-1][0]:
+            continue
+        if out and out[-1][1] > p[0]:
+            a, _, x = out[-1]
+            out[-1] = (a, p[0], re.sub(r'stop="[^"]*"', p[0].astimezone(UTC).strftime('stop="%Y%m%d%H%M%S +0000"'), x, count=1))
+        out.append(p)
+    return out
+
+
 SKIP_EMPTY = True  # config "skip_empty_channels": false turns it off (tests)
 # filler some guides put on dead or part-time channels: not real listings (the channel counts as empty)
-PLACEHOLDER = re.compile(r"^\s*(sign[\s-]?off|no events? today|no events?|channel no longer available|off[\s-]?air|"
+PLACEHOLDER = re.compile(r"^\s*(sign(ing)?[\s-]?off|no events? today|no events?|channel no longer available|off[\s-]?air|"
                          r"no data( available)?|no (programme |program )?information( available)?)\s*$", re.I)
 
 
@@ -388,6 +401,24 @@ def game_teams(desc):
     return None
 
 
+def slim(el):
+    """Only what the TV shows: the plain .xml copies must stay under GitHub's 100 MB per file."""
+    cats = 0
+    for c in list(el):
+        if c.tag == "category":
+            cats += 1
+        if c.tag not in ("title", "sub-title", "desc", "category", "new", "live") or (c.tag == "category" and cats > 2):
+            el.remove(c)
+            continue
+        c.attrib.clear()
+        c.tail = None
+        if c.tag == "desc" and c.text and len(c.text) > 220:
+            c.text = c.text[:220].rsplit(" ", 1)[0] + "\u2026"
+    el.text = None
+    for a in [a for a in el.attrib if a not in ("start", "stop", "channel")]:
+        del el.attrib[a]
+
+
 def enrich_game_title(el):
     title_el = el.find("title")
     if title_el is None or not title_el.text:
@@ -407,37 +438,89 @@ def enrich_game_title(el):
         teams = game_teams(el.findtext("desc"))
     if teams and teams.lower() not in title.lower():
         title_el.text = f"{title}: {teams}"
-# norm(name) -> norm name of what the channel is now, or an UPPERCASE call sign
-RENAMED = {
-    "nbcsportschicago": "chicagosportsnetwork",          # became Chicago Sports Network (CHSN) in 2024
-    "nbcsportschicagoplus": "chicagosportsnetworkplus",
-    "attsportsnetsouthwest": "spacecityhomenetwork",     # became Space City Home Network in 2023
-    "cbs": "WCBS", "nbc": "WNBC", "abc": "WABC", "fox": "WNYW",  # bare network feeds are the New York stations
-}
+# aliases.csv: cleaned-up playlist name (norm) -> what to look for, best first, '|' between choices:
+# another cleaned-up name, or an UPPERCASE call sign. Renamed networks, 'FOX SPORTS MIDWEST', 'CBS HD', regional UK feeds...
+def load_aliases():
+    path = os.path.join(ROOT, "aliases.csv")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        return {r["name"]: r["look_for"].split("|") for r in csv.DictReader(f)}
+
+
+RENAMED = load_aliases()
+
+
+SUBCHANNEL = re.compile(r"\b[KWXC][A-Z]{2,3}-?(?:DT|TV|LD|CD|LP)?[2-9]\b", re.I)  # KTRK-DT2: other programmes
 
 
 class Index:
     def __init__(self, sources):  # sources: [(src_name, {id: [names]})] in priority order
         self.by_id, self.by_norm, self.by_call = {}, {}, {}
+        self.all_id, self.all_call = {}, {}  # every source with that id / call sign, in priority order
         for src, chans in sources:
             for cid, names in chans.items():
+                if cid.endswith(".sxm"):  # SiriusXM radio
+                    continue
                 self.by_id.setdefault(cid.lower(), (src, cid))
+                self.all_id.setdefault(cid.lower(), []).append((src, cid))
                 from_id = name_from_id(cid)
                 no_league = re.sub(r"^(mlb|milb|nba|wnba|nhl|nfl|mls|nwsl|ncaa|mma)-", "", from_id)  # MLB-AtlantaBraves
                 camel = name_from_id(re.sub(r"(?<=[a-z])(?=[A-Z])", " ", cid))  # 'HuntChannel.us' -> 'hunt channel'
                 no_dash = [re.sub(r"^\s*[a-z]{2}\s+-\s+", "", n, flags=re.I) for n in names]  # 'US - Hunt Channel'
                 for n in dict.fromkeys(names + no_dash + [from_id, no_league, camel]):
                     k = norm(n)
-                    if k:
+                    if k and not k.isdigit():  # some feeds list the channel number as a name
                         self.by_norm.setdefault(k, []).append((src, cid))
                     m = CALL.match(n.strip().upper())  # station guides start with the call sign
                     if m and m.group(1) not in CALL_STOP and len(m.group(1)) >= 4:
                         self.by_call.setdefault(m.group(1), (src, cid))
+                        if not SUBCHANNEL.search(n) and not SUBCHANNEL.search(cid):
+                            self.all_call.setdefault(m.group(1), []).append((src, cid))
+                m4 = re.match(r"(?:ABC|CBS|NBC|FOX|PBS|CW|MNT|MYN|ION|IND|Telemundo|Univision|UniMas)([KW][A-Z]{2,3})\.us$", cid)
+                if m4:
+                    self.by_call.setdefault(m4.group(1), (src, cid))
+                    self.all_call.setdefault(m4.group(1), []).append((src, cid))
                 # 'WLS-DT.us_locals1', 'KONG-DT.us_locals1': a station id, so stop-list words (KONG, KING) count
                 m3 = re.match(r"([KW][A-Z]{2,3})-(?:DT|TV|LD|CD)\b", cid.upper())
                 if m3:
                     self.by_call.setdefault(m3.group(1), (src, cid))
-        self.keys = list(self.by_norm)
+                    if not SUBCHANNEL.search(cid):
+                        self.all_call.setdefault(m3.group(1), []).append((src, cid))
+        self.keys = {}  # first 3 letters -> names (fuzzy matches must share them)
+        for k in self.by_norm:
+            self.keys.setdefault(k[:3], []).append(k)
+
+    def alias_hits(self, ch):
+        """aliases.csv entries for this channel, the channel's own country first."""
+        for target in RENAMED.get(norm(ch["name"]), []):
+            if target.startswith("id:"):
+                if target[3:].lower() in self.by_id:
+                    return [self.by_id[target[3:].lower()]]
+                continue
+            hits = (self.all_call.get(target) or [h for h in [self.by_call.get(target)] if h]) if target.isupper() \
+                else self.by_norm.get(target, [])
+            if hits:
+                return sorted(dict.fromkeys(hits), key=lambda c: (country_of_id(c[1]) != ch["cc"], bool(country_of_id(c[1]))))
+        return []
+
+    def alternates(self, ch, src, cid, limit=5):
+        """Other sources' entries for the same channel (same id, same name or same call sign): they carry on
+        where the matched source's listings end."""
+        out = list(self.all_id.get(cid.lower(), []))
+        aliased = self.alias_hits(ch)
+        out += aliased
+        if not aliased:
+            cands = self.by_norm.get(norm(ch["name"]), [])
+            if ch["cc"]:
+                cands = [c for c in cands if country_of_id(c[1]) == ch["cc"]] \
+                    or [c for c in cands if not country_of_id(c[1])]
+            out += cands
+            if ch["cc"] in ("", "us", "ca", "mx"):
+                calls = call_signs(PREFIX.sub("", ch["name"])) or [c for c in [station_call(ch["name"])] if c]
+                if len(calls) == 1:
+                    out += self.all_call.get(calls[0], [])
+        return [c for c in dict.fromkeys(out) if c != (src, cid)][:limit]
 
     def _pick(self, cands, cc):
         if cc:
@@ -455,12 +538,11 @@ class Index:
         if ch["tvg_id"] and ch["tvg_id"].lower() in self.by_id:
             src, cid = self.by_id[ch["tvg_id"].lower()]
             return src, cid, "id", 1.0, ""
-        alias = RENAMED.get(norm(ch["name"]))  # renamed networks, plain 'CBS HD' = the New York station
-        if alias:
-            hit = self.by_call.get(alias) if alias.isupper() else \
-                (self._pick(self.by_norm[alias], ch["cc"]) if alias in self.by_norm else None)
-            if hit:
-                return hit[0], hit[1], "name", 0.95, f"alias {alias}"
+        hits = self.alias_hits(ch)
+        if not hits and "-" in RENAMED.get(norm(ch["name"]), []):
+            return "", "", "none", 0.0, "no source has this channel"
+        if hits:
+            return hits[0][0], hits[0][1], "name", 0.95, "alias"
         east = re.sub(r"\s*\(?\beast\b\)?", "", ch["name"], flags=re.I)  # 'X EAST' is the main feed of X
         for nm in (ch["tvg_name"], ch["name"], east if east != ch["name"] else ""):
             k = norm(nm)
@@ -480,7 +562,7 @@ class Index:
         k = norm(ch["name"])
         digits = re.findall(r"\d+", k)
         best, best_score = None, 0.0
-        for cand in difflib.get_close_matches(k, self.keys, n=5, cutoff=0.6) if k else []:
+        for cand in difflib.get_close_matches(k, self.keys.get(k[:3], []), n=5, cutoff=0.6) if len(k) > 5 else []:
             if re.findall(r"\d+", cand) != digits:  # 'Overflow 2' is not 'Overflow'
                 continue
             if cand[:3] != k[:3]:  # 'NHL Network' is not 'MLB Network', 'Cine' is not 'CNN'
@@ -688,30 +770,51 @@ def main():
         w.writeheader()
         w.writerows(keep_saved.get(r["key"], r) for r in rows)
 
-    # wanted[source][epg_id] -> [playlist keys]
-    wanted = {}
-    for r in rows:
-        if r["method"] == "skip" or not r["epg_id"] or r["source"] not in live:
-            continue
-        wanted.setdefault(r["source"], {}).setdefault(r["epg_id"], []).append(r["key"])
-
     # 4. programmes
     now = dt.datetime.now(UTC)
     lo, hi = now - dt.timedelta(hours=6), now + dt.timedelta(days=int(cfg.get("days", 3)))
-    listings = {}  # playlist key -> [programme XML with channel="@@KEY@@"]
-    for src, ids in wanted.items():
+    found = {}  # (source, epg_id) -> [(start, stop, programme XML with channel="@@KEY@@")]
+    by_key = {c["key"]: c for c in chans}
+    feeds = {}  # playlist key -> [(source, epg_id), ...]: the match first, then other sources with the same channel
+    for r in rows:
+        if r["method"] in ("skip", "divider") or r["key"] not in by_key:
+            continue
+        if r["epg_id"] and r["source"] in live:
+            feeds[r["key"]] = [(r["source"], r["epg_id"])] + idx.alternates(by_key[r["key"]], r["source"], r["epg_id"])
+    need = {}
+    for fs in feeds.values():
+        for src, cid in fs:
+            need.setdefault(src, set()).add(cid)
+    for src, ids in need.items():
         for el in stream_elements(paths[src], "programme"):
-            keys = ids.get(el.get("channel"))
-            if not keys:
+            cid = el.get("channel")
+            if cid not in ids:
                 continue
             start, stop = parse_time(el.get("start", "")), parse_time(el.get("stop", ""))
             if not start or start >= hi or (stop and stop <= lo) or is_placeholder(el):
                 continue
             enrich_game_title(el)
+            slim(el)
             el.set("channel", "@@KEY@@")
-            p = ET.tostring(el, encoding="unicode").strip()
-            for k in keys:
-                listings.setdefault(k, []).append(p)
+            found.setdefault((src, cid), []).append((start, stop or start, ET.tostring(el, encoding="unicode").strip()))
+    for v in found.values():
+        v.sort(key=lambda p: p[0])
+    listings, extended = {}, 0  # playlist key -> [(start, stop, XML)]
+    for k, fs in feeds.items():
+        out = []
+        for n, f in enumerate(fs):
+            end = max((p[1] for p in out), default=None)
+            if end and end >= hi - dt.timedelta(hours=3):
+                break
+            more = [p for p in found.get(f, []) if end is None or p[0] >= end]
+            # a later source only continues the schedule: no big hole between the two
+            if more and (end is None or more[0][0] - end <= dt.timedelta(hours=6)):
+                extended += bool(out)
+                out = out + more
+        if out:
+            listings[k] = no_overlaps(out)
+    if extended:
+        print(f"Extended: {extended} times a channel's listings were continued from another source")
 
     # same channel listed twice ('TV: DALLAS, TX KTVT CBS 11' / 'US: CBS (KTVT)'): a channel left without
     # listings copies the listings of the one that has them (same call sign, or same cleaned-up name)
@@ -742,7 +845,23 @@ def main():
     if copied:
         print(f"Copied: {copied} channels without listings got the listings of the same channel elsewhere in the list")
     with_data = set(listings)
-    progs = [p.replace('channel="@@KEY@@"', "channel=" + quoteattr(k), 1) for k in listings for p in listings[k]]
+    # GitHub refuses files over 100 MB: if the guide gets close, drop the furthest hours
+    limit = float(cfg.get("max_mb", 92)) * 1e6
+    size = {}
+    for k, ps in listings.items():
+        for start, _, p in ps:
+            size[start] = size.get(start, 0) + len(p.encode("utf-8")) + len(k.encode("utf-8")) - 6
+    total = sum(size.values())
+    cut, plain_total = hi, total
+    while plain_total > limit:
+        cut -= dt.timedelta(hours=2)
+        plain_total = sum(v for t, v in size.items() if t < cut)
+    n_progs = sum(len(ps) for ps in listings.values())
+
+    ahead = sorted((max(p[1] for p in ps) - now).total_seconds() / 86400 for ps in listings.values())
+    if ahead:
+        print("Reach: " + ", ".join(f"{sum(a >= d for a in ahead)} channels have {d}+ days" for d in (1, 2, 3, 4) if d <= cfg.get("days", 3))
+              + f"; about {total / 1e6:.0f} MB")
 
     # 5. write
     out_path = os.path.join(ROOT, cfg.get("output", "public/guide.xml.gz"))
@@ -760,7 +879,7 @@ def main():
                     by_key[r["key"]]["logo"] = CALL_LOGOS[cs][1]
                     break
     save_logos(by_key, cfg)
-    with gzip.open(out_path, "wt", encoding="utf-8") as f:
+    def write(f, before):
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="iptv-epg">\n')
         for k in sorted(with_data, key=lambda k: by_key[k]["name"].lower()):
             c = by_key[k]
@@ -768,19 +887,30 @@ def main():
             if c["logo"]:
                 f.write(f"<icon src={quoteattr(c['logo'])}/>")
             f.write("</channel>\n")
-        for p in progs:
-            f.write(p + "\n")
+        for k, ps in listings.items():
+            chan = "channel=" + quoteattr(k)
+            for start, _, p in ps:
+                if start < before:
+                    f.write(p.replace('channel="@@KEY@@"', chan, 1) + "\n")
         f.write("</tv>\n")
+
+    with gzip.open(out_path, "wt", encoding="utf-8") as f:
+        write(f, hi)
+    if cfg.get("plain_output"):
+        with open(os.path.join(ROOT, cfg["plain_output"]), "w", encoding="utf-8", newline="\n") as f:
+            write(f, cut)
+        if cut < hi:
+            print(f"Plain .xml copy: {(cut - now).total_seconds() / 86400:.1f} days ahead ({plain_total / 1e6:.0f} MB); the zipped guide has all days")
 
     counts = {}
     for r in rows:
         counts[r["method"]] = counts.get(r["method"], 0) + 1
     no_data = sum(1 for r in rows if r["method"] not in ("skip", "none", "divider") and r["key"] not in with_data)
     print(f"Matched: {counts}")
-    print(f"Guide: {len(with_data)} channels, {len(progs)} programmes -> {os.path.relpath(out_path, ROOT)}")
+    print(f"Guide: {len(with_data)} channels, {n_progs} programmes -> {os.path.relpath(out_path, ROOT)}")
     if no_data:
         print(f"Note: {no_data} matched channels had no programmes in the window")
-    if not progs:
+    if not n_progs:
         sys.exit("Guide came out empty; not publishing it.")
 
 

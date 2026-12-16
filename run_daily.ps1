@@ -1,6 +1,6 @@
 # Daily EPG build on this PC, published to GitHub Pages:
-#   Strong8K: https://sjrtx.github.io/EPG/guide.xml.gz
-#   Trex:     https://sjrtx.github.io/EPG/trex.xml.gz
+#   Strong8K: http://sjrtx.github.io/EPG/s.xml.gz
+#   Trex:     http://sjrtx.github.io/EPG/t.xml.gz
 # Run by the "IPTV EPG daily" scheduled task. Log: logs\last_run.log
 # One service failing keeps its previous guide online; the other still updates.
 $ErrorActionPreference = 'Stop'
@@ -30,6 +30,7 @@ try {
 
     # 2. keep the channel maps (your fixes + new matches) in the repo
     foreach ($p in $Profiles) { if (Test-Path $p.Map) { & $Git add $p.Map } }
+    & $Git add aliases.csv
     if (Test-Path "$Root\logos") { & $Git add logos }   # saved logos are served from the repo
     & $Git diff --cached --quiet
     if ($LASTEXITCODE -ne 0) {
@@ -41,19 +42,15 @@ try {
     $Pub = Join-Path $env:TEMP 'epg-publish'
     if (Test-Path $Pub) { Remove-Item -Recurse -Force $Pub }
     New-Item -ItemType Directory $Pub | Out-Null
-    Copy-Item "$Root\public\*.xml.gz" $Pub
-    # uncompressed copies too: players that judge compression by the link's ending (short links) need plain .xml
-    foreach ($gz in Get-ChildItem "$Pub\*.xml.gz") {
-        $in = [IO.File]::OpenRead($gz.FullName)
-        $out = [IO.File]::Create(($gz.FullName -replace '\.gz$', ''))
-        $z = New-Object IO.Compression.GZipStream($in, [IO.Compression.CompressionMode]::Decompress)
-        $z.CopyTo($out); $z.Close(); $out.Close(); $in.Close()
-        # TiviMate failed on gzip behind the is.gd links: serve plain XML at the .xml.gz addresses too
-        Copy-Item ($gz.FullName -replace '\.gz$', '') $gz.FullName -Force
+    # s = Strong8K, t = Trex. s.xml.gz / t.xml.gz are real gzip with every day (TiviMate loads these, confirmed 12/16/26);
+    # s.xml / t.xml are plain, cut to fit GitHub's 100 MB. guide.* / trex.* are the older addresses, plain XML at both
+    # (gzip failed behind the is.gd links).
+    foreach ($g in @(@('guide', 's'), @('trex', 't'))) {
+        if (Test-Path "$Root\public\$($g[0]).xml.gz") { Copy-Item "$Root\public\$($g[0]).xml.gz" "$Pub\$($g[1]).xml.gz" }
+        if (Test-Path "$Root\public\$($g[0]).xml") {
+            foreach ($n in "$($g[1]).xml", "$($g[0]).xml", "$($g[0]).xml.gz") { Copy-Item "$Root\public\$($g[0]).xml" "$Pub\$n" }
+        }
     }
-    # short names, no link shortener needed (VPN blockers often block is.gd): /s.xml = Strong8K, /t.xml = Trex
-    if (Test-Path "$Pub\guide.xml") { Copy-Item "$Pub\guide.xml" "$Pub\s.xml" }
-    if (Test-Path "$Pub\trex.xml")  { Copy-Item "$Pub\trex.xml"  "$Pub\t.xml" }
     New-Item -ItemType File "$Pub\.nojekyll" | Out-Null
     & $Git -C $Pub init -q -b gh-pages
     & $Git -C $Pub add -A
