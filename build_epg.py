@@ -14,12 +14,15 @@ import csv
 import datetime as dt
 import difflib
 import gzip
+import http.client
 import json
 import os
 import re
 import sys
 import tempfile
+import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -35,15 +38,49 @@ def expand(s):
     return re.sub(r"\$\{(\w+)\}", lambda m: os.environ.get(m.group(1), ""), s or "").strip()
 
 
-def fetch(src, dest):
+RETRY_WAITS = (60, 120)  # seconds before the 2nd and 3rd try of a failed download
+RETRY_BUDGET = 8 * 60    # most seconds one build may lose to failed downloads (the daily task is stopped after 1 h)
+retry_spent = 0.0
+
+
+def describe_error(e):
+    """'HTTP 503 Service Unavailable' / 'URLError: gaierror 11001'. Never the URL: it contains the login."""
+    if isinstance(e, urllib.error.HTTPError):
+        return f"HTTP {e.code} {http.client.responses.get(e.code, '')}".strip()
+    if isinstance(e, urllib.error.URLError) and isinstance(e.reason, Exception):
+        return f"URLError: {type(e.reason).__name__} {getattr(e.reason, 'errno', None) or ''}".strip()
+    return type(e).__name__
+
+
+def download(url, dest):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (iptv-epg builder)"})
+    with urllib.request.urlopen(req, timeout=300) as r, open(dest, "wb") as f:
+        while True:
+            chunk = r.read(1 << 20)
+            if not chunk:
+                break
+            f.write(chunk)
+
+
+def fetch(src, dest, label="download"):
+    global retry_spent
     if re.match(r"https?://", src, re.I):
-        req = urllib.request.Request(src, headers={"User-Agent": "Mozilla/5.0 (iptv-epg builder)"})
-        with urllib.request.urlopen(req, timeout=300) as r, open(dest, "wb") as f:
-            while True:
-                chunk = r.read(1 << 20)
-                if not chunk:
-                    break
-                f.write(chunk)
+        for n, wait in enumerate(RETRY_WAITS + (None,), 1):
+            began = time.monotonic()
+            try:
+                download(src, dest)
+                if n > 1:
+                    print(f"{label}: worked on try {n}", flush=True)
+                break
+            except Exception as e:
+                retry_spent += time.monotonic() - began
+                # 401/404/410: wrong login or address, trying again won't help
+                final = wait is None or getattr(e, "code", None) in (401, 404, 410)
+                if final or retry_spent + wait > RETRY_BUDGET:
+                    raise
+                print(f"{label}: try {n} failed ({describe_error(e)}); trying again in {wait} s", flush=True)
+                time.sleep(wait)
+                retry_spent += wait
     else:
         path = src if os.path.isabs(src) else os.path.join(ROOT, src)
         with open(path, "rb") as i, open(dest, "wb") as f:
@@ -222,7 +259,7 @@ def xtream_api_base(src):
 
 def xtream_channels(api, tmp):
     def get(action):
-        p = fetch(f"{api}&action={action}", os.path.join(tmp, f"{action}.json"))
+        p = fetch(f"{api}&action={action}", os.path.join(tmp, f"{action}.json"), f"Playlist {action}")
         with open(p, "rb") as f:
             return json.loads(f.read())
     cats = {str(c["category_id"]): c["category_name"] for c in get("get_live_categories")}
@@ -550,7 +587,7 @@ def main():
         print("Playlist: reading channels through the provider's Xtream API")
         all_chans = xtream_channels(api, tmp)
     else:
-        all_chans = parse_playlist(fetch(pl_src, os.path.join(tmp, "playlist.m3u")))
+        all_chans = parse_playlist(fetch(pl_src, os.path.join(tmp, "playlist.m3u"), "Playlist"))
     chans = [c for c in all_chans if group_ok(c["group"], cfg)]
     print(f"Playlist: {len(chans)} channels after group filters")
 
@@ -565,13 +602,13 @@ def main():
         p = os.path.join(tmp, f"src{i}.xml")
         try:
             try:
-                fetch(url, p)
+                fetch(url, p, f"Source {s['name']}")
                 os.makedirs(os.path.dirname(cache), exist_ok=True)
                 with open(p, "rb") as a, open(cache, "wb") as b:
                     b.write(a.read())
             except Exception as e:  # source down: last good copy if under 36 h old (listings reach ~2 days)
                 if os.path.exists(cache) and dt.datetime.now().timestamp() - os.path.getmtime(cache) < 36 * 3600:
-                    print(f"Source {s['name']}: download failed ({type(e).__name__}); using yesterday's copy")
+                    print(f"Source {s['name']}: download failed ({describe_error(e)}); using yesterday's copy")
                     p = cache
                 else:
                     raise
@@ -580,7 +617,7 @@ def main():
             paths[s["name"]] = p
             print(f"Source {s['name']}: {len(chs)} channels")
         except Exception as e:  # message only, never the URL
-            print(f"Source {s['name']}: FAILED ({type(e).__name__})")
+            print(f"Source {s['name']}: FAILED ({describe_error(e)})")
     if not sources:
         sys.exit("Every EPG source failed; keeping yesterday's guide.")
 
