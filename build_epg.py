@@ -926,6 +926,14 @@ def main():
                 if cs in CALL_LOGOS:
                     by_key[r["key"]]["logo"] = CALL_LOGOS[cs][1]
                     break
+    # logo_overrides.csv: cleaned-up channel name -> logo URL, for feeds that carry the wrong picture
+    # (Strong8K's own guide gives Fox News the FOX ONE logo)
+    ov = os.path.join(ROOT, "logo_overrides.csv")
+    if os.path.exists(ov):
+        with open(ov, encoding="utf-8-sig", newline="") as f:
+            fixes = {r["name"]: r["logo"] for r in csv.DictReader(f)}
+        for c in by_key.values():
+            c["logo"] = fixes.get(norm(c["name"]), c["logo"])
     save_logos(by_key, cfg)
     def write(f, before, also=None):
         shown = {k: by_key[k] for k in with_data}
