@@ -40,3 +40,5 @@ or `skip` for channels that should have no guide. Those rows are never overwritt
 Settings > Playlists > (your playlist) > EPG sources > add `https://sjrtx.github.io/EPG/guide.xml.gz`, update every 24 hours.
 
 Channels outside `include_groups` (other countries, PPV, 24/7) get the service's own listings (about 1 day), in the zipped guides only (`other_channels_from`).
+
+Cross-service: each build also reads the other service's channel map and last guide (`other_map`, `other_guide`) to fill channels it has no match for, continue short listings, and replace logos that many unrelated channels share. `logo_overrides.csv` forces a logo by cleaned-up channel name.

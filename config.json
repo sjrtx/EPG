@@ -156,5 +156,7 @@
   "map": "channel_map.csv",
   "output": "public/guide.xml.gz",
   "plain_output": "public/guide.xml",
-  "other_channels_from": "provider"
+  "other_channels_from": "provider",
+  "other_map": "channel_map.trex.csv",
+  "other_guide": "public/trex.xml.gz"
 }

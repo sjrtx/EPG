@@ -665,6 +665,40 @@ def group_ok(group, cfg):
     return not any(re.search(p, group, re.I) for p in exc)
 
 
+def twin_keys(name):
+    """What identifies the same channel in the other service's playlist: its cleaned-up name or its call sign."""
+    ks = {"n:" + norm(name)}
+    cs = call_signs(PREFIX.sub("", name)) or [c for c in [station_call(name)] if c]
+    ks.update("c:" + c for c in cs)
+    return ks
+
+
+def load_other(cfg):
+    """The other service's channel map (how it matched each channel) and last published guide (its logos):
+    ({twin key: [map rows]}, {twin key: [logo URLs]}, {logo URL: {cleaned-up names using it}})."""
+    rows_ix, logo_ix, use = {}, {}, {}
+    mp = os.path.join(ROOT, cfg.get("other_map", "-"))
+    if os.path.isfile(mp):
+        for r in load_map(mp).values():
+            if r["epg_id"] and r["method"] not in ("none", "divider", "skip"):
+                for k in twin_keys(r["name"]):
+                    rows_ix.setdefault(k, []).append(r)
+    gp = os.path.join(ROOT, cfg.get("other_guide", "-"))
+    if os.path.isfile(gp):
+        for el in stream_elements(gp, "channel"):
+            name, ic = el.findtext("display-name") or "", el.find("icon")
+            if ic is not None and ic.get("src"):
+                use.setdefault(ic.get("src"), set()).add(norm(name))
+                for k in twin_keys(name):
+                    logo_ix.setdefault(k, []).append(ic.get("src"))
+        print(f"Other service: {len(rows_ix)} channel matches and {len(logo_ix)} logos to cross-check against")
+    return rows_ix, logo_ix, use
+
+
+def same_country(a, b):
+    return not a or not b or a == b
+
+
 def service_listings(path, chans, lo, hi):
     """{playlist key: [(start, stop, XML)]} for chans, linked by guide id or by the exact channel name."""
     by_id, by_name, links = {}, {}, {}
@@ -779,6 +813,28 @@ def main():
             twins.setdefault(norm(r["name"]), r)
             for cs in call_signs(PREFIX.sub("", r["name"])):
                 twin_calls.setdefault(cs, r)
+    other_rows, other_logos, other_use = load_other(cfg)
+    ch_by_key = {c["key"]: c for c in chans}
+
+    def other_twins(name, cc):
+        """The other service's matched rows for the same channel (same country), best first."""
+        out = []
+        for k in sorted(twin_keys(name)):
+            for x in other_rows.get(k, []):
+                if x["source"] in live and same_country(cc, prefix_country(x["name"]) or country_of_id(x["epg_id"])):
+                    out.append(x)
+        return out
+
+    crossed = 0
+    for r in rows:
+        if r["method"] == "none" and r["key"] in ch_by_key:
+            tw = other_twins(r["name"], ch_by_key[r["key"]]["cc"])
+            if tw:
+                r.update(source=tw[0]["source"], epg_id=tw[0]["epg_id"], method="twin", score=tw[0]["score"],
+                         suggestion=f"same as {tw[0]['name']} in the other service")
+                crossed += 1
+    if crossed:
+        print(f"Other service: {crossed} unmatched channels took the other service's match for the same channel")
     borrowed = 0
     for r in rows:
         if r["method"] != "none":
@@ -820,7 +876,10 @@ def main():
         if r["method"] in ("skip", "divider") or r["key"] not in by_key:
             continue
         if r["epg_id"] and r["source"] in live:
-            feeds[r["key"]] = [(r["source"], r["epg_id"])] + idx.alternates(by_key[r["key"]], r["source"], r["epg_id"])
+            alt = idx.alternates(by_key[r["key"]], r["source"], r["epg_id"])
+            alt += [(x["source"], x["epg_id"]) for x in other_twins(r["name"], by_key[r["key"]]["cc"])
+                    if (x["source"], x["epg_id"]) not in alt]
+            feeds[r["key"]] = [(r["source"], r["epg_id"])] + [a for a in alt if a != (r["source"], r["epg_id"])]
     need = {}
     for fs in feeds.values():
         for src, cid in fs:
@@ -915,6 +974,7 @@ def main():
     out_path = os.path.join(ROOT, cfg.get("output", "public/guide.xml.gz"))
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     by_key = {c["key"]: c for c in chans}
+    orig_logo = {k: c["logo"] for k, c in by_key.items()}
     for r in rows:  # the guide feed's logo (the station's own: KHOU 11, FOX 26) wins; provider logo is the fallback
         if r["key"] in by_key:
             feed_logo = SRC_ICONS.get((r["source"], r["epg_id"]), "")
@@ -926,6 +986,50 @@ def main():
                 if cs in CALL_LOGOS:
                     by_key[r["key"]]["logo"] = CALL_LOGOS[cs][1]
                     break
+    # a logo that many differently named channels share is a wrong one somewhere (Fox News showing FOX ONE):
+    # take, in order, the other service's logo for the same channel and the guide feeds' logos for this channel:
+    # the first that few channels use
+    users = {}
+    for u, names in other_use.items():
+        users.setdefault(u, set()).update(names)
+    for k, c in by_key.items():
+        if c["logo"]:
+            users.setdefault(c["logo"], set()).add(norm(c["name"]))
+    swapped, changed = 0, {}
+    for k, c in by_key.items():
+        cur = c["logo"]
+        if not cur or len(users.get(cur, ())) < 3 or ("tmsimg" in cur and len(users[cur]) <= 6):
+            continue  # a guide feed's logo shared by a few variants of one channel (Space City HD / Home Network) is fine
+        twin_logos = [u for t in sorted(twin_keys(c["name"])) for u in other_logos.get(t, [])]
+        for u in twin_logos + [SRC_ICONS.get(fd) for fd in feeds.get(k, [])]:
+            if u and u != cur and len(users.get(u, ())) <= 2:
+                changed[k] = (cur, u)
+                c["logo"] = u
+                break
+    # only keep a new logo that actually loads (a few guide feeds list pictures that no longer exist)
+    def loads(url):
+        for _ in range(2):
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (iptv-epg builder)"})
+                with urllib.request.urlopen(req, timeout=15) as r:
+                    if r.headers.get("content-type", "").startswith("image") and len(r.read(40000)) > 200:
+                        return True
+            except Exception:
+                pass
+        return False
+
+    from concurrent.futures import ThreadPoolExecutor
+    urls = sorted({u for _, u in changed.values()})
+    with ThreadPoolExecutor(8) as pool:
+        works = dict(zip(urls, pool.map(loads, urls)))
+    for k, (old_logo, new_logo) in changed.items():
+        if works[new_logo]:
+            swapped += 1
+        else:
+            by_key[k]["logo"] = old_logo
+    if changed:
+        print(f"Logos: {swapped} channels swapped a widely shared logo for a channel-specific one "
+              f"({len(changed) - swapped} new logos didn't load and were left alone)")
     # logo_overrides.csv: cleaned-up channel name -> logo URL, for feeds that carry the wrong picture
     # (Strong8K's own guide gives Fox News the FOX ONE logo)
     ov = os.path.join(ROOT, "logo_overrides.csv")
