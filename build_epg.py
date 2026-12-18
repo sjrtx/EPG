@@ -718,6 +718,68 @@ def merge_fragments(progs, small=5, cap=45):
     return out
 
 
+_CYR = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэюя",
+                ["a", "b", "v", "g", "d", "e", "e", "z", "z", "i", "i", "k", "l", "m", "n", "o", "p", "r", "s", "t", "u",
+                 "f", "h", "c", "q", "s", "s", "", "i", "", "e", "u", "a"]))
+
+
+def skeleton(name):
+    """A Russian channel name, in Cyrillic or Latin letters, boiled down so both spellings meet:
+    'Россия 24' and 'ROSSIYA-24' both become 'rs24'."""
+    t = re.sub(r"\(\s*\+(\d+)\s*\)", r" +\1 ", name.lower())  # '(+2)' is the same as '+2'
+    t = re.sub(r"\(.*?\)|\+0\b|\b(hd|fhd|uhd|sd|4k|raw)\b|[ᴿᴬᵂ]", " ", t)
+    t = "".join(_CYR.get(ch, ch) for ch in t)
+    for x, y in (("shch", "s"), ("sch", "s"), ("sh", "s"), ("zh", "z"), ("kh", "h"), ("ch", "q"), ("ts", "c")):
+        t = t.replace(x, y)
+    t = re.sub(r"[aeiouyjh]", "", re.sub(r"[^a-z0-9]", "", t))
+    return re.sub(r"(.)\1+", r"\1", t)
+
+
+def russian_extras(path, rest, rest_listings, lo, hi):
+    """Russian-language channels ('RU: ROSSIYA-24'): a Russian guide fills channels the service's own guide has
+    nothing for and carries the others further out. Matched by name, Cyrillic against Latin spelling."""
+    by_skel, by_main = {}, {}
+    for el in stream_elements(path, "channel"):
+        for i, d in enumerate(el.findall("display-name")):
+            sk = skeleton(d.text or "")
+            if len(sk) >= 3:
+                by_skel.setdefault(sk, {})[el.get("id")] = d.text or ""
+                if i == 0:  # the channel's own main name beats the spellings it also answers to
+                    by_main.setdefault(sk, {})[el.get("id")] = d.text or ""
+    # names that several channels boil down to (Россия 24 / Арис 24): the Russian-lettered one with most listings
+    crowded = {i for sk, d in by_main.items() if len(d) > 1 for i in d}
+    count = {}
+    if crowded:
+        for el in stream_elements(path, "programme"):
+            if el.get("channel") in crowded:
+                count[el.get("channel")] = count.get(el.get("channel"), 0) + 1
+
+    def pick(sk):
+        c = by_main.get(sk) or by_skel.get(sk) or {}
+        if len(c) > 1:
+            cyr = {i: n for i, n in c.items() if re.search("[а-яё]", n.lower())}
+            c = cyr or c
+        return max(c, key=lambda i: count.get(i, 0)) if c else None
+    fake = {}
+    for k, c in rest.items():
+        m = re.match(r"\s*RU\s*[:|]\s*(.+)", c["name"], re.I)
+        if m:
+            cid = pick(skeleton(m.group(1)))
+            if cid:
+                fake[k] = {"tvg_id": cid, "name": ""}
+    got = service_listings(path, fake, lo, hi)
+    filled = extended = 0
+    for k, new in got.items():
+        base = rest_listings.get(k, [])
+        end = max((p[1] for p in base), default=lo)
+        add = [p for p in new if p[0] >= end - dt.timedelta(minutes=1)]
+        if not add or (base and (add[0][0] - end) > dt.timedelta(hours=6)):
+            continue
+        rest_listings[k] = merge_fragments(no_overlaps(sorted(base + add, key=lambda p: p[0])))
+        filled, extended = filled + (not base), extended + bool(base)
+    print(f"Russian channels: {len(fake)} matched by name, {filled} filled in, {extended} carried further out")
+
+
 def service_listings(path, chans, lo, hi):
     """{playlist key: [(start, stop, XML)]} for chans, linked by guide id or by the exact channel name."""
     by_id, by_name, links = {}, {}, {}
@@ -968,6 +1030,13 @@ def main():
     if own in paths:
         rest = {c["key"]: c for c in all_chans if c["key"] not in by_key and not re.match(r"\s*#{3,}", c["name"])}
         rest_listings = service_listings(paths[own], rest, lo, hi)
+        for g in cfg.get("russian_guides", []):
+            try:
+                gp = fetch(expand(g["url"]), os.path.join(tmp, "ru_" + g["name"] + ".xml"), f"Russian guide {g['name']}")
+                russian_extras(gp, rest, rest_listings, lo, hi)
+                break
+            except Exception as e:
+                print(f"Russian guide {g['name']}: FAILED ({describe_error(e)})")
         n = sum(1 for ps in rest_listings.values() if any(p[0] <= now < p[1] for p in ps))
         print(f"Other channels: {len(rest_listings)} of {len(rest)} have listings in the service's own guide ({n} have a show on now)")
     with_data = set(listings)

@@ -158,5 +158,15 @@
   "plain_output": "public/trex.xml",
   "other_channels_from": "trex",
   "other_map": "channel_map.csv",
-  "other_guide": "public/guide.xml.gz"
+  "other_guide": "public/guide.xml.gz",
+  "russian_guides": [
+    {
+      "name": "epg-one",
+      "url": "http://epg.one/epg2.xml.gz"
+    },
+    {
+      "name": "iptvx",
+      "url": "https://iptvx.one/epg/epg.xml.gz"
+    }
+  ]
 }
