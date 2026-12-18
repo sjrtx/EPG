@@ -699,6 +699,25 @@ def same_country(a, b):
     return not a or not b or a == b
 
 
+def merge_fragments(progs, small=5, cap=45):
+    """[(start, stop, XML)]: a show a guide chopped into pieces (same title, back to back, one piece 5 min or
+    less, 45 min at most when joined) becomes one listing. Used for the service's own guide only."""
+    def title(x):
+        m = re.search(r"<title[^>]*>(.*?)</title>", x, re.S)
+        return m.group(1).strip() if m else ""
+    out = []
+    for p in progs:
+        if out:
+            a0, b0, x0 = out[-1]
+            if (title(x0) == title(p[2]) and abs((p[0] - b0).total_seconds()) <= 60
+                    and min((b0 - a0).total_seconds(), (p[1] - p[0]).total_seconds()) <= small * 60
+                    and (p[1] - a0).total_seconds() <= cap * 60):
+                out[-1] = (a0, p[1], re.sub(r'stop="[^"]*"', p[1].astimezone(UTC).strftime('stop="%Y%m%d%H%M%S +0000"'), x0, count=1))
+                continue
+        out.append(p)
+    return out
+
+
 def service_listings(path, chans, lo, hi):
     """{playlist key: [(start, stop, XML)]} for chans, linked by guide id or by the exact channel name."""
     by_id, by_name, links = {}, {}, {}
@@ -723,7 +742,7 @@ def service_listings(path, chans, lo, hi):
         found.setdefault(cid, []).append((start, stop or start, ET.tostring(el, encoding="unicode").strip()))
     out = {}
     for cid, ps in found.items():
-        ps = no_overlaps(sorted(ps, key=lambda p: p[0]))
+        ps = merge_fragments(no_overlaps(sorted(ps, key=lambda p: p[0])))
         for k in links[cid]:
             if len(ps) > len(out.get(k, [])):
                 out[k] = ps
