@@ -614,10 +614,18 @@ def lighten(im):
     return im
 
 
+MYEPG_FOLDER = {"us": "USA", "ca": "Canada", "uk": "UK", "gb": "UK", "mx": "Mexico", "br": "Brazil", "ar": "Argentina",
+                "in": "India", "de": "Germany", "au": "Australia", "nz": "New_Zealand", "za": "South_Africa",
+                "cl": "Chile", "co": "Colombia", "pe": "Peru", "ec": "Ecuador", "uy": "Uruguay", "ch": "Switzerland",
+                "sa": "Saudi_Arabia", "ae": "UAE", "eg": "Egypt", "ph": "Philippines", "my": "Malaysia", "sg": "Singapore",
+                "id": "Indonesia", "th": "Thailand", "vn": "Vietnam", "kr": "Korea", "hk": "Hong_Kong",
+                "gt": "Guatemala", "hn": "Honduras", "cr": "Costa_Rica"}
+
+
 def myepg_logos(chans, ids, cfg):
     """logos/myepg/: myepg.top's logos (cleaner than the services' own), saved in the repo with
-    logos/myepg/index.json ({by_id: {guide id: file}, by_name: {cleaned-up name: file}}). A channel takes the one
-    for its guide id, its playlist id or its name; channels myepg has no logo for keep the one they have."""
+    logos/myepg/index.json ({by_id: {guide id: file}, by_name: {cleaned-up name: {country folder: file}}, by_call: {call sign: file}}). A channel takes the one
+    for its guide id, its playlist id or its name (a local station: the one for its call sign); channels myepg has no logo for keep the one they have."""
     base = cfg.get("logo_base", "")
     ix_path = os.path.join(LOGO_DIR, "myepg", "index.json")
     if not base or not os.path.exists(ix_path):
@@ -629,7 +637,18 @@ def myepg_logos(chans, ids, cfg):
         f = None
         for i in ids.get(k, ()):
             f = f or ix["by_id"].get(i)
-        f = f or ix["by_name"].get(norm(c["name"]))
+        if not f:  # several myepg channels share a name (A&E): the logo from this channel's country first
+            by_country = ix["by_name"].get(norm(c["name"]), {})
+            for folder in [MYEPG_FOLDER.get(prefix_country(c["name"]), "")] + ["USA", "Canada", "UK", "Teams", "beIN", "Media", "247"]:
+                f = f or by_country.get(folder)
+        # local stations: myepg's logo made for that station (WCBS, KTLA); never its generic network logo
+        # over the station logo the channel already has
+        cs = call_signs(PREFIX.sub("", c["name"])) or [x for x in [station_call(c["name"])] if x]
+        own = [ix.get("by_call", {}).get(x) for x in cs if ix.get("by_call", {}).get(x)]
+        if own:
+            f = own[0]
+        elif cs and f and not any(x.lower() in os.path.basename(f).lower() for x in cs):
+            f = None
         if f and os.path.exists(os.path.join(LOGO_DIR, "myepg", f)):
             c["logo"] = base + "myepg/" + urllib.parse.quote(f)
             n += 1
