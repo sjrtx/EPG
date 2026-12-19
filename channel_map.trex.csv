@@ -274,7 +274,7 @@ US| SPECTRUM NEWS 13,US| SPECTRUM NEWS 13,US| NEWS NETWORK,iptvepg-us,SpectrumNe
 WFSB.us,US| CBS HARTFORD (WFSB),US| NEWS NETWORK,trex,WFSB.us,id,1.0,
 MegaTV.us,US| MEGA TV,US| NEWS NETWORK,trex,MegaTV.us,id,1.0,
 US| REAL AMERICA'S VOICE,US| REAL AMERICA'S VOICE,US| NEWS NETWORK,epgshare-us,Real.Americas.Voice.us2,name,0.95,
-US| AMERICA TV,US| AMERICA TV,US| NEWS NETWORK,iptvepg-us,AMERICATEVE.us,fuzzy,0.9,
+US| AMERICA TV,US| AMERICA TV,US| NEWS NETWORK,trex,la.Canal America TV,name,0.95,
 FreeSpeech.us,US| FREE SPEECH TV,US| NEWS NETWORK,trex,FreeSpeech.us,id,1.0,
 #####  SPECTRUM NETWORK #####,#####  SPECTRUM NETWORK #####,US| SPECTRUM NETWORK,,,divider,0,
 US| SPECTRUM Bay NEWS 9,US| SPECTRUM Bay NEWS 9,US| SPECTRUM NETWORK,iptvepg-us,SpectrumNewsBayNews9.us,fuzzy,0.89,
@@ -708,7 +708,7 @@ PRIME| ALL REALITY WE TV ᴿᴬᵂ,PRIME| ALL REALITY WE TV ᴿᴬᵂ,US| PRIME,
 PRIME| ALL WEDDINGS WE TV ᴿᴬᵂ,PRIME| ALL WEDDINGS WE TV ᴿᴬᵂ,US| PRIME,samsung,USBD1200005XR,name,0.95,
 PRIME| ALL WOMEN'S SPORTS NETWORK ᴿᴬᵂ,PRIME| ALL WOMEN'S SPORTS NETWORK ᴿᴬᵂ,US| PRIME,pluto,682e43b21295f98347710917,name,0.95,alias
 PRIME| ALWAYS CHRISTMAS ᴿᴬᵂ,PRIME| ALWAYS CHRISTMAS ᴿᴬᵂ,US| PRIME,iptvepg-us,AlwaysChristmas.us,name,0.95,
-PRIME| ALWAYS FUNNY ᴿᴬᵂ,PRIME| ALWAYS FUNNY ᴿᴬᵂ,US| PRIME,iptvepg-us,AlwaysFunny.us,name,0.95,
+PRIME| ALWAYS FUNNY ᴿᴬᵂ,PRIME| ALWAYS FUNNY ᴿᴬᵂ,US| PRIME,pluto,69eaa34817801c84fca05d94,name,0.95,
 PRIME| AMAZON LIVE ᴿᴬᵂ,PRIME| AMAZON LIVE ᴿᴬᵂ,US| PRIME,samsung,US4900004KP,name,0.95,
 PRIME| AMAZON MOVIES ᴿᴬᵂ,PRIME| AMAZON MOVIES ᴿᴬᵂ,US| PRIME,epgshare-us,Amazon.Movies.us2,name,0.95,
 PRIME| AMC + ᴿᴬᵂ,PRIME| AMC + ᴿᴬᵂ,US| PRIME,trex,AMCPlus.us,name,0.95,
@@ -1164,7 +1164,7 @@ PRIME| SCRIPPS NEWS ᴿᴬᵂ,PRIME| SCRIPPS NEWS ᴿᴬᵂ,US| PRIME,epgshare-u
 PRIME| SHADES OF BLACK ᴿᴬᵂ,PRIME| SHADES OF BLACK ᴿᴬᵂ,US| PRIME,epgshare-us,Shades.of.Black.us2,name,0.95,
 PRIME| SHERIFFS: EL DORADO COUNTY ᴿᴬᵂ,PRIME| SHERIFFS: EL DORADO COUNTY ᴿᴬᵂ,US| PRIME,plex,6a1610bebdf296985fd95603-6707dc42da81682f2d1e6846,name,0.95,
 PRIME| SHOUT! MOVIES ᴿᴬᵂ,PRIME| SHOUT! MOVIES ᴿᴬᵂ,US| PRIME,iptvepg-us,ShoutMovies.us,name,0.95,
-PRIME| SHOWTIME WEST ᴿᴬᵂ,PRIME| SHOWTIME WEST ᴿᴬᵂ,US| PRIME,trex,US-Showtime West,name,0.95,
+PRIME| SHOWTIME WEST ᴿᴬᵂ,PRIME| SHOWTIME WEST ᴿᴬᵂ,US| PRIME,provider,showtimewest.us,name,0.95,
 PRIME| SHOWTIME ᴿᴬᵂ,PRIME| SHOWTIME ᴿᴬᵂ,US| PRIME,trex,Showtime.us,name,0.95,
 PRIME| SILENT WITNESS & NEW TRICKS ᴿᴬᵂ,PRIME| SILENT WITNESS & NEW TRICKS ᴿᴬᵂ,US| PRIME,samsung,US2600027AI,name,0.95,
 PRIME| SKY NEWS ᴿᴬᵂ,PRIME| SKY NEWS ᴿᴬᵂ,US| PRIME,pluto,55b285cd2665de274553d66f,name,0.95,
@@ -1225,7 +1225,7 @@ PRIME| THE FIRST 48 BY A&E ᴿᴬᵂ,PRIME| THE FIRST 48 BY A&E ᴿᴬᵂ,US| PR
 PRIME| THE GIRLS NEXT DOOR ᴿᴬᵂ,PRIME| THE GIRLS NEXT DOOR ᴿᴬᵂ,US| PRIME,,,none,0.0,
 PRIME| THE GRAND TOUR ᴿᴬᵂ,PRIME| THE GRAND TOUR ᴿᴬᵂ,US| PRIME,,,none,0.0,TheStandUpChannel.us (0.64)
 PRIME| THE INCREDIBLE DR. POL ᴿᴬᵂ,PRIME| THE INCREDIBLE DR. POL ᴿᴬᵂ,US| PRIME,samsung,US4100031FK,name,0.95,
-PRIME| THE JACK HANNA CHANNEL ᴿᴬᵂ,PRIME| THE JACK HANNA CHANNEL ᴿᴬᵂ,US| PRIME,epgshare-us,The.Jack.Hanna.Channel.us2,name,0.95,
+PRIME| THE JACK HANNA CHANNEL ᴿᴬᵂ,PRIME| THE JACK HANNA CHANNEL ᴿᴬᵂ,US| PRIME,samsung,USBC2100009GT,name,0.95,
 PRIME| THE JIM ROME SHOW ᴿᴬᵂ,PRIME| THE JIM ROME SHOW ᴿᴬᵂ,US| PRIME,iptvepg-us,TheJimRomeShow.us,name,0.95,
 PRIME| THE LONE RANGER ᴿᴬᵂ,PRIME| THE LONE RANGER ᴿᴬᵂ,US| PRIME,pluto,65a6dafb7bdc8d0008473c85,name,0.95,
 PRIME| THE MARTHA STEWART CHANNEL ᴿᴬᵂ,PRIME| THE MARTHA STEWART CHANNEL ᴿᴬᵂ,US| PRIME,pluto,67c62ac2095aea2ec805eb34,name,0.95,
@@ -1486,7 +1486,7 @@ TV| ALL REALITY WETV ᴿᴬᵂ,TV| ALL REALITY WETV ᴿᴬᵂ,US| TV ᴿᴬᵂ �
 TV| ALL WOMEN'S SPORTS ᴿᴬᵂ,TV| ALL WOMEN'S SPORTS ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,pluto,682e43b21295f98347710917,name,0.95,alias
 TV| ALTITUDE SPORTS ALTERNATE ᴿᴬᵂ,TV| ALTITUDE SPORTS ALTERNATE ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,AltitudeSports.us,name,0.95,alias
 TV| ALTITUDE SPORTS ᴿᴬᵂ,TV| ALTITUDE SPORTS ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,AltitudeSports.us,name,0.95,
-TV| ALWAYS FUNNY ᴿᴬᵂ,TV| ALWAYS FUNNY ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,AlwaysFunny.us,name,0.95,
+TV| ALWAYS FUNNY ᴿᴬᵂ,TV| ALWAYS FUNNY ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,pluto,69eaa34817801c84fca05d94,name,0.95,
 TV| AMC ᴿᴬᵂ,TV| AMC ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,AMC.us,name,0.95,
 TV| AMERICA'S FUNNIEST HOME VIDEOS ᴿᴬᵂ,TV| AMERICA'S FUNNIEST HOME VIDEOS ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,pluto,691cf0410a78a9ce61ad2121,name,0.95,
 TV| AMERICA'S GOT TALENT ᴿᴬᵂ,TV| AMERICA'S GOT TALENT ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,samsung,US3500006VF,name,0.95,
@@ -1693,7 +1693,7 @@ TV| MOVIE FAVORITES BY LIFETIME ᴿᴬᵂ,TV| MOVIE FAVORITES BY LIFETIME ᴿᴬ
 TV| MOVIESPHERE GOLD ᴿᴬᵂ,TV| MOVIESPHERE GOLD ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MovieSphere.Gold.us2,name,0.95,
 TV| MOVIESPHERE ᴿᴬᵂ,TV| MOVIESPHERE ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,MOVIESPHERE.us,name,0.95,
 TV| MSG ALT-1 ᴿᴬᵂ,TV| MSG ALT-1 ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
-TV| MSG ALT-2 ᴿᴬᵂ,TV| MSG ALT-2 ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,MSG2.HD.us2 (0.73)
+TV| MSG ALT-2 ᴿᴬᵂ,TV| MSG ALT-2 ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,MSG2.us (0.73)
 TV| MSG ALT-3 ᴿᴬᵂ,TV| MSG ALT-3 ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 TV| MSG SPORTSNET ᴿᴬᵂ,TV| MSG SPORTSNET ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MSG.SportsZone.us2,fuzzy,0.88,
 TV| MS NOW ᴿᴬᵂ,TV| MS NOW ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MS.NOW.HD.us2,name,0.95,
@@ -1875,7 +1875,7 @@ TV| ZONA TUDN ᴿᴬᵂ,TV| ZONA TUDN ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,
 TUBI| A&E CRIME 360 ᴿᴬᵂ,TUBI| A&E CRIME 360 ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,iptvepg-us,AandECrime360.us,name,0.95,
 TUBI| ABC NEWS LIVE ᴿᴬᵂ,TUBI| ABC NEWS LIVE ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,epgshare-us,ABC.News.Live.us2,name,0.95,
 TUBI| ALIEN NATION BY DUST ᴿᴬᵂ,TUBI| ALIEN NATION BY DUST ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,iptvepg-us,AlienNationByDUST.us,name,0.95,
-TUBI| ALWAYS FUNNY ᴿᴬᵂ,TUBI| ALWAYS FUNNY ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,iptvepg-us,AlwaysFunny.us,name,0.95,
+TUBI| ALWAYS FUNNY ᴿᴬᵂ,TUBI| ALWAYS FUNNY ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,pluto,69eaa34817801c84fca05d94,name,0.95,
 TUBI| AMERICA'S TEST KITCHEN ᴿᴬᵂ,TUBI| AMERICA'S TEST KITCHEN ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,epgshare-us,America’s.Test.Kitchen.us2,name,0.95,
 TUBI| ANGER MANAGEMENT ᴿᴬᵂ,TUBI| ANGER MANAGEMENT ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,iptvepg-us,AngerManagement.us,name,0.95,
 TUBI| ANTIQUES ROAD TRIP ᴿᴬᵂ,TUBI| ANTIQUES ROAD TRIP ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,pluto,615b8ec39e878900073f419a,name,0.95,
@@ -1989,7 +1989,7 @@ TUBI| THE CAROL BURNETT SHOW ᴿᴬᵂ,TUBI| THE CAROL BURNETT SHOW ᴿᴬᵂ,US
 TUBI| THE CONNERS ᴿᴬᵂ,TUBI| THE CONNERS ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,samsung,US1900012GD,name,0.95,
 TUBI| THE FBI ᴿᴬᵂ,TUBI| THE FBI ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,pluto,6ad7a739256eee83f133749e,name,0.95,
 TUBI| THEGRIO ᴿᴬᵂ,TUBI| THEGRIO ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,epgshare-us,The.Grio.HD.us2,name,0.95,
-TUBI| THE JACK HANNA CHANNEL ᴿᴬᵂ,TUBI| THE JACK HANNA CHANNEL ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,epgshare-us,The.Jack.Hanna.Channel.us2,name,0.95,
+TUBI| THE JACK HANNA CHANNEL ᴿᴬᵂ,TUBI| THE JACK HANNA CHANNEL ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,samsung,USBC2100009GT,name,0.95,
 TUBI| THE JOHNNY CARSON SHOW ᴿᴬᵂ,TUBI| THE JOHNNY CARSON SHOW ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,tubi,658746,name,0.95,
 TUBI| THE MASKED SINGER ᴿᴬᵂ,TUBI| THE MASKED SINGER ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,iptvepg-us,TheMaskedSinger.us,name,0.95,
 TUBI| THE RIFLEMAN ᴿᴬᵂ,TUBI| THE RIFLEMAN ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,pluto,5e825550e758c700077b0aef,name,0.95,
@@ -2017,18 +2017,18 @@ TUBI| WORLD'S MOST EVIL KILLERS ᴿᴬᵂ,TUBI| WORLD'S MOST EVIL KILLERS ᴿᴬ
 TUBI| XPLORE ᴿᴬᵂ,TUBI| XPLORE ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,epgshare-us,Xplore.us2,name,0.95,
 ##### NBA LIVE EVENTS #####,##### NBA LIVE EVENTS #####,US| NBA PACKAGE,,,divider,0,
 NBATV.us,US| NBA TV HD,US| NBA PACKAGE,trex,NBATV.us,id,1.0,
-Charlotte Hornets vs Oklahoma City Thunder (Hornets) @ Dec 18 7:00 PM :NBA  01,Charlotte Hornets vs Oklahoma City Thunder (Hornets) @ Dec 18 7:00 PM :NBA  01,US| NBA PACKAGE,,,none,0.0,
-Washington Wizards vs New York Knicks @ Dec 18 7:00 PM :NBA  02,Washington Wizards vs New York Knicks @ Dec 18 7:00 PM :NBA  02,US| NBA PACKAGE,,,none,0.0,
-Toronto Raptors vs Golden State Warriors @ Dec 18 7:00 PM :NBA  03,Toronto Raptors vs Golden State Warriors @ Dec 18 7:00 PM :NBA  03,US| NBA PACKAGE,,,none,0.0,
-Boston Celtics vs Utah Jazz @ Dec 18 7:30 PM :NBA  04,Boston Celtics vs Utah Jazz @ Dec 18 7:30 PM :NBA  04,US| NBA PACKAGE,,,none,0.0,
-Brooklyn Nets vs Orlando Magic @ Dec 18 7:30 PM :NBA  05,Brooklyn Nets vs Orlando Magic @ Dec 18 7:30 PM :NBA  05,US| NBA PACKAGE,,,none,0.0,
-Detroit Pistons vs Cleveland Cavaliers @ Dec 18 7:30 PM :NBA  06,Detroit Pistons vs Cleveland Cavaliers @ Dec 18 7:30 PM :NBA  06,US| NBA PACKAGE,,,none,0.0,
-Miami Heat vs LA Clippers @ Dec 18 8:00 PM :NBA  07,Miami Heat vs LA Clippers @ Dec 18 8:00 PM :NBA  07,US| NBA PACKAGE,,,none,0.0,
-Memphis Grizzlies vs Houston Rockets @ Dec 18 8:00 PM :NBA  08,Memphis Grizzlies vs Houston Rockets @ Dec 18 8:00 PM :NBA  08,US| NBA PACKAGE,,,none,0.0,
-Milwaukee Bucks vs Phoenix Suns @ Dec 18 8:00 PM :NBA  09,Milwaukee Bucks vs Phoenix Suns @ Dec 18 8:00 PM :NBA  09,US| NBA PACKAGE,,,none,0.0,
-Minnesota Timberwolves vs Los Angeles Lakers  @ Dec 18 8:00 PM :NBA  10,Minnesota Timberwolves vs Los Angeles Lakers  @ Dec 18 8:00 PM :NBA  10,US| NBA PACKAGE,,,none,0.0,
-New Orleans Pelicans vs Sacramento Kings  @ Dec 18 8:00 PM :NBA  11,New Orleans Pelicans vs Sacramento Kings  @ Dec 18 8:00 PM :NBA  11,US| NBA PACKAGE,,,none,0.0,
-San Antonio Spurs vs Chicago Bulls @ Dec 18 8:00 PM :NBA  12,San Antonio Spurs vs Chicago Bulls @ Dec 18 8:00 PM :NBA  12,US| NBA PACKAGE,,,none,0.0,
+Charlotte Hornets vs Portland Trail Blazers @ Dec 19 6:00 PM :NBA  01,Charlotte Hornets vs Portland Trail Blazers @ Dec 19 6:00 PM :NBA  01,US| NBA PACKAGE,,,none,0.0,
+Atlanta Hawks vs Orlando Magic @ Dec 19 7:00 PM :NBA  02,Atlanta Hawks vs Orlando Magic @ Dec 19 7:00 PM :NBA  02,US| NBA PACKAGE,,,none,0.0,
+Dallas Mavericks vs Chicago Bulls @ Dec 19 8:00 PM :NBA  03,Dallas Mavericks vs Chicago Bulls @ Dec 19 8:00 PM :NBA  03,US| NBA PACKAGE,,,none,0.0,
+Denver Nuggets vs Los Angeles Lakers @ Dec 19 9:00 PM :NBA  04,Denver Nuggets vs Los Angeles Lakers @ Dec 19 9:00 PM :NBA  04,US| NBA PACKAGE,,,none,0.0,
+:NBA  05,:NBA  05,US| NBA PACKAGE,,,none,0.0,
+:NBA  06,:NBA  06,US| NBA PACKAGE,,,none,0.0,
+:NBA  07,:NBA  07,US| NBA PACKAGE,,,none,0.0,
+:NBA  08,:NBA  08,US| NBA PACKAGE,,,none,0.0,
+:NBA  09,:NBA  09,US| NBA PACKAGE,,,none,0.0,
+:NBA  10,:NBA  10,US| NBA PACKAGE,,,none,0.0,
+:NBA  11,:NBA  11,US| NBA PACKAGE,,,none,0.0,
+:NBA  12,:NBA  12,US| NBA PACKAGE,,,none,0.0,
 NBA 14 :,NBA 14 :,US| NBA PACKAGE,,,none,0.0,
 NBA 13 :,NBA 13 :,US| NBA PACKAGE,,,none,0.0,
 NBA 15 :,NBA 15 :,US| NBA PACKAGE,,,none,0.0,
@@ -2086,15 +2086,15 @@ NBA TEAM| WASHINGTON WIZARDS,NBA TEAM| WASHINGTON WIZARDS,US| NBA PACKAGE,epgsha
 ##### NHL LIVE EVENTS #####,##### NHL LIVE EVENTS #####,US| NHL PACKAGE,,,divider,0,
 NHLNetwork.us,US| NHL NETWORK,US| NHL PACKAGE,trex,NHLNetwork.us,id,1.0,
 US| NHL ALTERNATE,US| NHL ALTERNATE,US| NHL PACKAGE,iptvepg-us,NHLAlternate.us,name,0.95,
-NHL | 01 - 1pm Blackhawks @ Senators,NHL | 01 - 1pm Blackhawks @ Senators,US| NHL PACKAGE,,,none,0.0,
-NHL | 02 - 7pm Predators @ Rangers,NHL | 02 - 7pm Predators @ Rangers,US| NHL PACKAGE,,,none,0.0,
-NHL | 03 - 7pm Red Wings @ Flyers,NHL | 03 - 7pm Red Wings @ Flyers,US| NHL PACKAGE,,,none,0.0,
-NHL | 04 - 7pm Kraken @ Penguins,NHL | 04 - 7pm Kraken @ Penguins,US| NHL PACKAGE,,,none,0.0,
-NHL | 05 - 7:30pm Canadiens @ Sabres,NHL | 05 - 7:30pm Canadiens @ Sabres,US| NHL PACKAGE,,,none,0.0,
-NHL | 06 - 8pm Ducks @ Wild,NHL | 06 - 8pm Ducks @ Wild,US| NHL PACKAGE,,,none,0.0,
-NHL | 07 - 9pm Hurricanes @ Avalanche,NHL | 07 - 9pm Hurricanes @ Avalanche,US| NHL PACKAGE,,,none,0.0,
-NHL | 08 - 10pm Islanders @ Golden Knights,NHL | 08 - 10pm Islanders @ Golden Knights,US| NHL PACKAGE,,,none,0.0,
-NHL | 09 -,NHL | 09 -,US| NHL PACKAGE,,,none,0.0,
+NHL | 01 - 12pm Bruins @ Devils,NHL | 01 - 12pm Bruins @ Devils,US| NHL PACKAGE,,,none,0.0,
+NHL | 02 - 1pm Flames @ Panthers,NHL | 02 - 1pm Flames @ Panthers,US| NHL PACKAGE,,,none,0.0,
+NHL | 03 - 3:30pm Mammoth @ Oilers,NHL | 03 - 3:30pm Mammoth @ Oilers,US| NHL PACKAGE,,,none,0.0,
+NHL | 04 - 7pm Lightning @ Maple Leafs,NHL | 04 - 7pm Lightning @ Maple Leafs,US| NHL PACKAGE,,,none,0.0,
+NHL | 05 - 7pm Blues @ Capitals,NHL | 05 - 7pm Blues @ Capitals,US| NHL PACKAGE,,,none,0.0,
+NHL | 06 - 7pm Kings @ Blue Jackets,NHL | 06 - 7pm Kings @ Blue Jackets,US| NHL PACKAGE,,,none,0.0,
+NHL | 07 - 7pm Canadiens @ Wild,NHL | 07 - 7pm Canadiens @ Wild,US| NHL PACKAGE,,,none,0.0,
+NHL | 08 - 7pm Stars @ Jets,NHL | 08 - 7pm Stars @ Jets,US| NHL PACKAGE,,,none,0.0,
+NHL | 09 - 10pm Sharks @ Canucks,NHL | 09 - 10pm Sharks @ Canucks,US| NHL PACKAGE,,,none,0.0,
 NHL | 10 -,NHL | 10 -,US| NHL PACKAGE,,,none,0.0,
 NHL | 11 -,NHL | 11 -,US| NHL PACKAGE,,,none,0.0,
 NHL | 12 -,NHL | 12 -,US| NHL PACKAGE,,,none,0.0,
@@ -4196,7 +4196,7 @@ CA| CTV PRINCE ALBERT HD,CA| CTV PRINCE ALBERT HD,CA| LOCALS,epgshare-ca,CTV.Pri
 CKCK.ca,CA| CTV REGINA HD,CA| LOCALS,trex,CKCK.ca,id,1.0,
 CA| CTV SAULT STE MARIE HD,CA| CTV SAULT STE MARIE HD,CA| LOCALS,,,none,0.0,
 CA| CTV SUDBURY HD,CA| CTV SUDBURY HD,CA| LOCALS,provider,ctvsudbury.ca,name,0.95,
-CA| CTV SYDNEY HD,CA| CTV SYDNEY HD,CA| LOCALS,,,none,0.0,CTV.News.Channel.HD.ca2 (0.62)
+CA| CTV SYDNEY HD,CA| CTV SYDNEY HD,CA| LOCALS,,,none,0.0,CTV.News.Channel.ca2 (0.62)
 CA| CTV TIMMINS HD,CA| CTV TIMMINS HD,CA| LOCALS,provider,ctvsudbury.ca,name,0.95,alias
 CTVToronto.ca,CA| CTV TORONTO HD,CA| LOCALS,epgshare-ca,CTV.Toronto.HD.ca2,name,0.95,
 CTVVancouver.ca,CA| CTV VANCOUVER HD,CA| LOCALS,epgshare-ca,CTV.Vancouver.HD.ca2,name,0.95,
@@ -4253,7 +4253,7 @@ SportsnetOntario.ca,CA| SPORTSNET ONTARIO FHD,CA| SPORTSNET,trex,SportsnetOntari
 SportsnetPacific.ca,CA| SPORTSNET PACIFIC FHD,CA| SPORTSNET,trex,SportsnetPacific.ca,id,1.0,
 SportsnetWorld.ca,CA| SPORTSNET WORLD FHD,CA| SPORTSNET,trex,SportsnetWorld.ca,id,1.0,
 CA| SPORTSNET PPV,CA| SPORTSNET PPV,CA| SPORTSNET,,,none,0.0,Sportsnet.4K.ca2 (0.86)
-CA| STINGRAY VIBE,CA| STINGRAY VIBE,CA| STINGRAY,epgshare-ca,Stingray.VIBE.ca2,name,0.95,
+CA| STINGRAY VIBE,CA| STINGRAY VIBE,CA| STINGRAY,epgshare-ca,Stingray.VIBE.HD.ca2,name,0.95,
 CA| STINGRAY HOLIDAYSCAPES,CA| STINGRAY HOLIDAYSCAPES,CA| STINGRAY,pluto,66ff1d5a565d3a000892bdcd,name,0.95,
 CA| STINGRAY QELLO CONCERTS,CA| STINGRAY QELLO CONCERTS,CA| STINGRAY,,,none,0.0,Stingray.Hot.Country.ca2 (0.67)
 CA| STINGRAY TODAY'S LATIN POP,CA| STINGRAY TODAY'S LATIN POP,CA| STINGRAY,samsung,USBD3500009Y3,name,0.95,
@@ -4264,7 +4264,7 @@ CA| STINGRAY ROMANCE LATINO,CA| STINGRAY ROMANCE LATINO,CA| STINGRAY,samsung,USB
 CA| STINGRAY CLASSICA,CA| STINGRAY CLASSICA,CA| STINGRAY,samsung,USBD350002623,name,0.95,
 CA| STINGRAY DJAZZ,CA| STINGRAY DJAZZ,CA| STINGRAY,pluto,696689d13b9ce349c9be3a18,name,0.95,
 CA| STINGRAY TODAY'S K-POP,CA| STINGRAY TODAY'S K-POP,CA| STINGRAY,samsung,USBD3500016NH,name,0.95,
-CA|  STINGRAY RETRO,CA|  STINGRAY RETRO,CA| FRENCH,epgshare-ca,Stingray.RETRO.HD.ca2,name,0.95,
+CA|  STINGRAY RETRO,CA|  STINGRAY RETRO,CA| FRENCH,epgshare-ca,Stingray.RETRO.ca2,name,0.95,
 CA| STINGRAY COUNTRY,CA| STINGRAY COUNTRY,CA| STINGRAY,epgshare-ca,Stingray.Country.ca2,name,0.95,
 CA| STINGRAY AMBIANCE 4K,CA| STINGRAY AMBIANCE 4K,CA| STINGRAY,,,none,0.0,Stingray.Jammin’.ca2 (0.80)
 CA| STINGRAY CLASSIC MASTERS,CA| STINGRAY CLASSIC MASTERS,CA| STINGRAY,epgshare-ca,Stingray.Classic.Masters.ca2,name,0.95,
@@ -4282,7 +4282,7 @@ CA| STINGRAY LOUD HD,CA| STINGRAY LOUD HD,CA| STINGRAY,epgshare-ca,Stingray.LOUD
 CA| STINGRAY NATURE,CA| STINGRAY NATURE,CA| STINGRAY,epgshare-ca,Stingray.Nature.ca2,name,0.95,
 CA| STINGRAY NOSTALGIE,CA| STINGRAY NOSTALGIE,CA| STINGRAY,epgshare-ca,Stingray.Nostalgie.ca2,name,0.95,
 CA| STINGRAY REMEMBER THE '80S,CA| STINGRAY REMEMBER THE '80S,CA| STINGRAY,epgshare-ca,Stingray.Remember.the.’80s.ca2,name,0.95,
-CA| STINGRAY RETRO HD,CA| STINGRAY RETRO HD,CA| STINGRAY,epgshare-ca,Stingray.RETRO.HD.ca2,name,0.95,
+CA| STINGRAY RETRO HD,CA| STINGRAY RETRO HD,CA| STINGRAY,epgshare-ca,Stingray.RETRO.ca2,name,0.95,
 CA| STINGRAY SMOOTH JAZZ,CA| STINGRAY SMOOTH JAZZ,CA| STINGRAY,epgshare-ca,Stingray.Smooth.Jazz.ca2,name,0.95,
 CA| STINGRAY THE BLUES,CA| STINGRAY THE BLUES,CA| STINGRAY,epgshare-ca,Stingray.The.Blues.ca2,name,0.95,
 CA| STINGRAY THE CHILL LOUNGE,CA| STINGRAY THE CHILL LOUNGE,CA| STINGRAY,epgshare-ca,Stingray.The.Chill.Lounge.ca2,name,0.95,
@@ -4328,8 +4328,8 @@ TF1.fr,4k| TF1 HDR/UHD/4K,4K UHD 3840P,trex,TF1.fr,id,1.0,
 4K| ULTRA REX RU UHD/4K,4K| ULTRA REX RU UHD/4K,4K UHD 3840P,,,none,0.0,UltraMex.us (0.78)
 4K| ULTRA CINEMA RU UHD/4K,4K| ULTRA CINEMA RU UHD/4K,4K UHD 3840P,,,none,0.0,UltraCine.us (0.82)
 4K| QUADRO RU UHD/4K,4K| QUADRO RU UHD/4K,4K UHD 3840P,,,none,0.0,
-4K| ODISEA ES UHD/4K,4K| ODISEA ES UHD/4K,4K UHD 3840P,,,none,0.0,odisea.es (0.86)
-4K| DECASA UHD/4K,4K| DECASA UHD/4K,4K UHD 3840P,provider,canaldecasa.es,name,0.95,alias
+4K| ODISEA ES UHD/4K,4K| ODISEA ES UHD/4K,4K UHD 3840P,,,none,0.0,Odisea.es (0.86)
+4K| DECASA UHD/4K,4K| DECASA UHD/4K,4K UHD 3840P,trex,CanalDecasa.es,name,0.95,alias
 4K| OUR SIBERIA RU UHD/4K,4K| OUR SIBERIA RU UHD/4K,4K UHD 3840P,,,none,0.0,
 4K| KINO RU UHD/4K,4K| KINO RU UHD/4K,4K UHD 3840P,trex,KinoBarrandov.cz,callsign,0.9,
 4K| NOW SPORTS HK UHD/4K,4K| NOW SPORTS HK UHD/4K,4K UHD 3840P,,,none,0.0,
@@ -4337,7 +4337,7 @@ TF1.fr,4k| TF1 HDR/UHD/4K,4K UHD 3840P,trex,TF1.fr,id,1.0,
 4K| MUSEUM UHD/4K,4K| MUSEUM UHD/4K,4K UHD 3840P,,,none,0.0,
 4K| FRANCE 2 FR UHD/4K,4K| FRANCE 2 FR UHD/4K,4K UHD 3840P,,,none,0.0,France2.fr (0.88)
 4K| SLOW ES UHD/4K,4K| SLOW ES UHD/4K,4K UHD 3840P,,,none,0.0,6a1610bebdf296985fd95603-616df1be2cf008a748c8cb53 (0.83)
-4K| DECASA ES UHD/4K,4K| DECASA ES UHD/4K,4K UHD 3840P,provider,canaldecasa.es,name,0.95,alias
+4K| DECASA ES UHD/4K,4K| DECASA ES UHD/4K,4K UHD 3840P,trex,CanalDecasa.es,name,0.95,alias
 4K| BEIN UHD/4K NM,4K| BEIN UHD/4K NM,4K UHD 3840P,,,none,0.0,113143.PlutoTV (0.73)
 4K| NOW SPORTS PREMIER LEAGUE UHD/4K NM,4K| NOW SPORTS PREMIER LEAGUE UHD/4K NM,4K UHD 3840P,,,none,0.0,
 4K| M+ LALIGA TV UHD/4K NM,4K| M+ LALIGA TV UHD/4K NM,4K UHD 3840P,,,none,0.0,mplusellasv.es (0.62)
@@ -4348,12 +4348,12 @@ TF1.fr,4k| TF1 HDR/UHD/4K,4K UHD 3840P,trex,TF1.fr,id,1.0,
 4K| MUSEUM UHD,4K| MUSEUM UHD,4K UHD 3840P,,,none,0.0,
 4K| BLOOMBERG UHD,4K| BLOOMBERG UHD,4K UHD 3840P,trex,Bloomberg.za,name,0.95,
 US-CNN,4K| CNN UHD 4K,4K UHD 3840P,trex,US-CNN,id,1.0,
-4K| COCINA UHD,4K| COCINA UHD,4K UHD 3840P,provider,canalcocina.es,name,0.95,alias
-4K| DECASA UHD,4K| DECASA UHD,4K UHD 3840P,provider,canaldecasa.es,name,0.95,alias
+4K| COCINA UHD,4K| COCINA UHD,4K UHD 3840P,trex,CanalCocina.es,name,0.95,alias
+4K| DECASA UHD,4K| DECASA UHD,4K UHD 3840P,trex,CanalDecasa.es,name,0.95,alias
 LA1.es,4K| LA 1 UHD,4K UHD 3840P,trex,LA1.es,id,1.0,
 4K| BLOOMBERG+ UHD/4K,4K| BLOOMBERG+ UHD/4K,4K UHD 3840P,pluto,54ff7ba69222cb1c2624c584,fuzzy,0.93,
 4K| QVC UHD,4K| QVC UHD,4K UHD 3840P,trex,QVC.uk,name,0.95,
-4K| ODISEA UHD,4K| ODISEA UHD,4K UHD 3840P,provider,odisea.es,name,0.95,
+4K| ODISEA UHD,4K| ODISEA UHD,4K UHD 3840P,trex,Odisea.es,name,0.95,
 4K| SKY PRIMAFILA 1 UHD,4K| SKY PRIMAFILA 1 UHD,4K UHD 3840P,,,none,0.0,SkySportF1.it (0.61)
 4K| SKY PRIMAFILA 2 UHD,4K| SKY PRIMAFILA 2 UHD,4K UHD 3840P,,,none,0.0,SKYRacing2.au (0.52)
 4K| SKY PRIMAFILA 3 UHD,4K| SKY PRIMAFILA 3 UHD,4K UHD 3840P,,,none,0.0,
