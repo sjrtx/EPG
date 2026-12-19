@@ -593,6 +593,91 @@ LOGO_DIR = os.path.join(ROOT, "logos")
 LOGO_INDEX = os.path.join(LOGO_DIR, "index.json")
 
 
+def lighten(im):
+    """A logo drawn in black or dark colours on a see-through background, made readable on a dark screen:
+    black and dark grey turn white or light grey, dark colours (navy, maroon) get brighter in the same colour."""
+    import colorsys
+    im = im.convert("RGBA")
+    px = im.load()
+    for y in range(im.height):
+        for x in range(im.width):
+            r, g, b, a = px[x, y]
+            if not a:
+                continue
+            h, sat, v = colorsys.rgb_to_hsv(r / 255, g / 255, b / 255)
+            if sat < 0.25 and v < 0.6:
+                w = round(255 * (1 - v))
+                px[x, y] = (w, w, w, a)
+            elif v < 0.45:
+                rr, gg, bb = colorsys.hsv_to_rgb(h, sat, min(1.0, 0.72 + v * 0.5))
+                px[x, y] = (round(rr * 255), round(gg * 255), round(bb * 255), a)
+    return im
+
+
+def light_logos(chans, cfg):
+    """Dark logos on a see-through background vanish on TiviMate's dark screen: save a lightened copy in logos/
+    and point the channel at it. Each logo is checked once (logos/dark.json remembers the answer)."""
+    base = cfg.get("logo_base", "")
+    try:
+        from PIL import Image
+    except ImportError:
+        print("Logos: Pillow not installed, dark logos left as they are")
+        return
+    if not base:
+        return
+    import hashlib
+    import io
+    from concurrent.futures import ThreadPoolExecutor
+    memo_path = os.path.join(LOGO_DIR, "dark.json")
+    memo = {}
+    if os.path.exists(memo_path):
+        with open(memo_path, encoding="utf-8") as f:
+            memo = json.load(f)
+    urls = {c.get("logo") for c in chans if c.get("logo")} - set(memo)
+    urls = {u for u in urls if not u.startswith(base + "w_")}
+
+    def check(url):
+        try:
+            if url.startswith(base):
+                with open(os.path.join(LOGO_DIR, url[len(base):]), "rb") as f:
+                    data = f.read()
+            else:
+                req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (iptv-epg builder)"})
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    data = r.read()
+            im = Image.open(io.BytesIO(data)).convert("RGBA")
+        except Exception:
+            return url, None  # unreadable today: try again next run
+        small = im.copy()
+        small.thumbnail((128, 128))
+        px = list(small.getdata())
+        seen = [q for q in px if q[3] > 40]
+        if not seen or len(seen) > 0.85 * len(px):
+            return url, ""  # empty, or a solid background behind the logo: readable as it is
+        dark = sum(1 for r, g, b, a in seen if 0.299 * r + 0.587 * g + 0.114 * b < 70)
+        if dark < 0.6 * len(seen):
+            return url, ""
+        if max(im.size) > 600:
+            im.thumbnail((600, 600))
+        name = "w_" + hashlib.sha1(url.encode()).hexdigest()[:12] + ".png"
+        lighten(im).save(os.path.join(LOGO_DIR, name), optimize=True)
+        return url, name
+
+    os.makedirs(LOGO_DIR, exist_ok=True)
+    with ThreadPoolExecutor(8) as pool:
+        for url, ans in pool.map(check, sorted(urls)):
+            if ans is not None:
+                memo[url] = ans
+    with open(memo_path, "w", encoding="utf-8") as f:
+        json.dump(memo, f, indent=0, sort_keys=True)
+    n = 0
+    for c in chans:
+        if memo.get(c.get("logo") or ""):
+            c["logo"] = base + memo[c["logo"]]
+            n += 1
+    print(f"Logos: {n} channels with a dark logo got a lightened copy ({len(urls)} logos checked for the first time)")
+
+
 def save_logos(chans_by_key, cfg):
     hosts = [h.lower() for h in cfg.get("save_logos_from", [])]
     base = cfg.get("logo_base", "")
@@ -1127,6 +1212,7 @@ def main():
         for c in by_key.values():
             c["logo"] = fixes.get(norm(c["name"]), c["logo"])
     save_logos(by_key, cfg)
+    light_logos([by_key[k] for k in with_data] + [rest[k] for k in rest_listings], cfg)  # only channels in the guide
     def write(f, before, also=None):
         shown = {k: by_key[k] for k in with_data}
         shown.update({k: rest[k] for k in also or {}})
