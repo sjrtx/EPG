@@ -614,6 +614,28 @@ def lighten(im):
     return im
 
 
+def myepg_logos(chans, ids, cfg):
+    """logos/myepg/: myepg.top's logos (cleaner than the services' own), saved in the repo with
+    logos/myepg/index.json ({by_id: {guide id: file}, by_name: {cleaned-up name: file}}). A channel takes the one
+    for its guide id, its playlist id or its name; channels myepg has no logo for keep the one they have."""
+    base = cfg.get("logo_base", "")
+    ix_path = os.path.join(LOGO_DIR, "myepg", "index.json")
+    if not base or not os.path.exists(ix_path):
+        return
+    with open(ix_path, encoding="utf-8") as f:
+        ix = json.load(f)
+    n = 0
+    for k, c in chans.items():
+        f = None
+        for i in ids.get(k, ()):
+            f = f or ix["by_id"].get(i)
+        f = f or ix["by_name"].get(norm(c["name"]))
+        if f and os.path.exists(os.path.join(LOGO_DIR, "myepg", f)):
+            c["logo"] = base + "myepg/" + urllib.parse.quote(f)
+            n += 1
+    print(f"Logos: {n} channels use a myepg.top logo")
+
+
 def light_logos(chans, cfg):
     """Dark logos on a see-through background vanish on TiviMate's dark screen: save a lightened copy in logos/
     and point the channel at it. Each logo is checked once (logos/dark.json remembers the answer)."""
@@ -1203,6 +1225,10 @@ def main():
     if changed:
         print(f"Logos: {swapped} channels swapped a widely shared logo for a channel-specific one "
               f"({len(changed) - swapped} new logos didn't load and were left alone)")
+    row_ids = {r["key"]: [r["epg_id"]] for r in rows if r.get("epg_id")}
+    shown = {k: by_key[k] for k in with_data}
+    shown.update({k: rest[k] for k in rest_listings})
+    myepg_logos(shown, {k: row_ids.get(k, []) + [c.get("tvg_id") or ""] for k, c in shown.items()}, cfg)
     # logo_overrides.csv: cleaned-up channel name -> logo URL, for feeds that carry the wrong picture
     # (Strong8K's own guide gives Fox News the FOX ONE logo)
     ov = os.path.join(ROOT, "logo_overrides.csv")
