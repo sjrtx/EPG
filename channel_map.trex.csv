@@ -1164,7 +1164,7 @@ PRIME| SCRIPPS NEWS ᴿᴬᵂ,PRIME| SCRIPPS NEWS ᴿᴬᵂ,US| PRIME,epgshare-u
 PRIME| SHADES OF BLACK ᴿᴬᵂ,PRIME| SHADES OF BLACK ᴿᴬᵂ,US| PRIME,epgshare-us,Shades.of.Black.us2,name,0.95,
 PRIME| SHERIFFS: EL DORADO COUNTY ᴿᴬᵂ,PRIME| SHERIFFS: EL DORADO COUNTY ᴿᴬᵂ,US| PRIME,plex,6a1610bebdf296985fd95603-6707dc42da81682f2d1e6846,name,0.95,
 PRIME| SHOUT! MOVIES ᴿᴬᵂ,PRIME| SHOUT! MOVIES ᴿᴬᵂ,US| PRIME,iptvepg-us,ShoutMovies.us,name,0.95,
-PRIME| SHOWTIME WEST ᴿᴬᵂ,PRIME| SHOWTIME WEST ᴿᴬᵂ,US| PRIME,provider,showtimewest.us,name,0.95,
+PRIME| SHOWTIME WEST ᴿᴬᵂ,PRIME| SHOWTIME WEST ᴿᴬᵂ,US| PRIME,trex,US-Showtime West,name,0.95,
 PRIME| SHOWTIME ᴿᴬᵂ,PRIME| SHOWTIME ᴿᴬᵂ,US| PRIME,trex,Showtime.us,name,0.95,
 PRIME| SILENT WITNESS & NEW TRICKS ᴿᴬᵂ,PRIME| SILENT WITNESS & NEW TRICKS ᴿᴬᵂ,US| PRIME,samsung,US2600027AI,name,0.95,
 PRIME| SKY NEWS ᴿᴬᵂ,PRIME| SKY NEWS ᴿᴬᵂ,US| PRIME,pluto,55b285cd2665de274553d66f,name,0.95,
@@ -1225,7 +1225,7 @@ PRIME| THE FIRST 48 BY A&E ᴿᴬᵂ,PRIME| THE FIRST 48 BY A&E ᴿᴬᵂ,US| PR
 PRIME| THE GIRLS NEXT DOOR ᴿᴬᵂ,PRIME| THE GIRLS NEXT DOOR ᴿᴬᵂ,US| PRIME,,,none,0.0,
 PRIME| THE GRAND TOUR ᴿᴬᵂ,PRIME| THE GRAND TOUR ᴿᴬᵂ,US| PRIME,,,none,0.0,TheStandUpChannel.us (0.64)
 PRIME| THE INCREDIBLE DR. POL ᴿᴬᵂ,PRIME| THE INCREDIBLE DR. POL ᴿᴬᵂ,US| PRIME,samsung,US4100031FK,name,0.95,
-PRIME| THE JACK HANNA CHANNEL ᴿᴬᵂ,PRIME| THE JACK HANNA CHANNEL ᴿᴬᵂ,US| PRIME,samsung,USBC2100009GT,name,0.95,
+PRIME| THE JACK HANNA CHANNEL ᴿᴬᵂ,PRIME| THE JACK HANNA CHANNEL ᴿᴬᵂ,US| PRIME,epgshare-us,The.Jack.Hanna.Channel.us2,name,0.95,
 PRIME| THE JIM ROME SHOW ᴿᴬᵂ,PRIME| THE JIM ROME SHOW ᴿᴬᵂ,US| PRIME,iptvepg-us,TheJimRomeShow.us,name,0.95,
 PRIME| THE LONE RANGER ᴿᴬᵂ,PRIME| THE LONE RANGER ᴿᴬᵂ,US| PRIME,pluto,65a6dafb7bdc8d0008473c85,name,0.95,
 PRIME| THE MARTHA STEWART CHANNEL ᴿᴬᵂ,PRIME| THE MARTHA STEWART CHANNEL ᴿᴬᵂ,US| PRIME,pluto,67c62ac2095aea2ec805eb34,name,0.95,
@@ -1989,7 +1989,7 @@ TUBI| THE CAROL BURNETT SHOW ᴿᴬᵂ,TUBI| THE CAROL BURNETT SHOW ᴿᴬᵂ,US
 TUBI| THE CONNERS ᴿᴬᵂ,TUBI| THE CONNERS ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,samsung,US1900012GD,name,0.95,
 TUBI| THE FBI ᴿᴬᵂ,TUBI| THE FBI ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,pluto,6ad7a739256eee83f133749e,name,0.95,
 TUBI| THEGRIO ᴿᴬᵂ,TUBI| THEGRIO ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,epgshare-us,The.Grio.HD.us2,name,0.95,
-TUBI| THE JACK HANNA CHANNEL ᴿᴬᵂ,TUBI| THE JACK HANNA CHANNEL ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,samsung,USBC2100009GT,name,0.95,
+TUBI| THE JACK HANNA CHANNEL ᴿᴬᵂ,TUBI| THE JACK HANNA CHANNEL ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,epgshare-us,The.Jack.Hanna.Channel.us2,name,0.95,
 TUBI| THE JOHNNY CARSON SHOW ᴿᴬᵂ,TUBI| THE JOHNNY CARSON SHOW ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,tubi,658746,name,0.95,
 TUBI| THE MASKED SINGER ᴿᴬᵂ,TUBI| THE MASKED SINGER ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,iptvepg-us,TheMaskedSinger.us,name,0.95,
 TUBI| THE RIFLEMAN ᴿᴬᵂ,TUBI| THE RIFLEMAN ᴿᴬᵂ,US| TUBI ᴿᴬᵂ,pluto,5e825550e758c700077b0aef,name,0.95,
@@ -3332,7 +3332,7 @@ US| TELEMUNDO 46 (KXTQ) LUBBOCK/TEXAS,US| TELEMUNDO 46 (KXTQ) LUBBOCK/TEXAS,US| 
 US| TELEMUNDO 51 (WSCV) MIAMI,US| TELEMUNDO 51 (WSCV) MIAMI,US| TELEMUNDO NETWORK,provider,WSCV.us,name,0.95,
 US| TELEMUNDO 52 (KVEA) LOS ANGELES,US| TELEMUNDO 52 (KVEA) LOS ANGELES,US| TELEMUNDO NETWORK,epgshare-us-locals,KVEA-DT.us_locals1,callsign,0.9,
 US| TELEMUNDO 6 (WTCL) CLEVELAND,US| TELEMUNDO 6 (WTCL) CLEVELAND,US| TELEMUNDO NETWORK,epgshare-us-locals,WTCL-LD.us_locals1,callsign,0.9,
-US| TELEMUNDO TELEVISION NETWORK (WEST),US| TELEMUNDO TELEVISION NETWORK (WEST),US| TELEMUNDO NETWORK,trex,us.SHOXBET - Pacific,twin,1.0,same as US: TELEMUNDO TELEVISION NETWORK (WEST) ᴴᴰ in the other service
+US| TELEMUNDO TELEVISION NETWORK (WEST),US| TELEMUNDO TELEVISION NETWORK (WEST),US| TELEMUNDO NETWORK,trex,us.SHOXBET - Pacific,twin,1.0,same as US| SHOXBET (WEST)
 ##### HBO ORIGINAL #####,##### HBO ORIGINAL #####,US| HBO MAX NETWORK,,,divider,0,
 US| HBOMAX ORIGINAL INFO ᴴᴰ,US| HBOMAX ORIGINAL INFO ᴴᴰ,US| HBO MAX NETWORK,,,none,0.0,
 US| HBOMAX ORIGINAL 1 ᴴᴰ,US| HBOMAX ORIGINAL 1 ᴴᴰ,US| HBO MAX NETWORK,,,none,0.0,
@@ -3397,7 +3397,7 @@ UK| THATS TV,UK| THATS TV,UK| GENERAL,,,none,0.0,
 UK| TALK TV FHD,UK| TALK TV FHD,UK| GENERAL,trex,TalkTV.uk,name,0.95,
 TalkTV.uk,UK| TALK TV HD,UK| GENERAL,trex,TalkTV.uk,id,1.0,
 UK| U&W HD,UK| U&W HD,UK| GENERAL,epgshare-uk,U.and.W.HD.uk,name,0.95,
-HGTV.uk,UK| HGTV,UK| GENERAL,trex,HGTV.us,twin,1.0,same as UK: HGTV ◉ in the other service
+HGTV.uk,UK| HGTV,UK| GENERAL,provider,hgtv.us,twin,0.95,same as UK: HGTV ◉ in the other service
 UK| STV CENTRAL WEST,UK| STV CENTRAL WEST,UK| GENERAL,,,none,0.0,STV.Central.uk (0.83)
 UK| STV CENTRAL EAST,UK| STV CENTRAL EAST,UK| GENERAL,epgshare-uk,STV.Central.uk,name,0.95,
 UK| STV NORTH,UK| STV NORTH,UK| GENERAL,epgshare-uk,STV.North.uk,name,0.95,
@@ -3485,7 +3485,7 @@ UK| ITV WALES HEVC,UK| ITV WALES HEVC,UK| GENERAL,trex,ITVWales.uk,name,0.95,
 ##### SCOTLAND #####,##### SCOTLAND #####,UK| GENERAL,,,divider,0,
 UK| ITV BORDER SCOTLAND,UK| ITV BORDER SCOTLAND,UK| GENERAL,trex,ITV1.uk,name,0.95,alias
 ##### ENTERTAINMENT FHD #####,##### ENTERTAINMENT FHD #####,UK| ENTERTAINMENT,,,divider,0,
-AMC.uk,UK| AMC FHD,UK| ENTERTAINMENT,trex,AMC.us,twin,1.0,same as UK: AMC 4K ◉ in the other service
+AMC.uk,UK| AMC FHD,UK| ENTERTAINMENT,provider,AMC.us,twin,0.95,same as UK: AMC 4K ◉ in the other service
 Blaze.uk,UK| BLAZE FHD,UK| ENTERTAINMENT,trex,Blaze.uk,id,1.0,
 ComedyCentral.uk,UK| COMEDY CENTRAL FHD,UK| ENTERTAINMENT,trex,ComedyCentral.uk,id,1.0,
 UandDave.uk,UK| DAVE FHD,UK| ENTERTAINMENT,trex,UandDave.uk,id,1.0,
@@ -3499,7 +3499,7 @@ SkyAtlantic.uk,UK| SKY ATLANTIC FHD,UK| ENTERTAINMENT,trex,SkyAtlantic.uk,id,1.0
 SkyComedy.uk,UK| SKY COMEDY FHD,UK| ENTERTAINMENT,trex,SkyComedy.uk,id,1.0,
 SkyMax.uk,UK| SKY MAX FHD,UK| ENTERTAINMENT,provider,skymax.uk,id,1.0,
 SkyShowcase.uk,UK| SKY SHOWCASE FHD,UK| ENTERTAINMENT,,,none,0.0,
-uk.Syfy,UK| SYFY FHD,UK| ENTERTAINMENT,trex,Syfy.us,twin,1.0,same as UK: SYFY 4K ◉ in the other service
+uk.Syfy,UK| SYFY FHD,UK| ENTERTAINMENT,provider,Syfy.us,twin,0.95,same as UK: SYFY 4K ◉ in the other service
 TCM.uk,UK| TCM FHD,UK| ENTERTAINMENT,trex,US-Turner Classic Movies USA,name,0.95,
 TLC.uk,UK| TLC FHD,UK| ENTERTAINMENT,trex,TLC.uk,id,1.0,
 UTV.uk,UK| UTV FHD,UK| ENTERTAINMENT,trex,UTV.uk,id,1.0,
@@ -3589,7 +3589,7 @@ UK| WION FHD,UK| WION FHD,UK| NEWS,,,none,0.0,
 ##### KIDS FHD #####,##### KIDS FHD #####,UK| KIDS,,,divider,0,
 Boomerang.uk,UK| BOOMERANG FHD,UK| KIDS,trex,Boomerang.uk,id,1.0,
 CartoonNetwork.uk,UK| CARTOON NETWORK FHD,UK| KIDS,trex,CartoonNetwork.uk,id,1.0,
-uk.Disney Chnl,UK| DISNEY CHANNEL FHD,UK| KIDS,trex,DisneyChannel.us,twin,1.0,same as UK: DISNEY CHANNEL 4K in the other service
+uk.Disney Chnl,UK| DISNEY CHANNEL FHD,UK| KIDS,epgshare-us,Disney.Channel.HD.us2,twin,0.95,same as UK: DISNEY CHANNEL 4K in the other service
 UK| NICKELODEON FHD,UK| NICKELODEON FHD,UK| KIDS,trex,Nickelodeon.uk,name,0.95,
 NickJunior.uk,UK| NICK JR FHD,UK| KIDS,trex,NickJunior.uk,id,1.0,
 Nickelodeon.uk,UK| NICKELODEON HD,UK| KIDS,trex,Nickelodeon.uk,id,1.0,
@@ -3712,7 +3712,7 @@ UK| SKY CINEMA THRILLER,UK| SKY CINEMA THRILLER HD,UK| MOVIES,trex,SkyThriller.u
 UK| TG4 HD,UK| TG4 HD,UK| MOVIES,,,none,0.0,
 ##### MOVIES SD #####,##### MOVIES SD #####,UK| MOVIES,,,divider,0,
 UK| COMEDY CENTRAL +1,UK| COMEDY CENTRAL +1,UK| MOVIES,epgshare-uk,ComedyCent+1.uk,fuzzy,0.91,
-UK| DRAMA +1,UK| DRAMA +1,UK| MOVIES,epgshare-uk,U.and.Drama.+1.uk,name,0.95,alias
+UK| DRAMA +1,UK| DRAMA +1,UK| MOVIES,epgshare-uk,U.and.Drama+1.uk,name,0.95,alias
 UK| E4 +1,UK| E4 +1,UK| MOVIES,epgshare-uk,E4+1.uk,name,0.95,
 UK| FILM 4 +1,UK| FILM 4 +1,UK| MOVIES,epgshare-uk,Film4+1.uk,name,0.95,
 GreatAction.uk,UK| GREAT! ACTION,UK| MOVIES,trex,GreatAction.uk,id,1.0,
