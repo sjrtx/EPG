@@ -150,6 +150,7 @@
   "save_logos_from": [
     "logos.myepg.top"
   ],
+  "logo_swap": {"0d94819aa3ec.png": {"TELEMUNDO": "myepg/USA/TELEMUNDO.png", "NBC": "myepg/USA/NBC.us.png"}},
   "logo_base": "https://raw.githubusercontent.com/sjrtx/EPG/main/logos/",
   "days": 3,
   "fuzzy_cutoff": 0.88,

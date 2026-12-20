@@ -628,6 +628,59 @@ MYEPG_FOLDER = {"us": "USA", "ca": "Canada", "uk": "UK", "gb": "UK", "mx": "Mexi
                 "gt": "Guatemala", "hn": "Honduras", "cr": "Costa_Rica"}
 
 
+# playlist group -> myepg folders, where the group is a language, a platform or a 3-letter code.
+# AR is Arabic on both services (Argentina is ARG); SA is South Africa on Trex.
+MYEPG_GROUP = {g: ["India"] for g in ("HINDI", "TAMIL", "TELUGU", "MALAYALAM", "KANNADA", "MARATHI", "GUJARATI", "PUNJABI",
+                                      "BENGALI", "BANGALI", "ASSAM", "ODIA", "BHOJPURI", "IN-NEWS")}
+MYEPG_GROUP.update({"AR": ["Saudi_Arabia", "UAE", "Egypt"], "OSN": ["Saudi_Arabia", "UAE"], "MYHD": ["Saudi_Arabia", "UAE"],
+                    "DSTV": ["South_Africa"], "AFR": ["South_Africa"], "SA": ["South_Africa", "Saudi_Arabia"],
+                    "ARG": ["Argentina"], "CHL": ["Chile"], "MXC": ["Mexico"],
+                    "LAT": ["Mexico", "Argentina", "Colombia", "Chile", "Peru", "Ecuador"], "AUS": ["Australia"], "SKYGO": ["Germany"], "WOW": ["Germany"],
+                    "JOYN": ["Germany"], "UK": ["UK", "India"], "CA": ["Canada", "USA"], "CA EN": ["Canada", "USA"]})
+US_GROUPS = {"US", "USA", "AT&T", "TV", "PRIME", "4K", "TUBI"}
+MYEPG_FILES = {}  # folder -> {squashed file name: file}
+
+
+def myepg_file(folder, name):
+    """A logo by its file name ('FX' -> USA/FX.us.png); the index only knows names myepg's guide listed."""
+    if folder not in MYEPG_FILES:
+        MYEPG_FILES[folder] = known = {}
+        path = os.path.join(LOGO_DIR, "myepg", folder)
+        for f in sorted(os.listdir(path)) if os.path.isdir(path) else []:
+            if f.endswith(".png") and not re.search(r"\.(sxm|tubi|pluto)\.", f):
+                stem = re.sub(r"\.[a-z]{2}$", "", f[:-4])
+                known.setdefault(re.sub(r"[^a-z0-9]", "", stem.lower().replace("+", "plus").replace("&", "and")), folder + "/" + f)
+    return MYEPG_FILES[folder].get(name)
+
+
+def swap_logo(c, cfg):
+    """{saved file: {word in the channel name, or "": replacement}}"""
+    for word, f in cfg.get("logo_swap", {}).get((c["logo"] or "").rsplit("/", 1)[-1], {}).items():
+        if word in c["name"].upper():
+            c["logo"] = cfg["logo_base"] + f
+            return
+
+
+def myepg_by_name(name, by_name):
+    group = re.split(r"[:|]", name or "")[0].strip().upper()
+    own = MYEPG_GROUP.get(group) or [x for x in [MYEPG_FOLDER.get(prefix_country(name))] if x] or (["USA"] if group in US_GROUPS else [])
+    n = norm(name)
+    found = by_name.get(n, {})  # several myepg channels share a name (A&E): the logo from this channel's country first
+    for folder in own + ["USA", "Canada", "UK", "Teams", "beIN", "Media", "247"]:
+        if found.get(folder):
+            return found[folder]
+    # then, in the channel's own country only: the file name, and the name without EAST / WEST / CANADA / THE
+    tail = r"(?<!foxsports)(?<!foxsportssouth)(east|west|pacific|canada)$"  # FOX Sports West is a channel, not a feed
+    bare = re.sub(tail, "", re.sub(r"^the(?=...)", "", n))
+    short = re.sub(tail, "", n)
+    for folder in own:
+        for x in dict.fromkeys([n, short, bare]):
+            f = len(x) > 1 and (by_name.get(x, {}).get(folder) or myepg_file(folder, x))
+            if f:
+                return f
+    return None
+
+
 def myepg_logos(chans, ids, cfg):
     """logos/myepg/: myepg.top's logos (cleaner than the services' own), saved in the repo with
     logos/myepg/index.json ({by_id: {guide id: file}, by_name: {cleaned-up name: {country folder: file}}, by_call: {call sign: file}}). A channel takes the one
@@ -643,10 +696,8 @@ def myepg_logos(chans, ids, cfg):
         f = None
         for i in ids.get(k, ()):
             f = f or ix["by_id"].get(i)
-        if not f:  # several myepg channels share a name (A&E): the logo from this channel's country first
-            by_country = ix["by_name"].get(norm(c["name"]), {})
-            for folder in [MYEPG_FOLDER.get(prefix_country(c["name"]), "")] + ["USA", "Canada", "UK", "Teams", "beIN", "Media", "247"]:
-                f = f or by_country.get(folder)
+        if not f or "myepg-logo" in f:  # myepg-logo.png is its "no logo" placeholder
+            f = myepg_by_name(c["name"], ix["by_name"])
         # local stations: myepg's logo made for that station (WCBS, KTLA); never its generic network logo
         # over the station logo the channel already has
         cs = call_signs(PREFIX.sub("", c["name"])) or [x for x in [station_call(c["name"])] if x]
@@ -654,6 +705,11 @@ def myepg_logos(chans, ids, cfg):
         if own:
             f = own[0]
         elif cs and f and not any(x.lower() in os.path.basename(f).lower() for x in cs):
+            f = None
+        # a sub-channel carries another network than its station's main one: FOX on KRQE-DT2 is not CBSKRQE.us.png
+        nets = set(re.findall(r"\b(ABC|CBS|NBC|FOX|CW|PBS|TELEMUNDO|UNIVISION|UNIM.S)(?![A-Z])", c["name"].upper()))
+        m = cs and f and re.match(r"(ABC|CBS|NBC|FOX)[KW][A-Z]{2,3}\b", os.path.basename(f))
+        if m and nets and m.group(1) not in nets:
             f = None
         if f and os.path.exists(os.path.join(LOGO_DIR, "myepg", f)):
             c["logo"] = base + "myepg/" + urllib.parse.quote(f)
@@ -767,6 +823,8 @@ def save_logos(chans_by_key, cfg):
                 saved += 1
     for key, c in chans_by_key.items():
         url = c["logo"]
+        if url and url.startswith(base):
+            continue  # already one of ours (myepg/, an override): the saved station logo must not replace it
         if url in idx["by_url"]:
             idx["by_key"][key] = idx["by_url"][url]
             c["logo"] = base + idx["by_url"][url]
@@ -1263,6 +1321,8 @@ def main():
         for c in list(by_key.values()) + [rest[k] for k in rest_listings]:
             c["logo"] = override_logo(fixes, c["name"]) or c["logo"]
     save_logos(by_key, cfg)
+    for c in by_key.values():  # logo_swap: a saved picture that is wrong wherever it turns up (NBC's Olympics peacock)
+        swap_logo(c, cfg)
     light_logos([by_key[k] for k in with_data] + [rest[k] for k in rest_listings], cfg)  # only channels in the guide
     def write(f, before, also=None):
         shown = {k: by_key[k] for k in with_data}
