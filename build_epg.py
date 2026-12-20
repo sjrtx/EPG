@@ -661,6 +661,20 @@ def swap_logo(c, cfg):
             return
 
 
+def full_quality(chans, cfg):
+    """logos/hq/: myepg's untouched originals (US and Spanish-language folders). Used in place of the smaller copy in
+    logos/myepg/ whenever there is one; logos myepg had in black are not in hq/, so the lightened copy stays."""
+    base = cfg.get("logo_base", "")
+    small = base + "myepg/"
+    n = 0
+    for c in chans:
+        u = c.get("logo") or ""
+        if base and u.startswith(small) and os.path.exists(os.path.join(LOGO_DIR, "hq", urllib.parse.unquote(u[len(small):]))):
+            c["logo"] = base + "hq/" + u[len(small):]
+            n += 1
+    print(f"Logos: {n} channels use a full-quality myepg logo")
+
+
 def myepg_by_name(name, by_name):
     group = re.split(r"[:|]", name or "")[0].strip().upper()
     own = MYEPG_GROUP.get(group) or [x for x in [MYEPG_FOLDER.get(prefix_country(name))] if x] or (["USA"] if group in US_GROUPS else [])
@@ -1323,7 +1337,9 @@ def main():
     save_logos(by_key, cfg)
     for c in by_key.values():  # logo_swap: a saved picture that is wrong wherever it turns up (NBC's Olympics peacock)
         swap_logo(c, cfg)
-    light_logos([by_key[k] for k in with_data] + [rest[k] for k in rest_listings], cfg)  # only channels in the guide
+    in_guide = [by_key[k] for k in with_data] + [rest[k] for k in rest_listings]
+    full_quality(in_guide, cfg)
+    light_logos(in_guide, cfg)
     def write(f, before, also=None):
         shown = {k: by_key[k] for k in with_data}
         shown.update({k: rest[k] for k in also or {}})
