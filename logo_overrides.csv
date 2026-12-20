@@ -1,3 +1,17 @@
 name,logo
 foxnews,http://dtil.tmsimg.com/assets/s16374_ll_h15_ab.png?w=360&h=270
 foxnewschannel,http://dtil.tmsimg.com/assets/s16374_ll_h15_ab.png?w=360&h=270
+espnusa,https://raw.githubusercontent.com/sjrtx/EPG/main/logos/myepg/USA/ESPN.us.png
+espn1,https://raw.githubusercontent.com/sjrtx/EPG/main/logos/myepg/USA/ESPN.us.png
+skyespn1,https://raw.githubusercontent.com/sjrtx/EPG/main/logos/myepg/USA/ESPN.us.png
+espn2,https://raw.githubusercontent.com/sjrtx/EPG/main/logos/myepg/Mexico/ESPN2.mx.png
+skyespn2,https://raw.githubusercontent.com/sjrtx/EPG/main/logos/myepg/Mexico/ESPN2.mx.png
+espn2ultra,https://raw.githubusercontent.com/sjrtx/EPG/main/logos/myepg/Mexico/ESPN2.mx.png
+espn3,https://raw.githubusercontent.com/sjrtx/EPG/main/logos/myepg/Mexico/ESPN3.mx.png
+espn3ultra,https://raw.githubusercontent.com/sjrtx/EPG/main/logos/myepg/Mexico/ESPN3.mx.png
+espn4,https://raw.githubusercontent.com/sjrtx/EPG/main/logos/myepg/Brazil/ESPN4.br.png
+espn4ultra,https://raw.githubusercontent.com/sjrtx/EPG/main/logos/myepg/Brazil/ESPN4.br.png
+espnnews,https://raw.githubusercontent.com/sjrtx/EPG/main/logos/myepg/USA/ESPNEWS.us.png
+espndeportes,https://raw.githubusercontent.com/sjrtx/EPG/main/logos/myepg/USA/ESPNDeportes.us.png
+espnocho,https://raw.githubusercontent.com/sjrtx/EPG/main/logos/myepg/USA/ESPN8TheOcho.us.png
+espnplus*,https://raw.githubusercontent.com/sjrtx/EPG/main/logos/myepg/USA/ESPN%2B1.neo.png

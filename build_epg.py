@@ -209,6 +209,12 @@ def norm(name):
     return re.sub(r"\s+", "", s)
 
 
+def override_logo(fixes, name):
+    """logo_overrides.csv entry for a channel; a name ending in * covers a numbered set (espnplus*)."""
+    n = norm(name)
+    return fixes.get(n) or next((u for k, u in fixes.items() if k.endswith("*") and n.startswith(k[:-1])), None)
+
+
 COUNTRY = re.compile(r"\.([a-z]{2})(?:_[a-z]+)?\d*(?:@.*)?$")  # ESPN.us, ESPN.HD.us2, KTRK.us_locals1, ESPN.us@HD
 
 
@@ -1254,8 +1260,8 @@ def main():
     if os.path.exists(ov):
         with open(ov, encoding="utf-8-sig", newline="") as f:
             fixes = {r["name"]: r["logo"] for r in csv.DictReader(f)}
-        for c in by_key.values():
-            c["logo"] = fixes.get(norm(c["name"]), c["logo"])
+        for c in list(by_key.values()) + [rest[k] for k in rest_listings]:
+            c["logo"] = override_logo(fixes, c["name"]) or c["logo"]
     save_logos(by_key, cfg)
     light_logos([by_key[k] for k in with_data] + [rest[k] for k in rest_listings], cfg)  # only channels in the guide
     def write(f, before, also=None):
