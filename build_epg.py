@@ -15,6 +15,7 @@ import datetime as dt
 import difflib
 import gzip
 import http.client
+import html
 import json
 import os
 import re
@@ -457,6 +458,26 @@ def load_aliases():
 RENAMED = load_aliases()
 
 
+# US guides whose ids carry no country ('I265.10035.schedulesdirect.org' for A&E). They may carry a US channel on past
+# its matched source, but only after same_schedule() has seen that both list the same shows.
+NO_COUNTRY_US = {"epgtalk-us", "epgtalk-sports", "epgpw-us"}
+
+
+def same_schedule(a, b):
+    """True when two guides' listings [(start, stop, XML)] are one channel's: where both have listings, at least six
+    shows in ten start at the same time under the same title (and there are enough of them to tell)."""
+    def titles(ps):
+        return {p[0]: re.sub(r"[^a-z0-9]", "", html.unescape("".join(re.findall(r"<title[^>]*>([^<]*)", p[2])[:1])).lower())
+                for p in ps}
+    ta, tb = titles(a), titles(b)
+    if not ta or not tb:
+        return False
+    lo, hi = max(min(ta), min(tb)), min(max(ta), max(tb))
+    mine = {t: n for t, n in ta.items() if lo <= t <= hi and n}
+    hits = sum(1 for t, n in mine.items() if tb.get(t) and (n[:10] in tb[t] or tb[t][:10] in n))
+    return len(mine) >= 4 and hits >= 0.6 * len(mine)
+
+
 SUBCHANNEL = re.compile(r"\b[KWXC][A-Z]{2,3}-?(?:DT|TV|LD|CD|LP)?[2-9]\b", re.I)  # KTRK-DT2: other programmes
 
 
@@ -527,6 +548,13 @@ class Index:
                 if len(calls) == 1:
                     out += self.all_call.get(calls[0], [])
         return [c for c in dict.fromkeys(out) if c != (src, cid)][:limit]
+
+    def no_country(self, ch):
+        """Entries with this name in US guides that don't say the country: see same_schedule()."""
+        if ch["cc"] != "us":
+            return []
+        return [c for c in dict.fromkeys(self.by_norm.get(norm(ch["name"]), []))
+                if c[0] in NO_COUNTRY_US and not country_of_id(c[1])][:4]
 
     def _pick(self, cands, cc, want=""):
         # feeds mislabel channels (AMC.us named 'AMC PLUS', MeTvToons.us named 'ME TV'): an id that says the
@@ -1156,6 +1184,7 @@ def main():
     lo, hi = now - dt.timedelta(hours=6), now + dt.timedelta(days=int(cfg.get("days", 3)))
     found = {}  # (source, epg_id) -> [(start, stop, programme XML with channel="@@KEY@@")]
     by_key = {c["key"]: c for c in chans}
+    unsure = {}  # playlist key -> the entries in feeds that need same_schedule() first
     feeds = {}  # playlist key -> [(source, epg_id), ...]: the match first, then other sources with the same channel
     for r in rows:
         if r["method"] in ("skip", "divider") or r["key"] not in by_key:
@@ -1165,6 +1194,8 @@ def main():
             alt += [(x["source"], x["epg_id"]) for x in other_twins(r["name"], by_key[r["key"]]["cc"])
                     if (x["source"], x["epg_id"]) not in alt]
             feeds[r["key"]] = [(r["source"], r["epg_id"])] + [a for a in alt if a != (r["source"], r["epg_id"])]
+            unsure[r["key"]] = [a for a in idx.no_country(by_key[r["key"]]) if a not in feeds[r["key"]]]
+            feeds[r["key"]] += unsure[r["key"]]
     need = {}
     for fs in feeds.values():
         for src, cid in fs:
@@ -1183,6 +1214,7 @@ def main():
             found.setdefault((src, cid), []).append((start, stop or start, ET.tostring(el, encoding="unicode").strip()))
     for v in found.values():
         v.sort(key=lambda p: p[0])
+    checked = []  # channels a guide without a country may carry on
     listings, extended = {}, 0  # playlist key -> [(start, stop, XML)]
     for k, fs in feeds.items():
         out = []
@@ -1190,6 +1222,10 @@ def main():
             end = max((p[1] for p in out), default=None)
             if end and end >= hi - dt.timedelta(hours=3):
                 break
+            if f in unsure.get(k, ()):
+                if not same_schedule(out, found.get(f, [])):
+                    continue
+                checked.append((k, f))
             more = [p for p in found.get(f, []) if end is None or p[0] >= end]
             # a later source only continues the schedule: no big hole between the two
             if more and (end is None or more[0][0] - end <= dt.timedelta(hours=6)):
@@ -1197,6 +1233,8 @@ def main():
                 out = out + more
         if out:
             listings[k] = no_overlaps(out)
+    if checked:
+        print(f"Extended: {len(set(k for k, _ in checked))} US channels also continue from a guide without country ids (same shows)")
     if extended:
         print(f"Extended: {extended} times a channel's listings were continued from another source")
 
