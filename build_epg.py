@@ -1043,6 +1043,51 @@ def service_listings(path, chans, lo, hi):
     return out
 
 
+NFL_TEAMS = set("""Arizona Cardinals|Atlanta Falcons|Baltimore Ravens|Buffalo Bills|Carolina Panthers|Chicago Bears|Cincinnati Bengals
+Cleveland Browns|Dallas Cowboys|Denver Broncos|Detroit Lions|Green Bay Packers|Houston Texans|Indianapolis Colts|Jacksonville Jaguars
+Kansas City Chiefs|Las Vegas Raiders|Los Angeles Chargers|Los Angeles Rams|Miami Dolphins|Minnesota Vikings|New England Patriots
+New Orleans Saints|New York Giants|New York Jets|Philadelphia Eagles|Pittsburgh Steelers|San Francisco 49ers|Seattle Seahawks
+Tampa Bay Buccaneers|Tennessee Titans|Washington Commanders""".replace("\n", "|").split("|"))
+
+
+def nfl_week(path, now, days=8):
+    """Which local stations carry which NFL game over the coming week, from a guide whose ids are network + call sign
+    ('FOXKRIV.us', 'CBSKALBDT2.us'): [{start, game, stations: ['FOX KRIV', ...], also: ['ESPN']}]. Signal Fox shows this."""
+    games = {}
+    lo, hi = now - dt.timedelta(hours=4), now + dt.timedelta(days=days)
+    for el in stream_elements(path, "programme"):
+        if not re.match(r"(Live\s*:\s*)?NFL Football", el.findtext("title") or "", re.I):
+            continue
+        start = parse_time(el.get("start", ""))
+        if not start or not lo <= start <= hi:
+            continue
+        for text in (el.findtext("sub-title"), el.findtext("desc")):
+            line = re.sub(r"\s+", " ", (text or "").strip().split("\n")[0]).strip()
+            m = re.match(r"(.+?) at (.+?)$", line)
+            if m and m.group(1) in NFL_TEAMS and m.group(2) in NFL_TEAMS:
+                break
+        else:
+            continue
+        g = games.setdefault((start.astimezone(UTC), line), {"stations": set(), "also": set()})
+        cid = el.get("channel") or ""
+        s = re.match(r"(ABC|CBS|NBC|FOX|CW|MNT|MYN|ION|IND)([KW][A-Z]{2,3})(?:DT\d|LD|CD|TV)?\.us$", cid)
+        if s:
+            g["stations"].add(f"{s.group(1)} {s.group(2)}")
+        elif re.fullmatch(r"(ESPN2?|NFLNetwork|TNT|USANetwork)\.us", cid):
+            g["also"].add(cid[:-3])
+    # one station's pregame can start the same game earlier than the others: one game, at the time most stations give
+    for key in sorted(games, key=lambda k: len(games[k]["stations"])):
+        for other in sorted(games, key=lambda k: -len(games[k]["stations"])):
+            if other != key and other[1] == key[1] and abs(other[0] - key[0]) <= dt.timedelta(hours=2):
+                for part in ("stations", "also"):
+                    games[other][part] |= games[key][part]
+                del games[key]
+                break
+    # a replay is on one cable channel only, hours after the game
+    return [{"start": int(t.timestamp()), "game": n, "stations": sorted(g["stations"]), "also": sorted(g["also"])}
+            for (t, n), g in sorted(games.items()) if g["stations"]]
+
+
 def main():
     cfg_path = sys.argv[sys.argv.index("--config") + 1] if "--config" in sys.argv else "config.json"
     cfg_path = cfg_path if os.path.isabs(cfg_path) else os.path.join(ROOT, cfg_path)
@@ -1181,6 +1226,15 @@ def main():
 
     # 4. programmes
     now = dt.datetime.now(UTC)
+    if cfg.get("nfl_output") and paths.get("iptvepg-us"):
+        try:
+            week = nfl_week(paths["iptvepg-us"], now)
+            if week:  # nothing in summer, or the source is down: the last list stays
+                with open(os.path.join(ROOT, cfg["nfl_output"]), "w", encoding="utf-8") as f:
+                    json.dump({"made": int(now.timestamp()), "games": week}, f)
+            print(f"NFL: {len(week)} games this week, on {len({s for g in week for s in g['stations']})} local stations")
+        except Exception as e:  # never lose the guide over this
+            print(f"NFL: list not made ({describe_error(e)})")
     lo, hi = now - dt.timedelta(hours=6), now + dt.timedelta(days=int(cfg.get("days", 3)))
     found = {}  # (source, epg_id) -> [(start, stop, programme XML with channel="@@KEY@@")]
     by_key = {c["key"]: c for c in chans}
