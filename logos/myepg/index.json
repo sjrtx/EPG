@@ -1092,7 +1092,7 @@
 "BNCNEWS(VIZBNCN).us": "USA/BNC.us.png",
 "BNNBloomberg(BNNB).ca": "Canada/Bloomberg.ca.png",
 "BRFernsehenNord(BRGER)(BRNORD).de": "Germany/BRFernsehenNord.de.png",
-"BRFernsehenS\u00fcd(BRGER)(BRSUED).de": "Germany/rbb-fernsehen-de.png",
+"BRFernsehenSüd(BRGER)(BRSUED).de": "Germany/rbb-fernsehen-de.png",
 "BRKNews.in": "India/BRKNews.in.png",
 "BTN+10.dko": "USA/BTN+10.dko.png",
 "BTN+11.dko": "USA/BTN+11.dko.png",
@@ -1156,7 +1156,7 @@
 "BrooklynNets.sxm": "USA/BrooklynNets.nba.png",
 "BuffaloBills.sxm": "USA/BuffaloBills.nfl.png",
 "BuffaloSabres.sxm": "USA/BuffaloSabres.nhl.png",
-"B\u1eafc.Ninh.vn": "Vietnam/BACNINH.vn.png",
+"Bắc.Ninh.vn": "Vietnam/BACNINH.vn.png",
 "C5N.ar": "Argentina/C5N.ar.png",
 "CABLE06(CABLE06).ca": "Canada/AHL.png",
 "CALAWesterns(CALAWST).bm": "Caribbean/CalaWesterns.ja.png",
@@ -1480,7 +1480,7 @@
 "CanalOnce.mx": "Mexico/CanalOnce.mx.png",
 "CanalRural.ar": "Argentina/CanalRural.ar.png",
 "CanalUno(UNOGUAY).ec": "Ecuador/CanalUNO.ec.png",
-"Can\u00e7\u00e3oNova(CANCAON).br": "Brazil/CancaoNova.br.png",
+"CançãoNova(CANCAON).br": "Brazil/CancaoNova.br.png",
 "CapeTownTV.za": "South_Africa/CapeTownTV.za.png",
 "Capital.uk": "UK/Capital.uk.png",
 "CarChase.pluto": "USA/CarChase.us.png",
@@ -1520,7 +1520,7 @@
 "ChasingCriminals(WBTVCC).us": "USA/Chasing.Criminals.tubi.png",
 "Chelsea.epl": "UK/Chelsea.epl.png",
 "ChicagoBulls.sxm": "USA/ChicagoBulls.nba.png",
-"Chilevisi\u00f3n(Independent)(CHVSTGO).cl": "Chile/Chilevision.cl.png",
+"Chilevisión(Independent)(CHVSTGO).cl": "Chile/Chilevision.cl.png",
 "Chutti.TV.in": "India/ChuttiTV.in.png",
 "Cima.eg": "Egypt/Cima.eg.png",
 "CineAr.ar": "Argentina/CineAr.ar.png",
@@ -1595,7 +1595,7 @@
 "Cultura(CULTURA).br": "Brazil/Cultura.br.png",
 "CuriosityNOW.us": "USA/CuriosityNOW.us.png",
 "Curta!(CURTA).br": "Brazil/Curta.br.png",
-"C\u00e0.Mau.vn": "Vietnam/CaMau.vn-2.png",
+"Cà.Mau.vn": "Vietnam/CaMau.vn-2.png",
 "D+100.uk": "USA/SEC+100.us.png",
 "DAZN1.ca": "Canada/DAZN1.ca.png",
 "DAZN1.uk": "UK/DAZN1.uk.png",
@@ -1633,9 +1633,9 @@
 "Das.Erste.de": "Germany/ARD-alpha.de.png",
 "DayStar.za": "South_Africa/DayStar.za.png",
 "Daystar(DAYSTR).uk": "UK/DAYSTAR.uk.png",
-"Daystar.Espa\u00f1ol.us2": "USA/DAYSTAR.us.png",
+"Daystar.Español.us2": "USA/DAYSTAR.us.png",
 "Daystar.ca": "Canada/Daystar.ca.png",
-"DePel\u00edcula.mx": "Mexico/DePel\u00edcula.mx.png",
+"DePelícula.mx": "Mexico/DePelícula.mx.png",
 "DealorNoDeal.us": "USA/DealorNoDeal.us.png",
 "DejaView.ca": "Canada/DejaView.ca.png",
 "DenverNuggets.sxm": "USA/DenverNuggets.nba.png",
@@ -2066,7 +2066,7 @@
 "FamilyUnscripted(WBTV8).us": "USA/Family.Unscripted.tubi.png",
 "FanDuelSportsNetworkDetroitExtra.us": "USA/FanDuelSportsNetworkDetroit.us.png",
 "FanDuelSportsNetworkExtra(FDSDE).us": "USA/Fubo.Sports.Network.tubi.png",
-"FanDuelSportsNetworkSouthwest.us": "USA/ATTSportsNetSouthWest.us.png",
+"FanDuelSportsNetworkSouthwest.us": "USA/FanDuelSportsNetworkSouthwest.us.png",
 "FanduelTVExtra.us": "USA/FanduelTVExtra.us.png",
 "FashionTV.ph": "Philippines/FASHIONTV.ph.png",
 "FearFactor.us": "USA/FearFactor.us.png",
@@ -2253,7 +2253,7 @@
 "HTV.ar": "Argentina/HTV.ar.png",
 "HTV1.HD.vn": "Vietnam/HTV1.vn.png",
 "HTV2.HD.vn": "Vietnam/HTV2.vn.png",
-"HTVC.Gia.\u0110\u00ecnh.(HD).vn": "Vietnam/HTVCGiaDinh.vn-2.png",
+"HTVC.Gia.Đình.(HD).vn": "Vietnam/HTVCGiaDinh.vn-2.png",
 "HTVC.Phim.HD.vn": "Vietnam/HTVCPhuNu.vn-2.png",
 "Hallmark.Mystery.HD.us2": "USA/HallmarkMystery.us.png",
 "HallmarkChannelPacific.us": "USA/HallmarkChannel.us.png",
@@ -2345,7 +2345,7 @@
 "ITVQuiz(ITVQZVM).uk": "UK/ITVQuiz.uk.png",
 "ITVYorkshireEastHD(ITVYEHD).uk": "UK/ITVYorkshireeast.uk.png",
 "ITVYorkshireWestHD(ITV1YWH).uk": "UK/ITV+1.uk.png",
-"IciRadio-CanadaPremi\u00e8re(CBV).ca": "Canada/ICI-RDI.ca.png",
+"IciRadio-CanadaPremière(CBV).ca": "Canada/ICI-RDI.ca.png",
 "IdealWorld(IDEAL).uk": "UK/IdealWorld.uk.png",
 "Ignition.za": "South_Africa/Ignition.za.png",
 "ImagenTV.mx": "Mexico/ImagenTV.mx.png",
@@ -2366,7 +2366,7 @@
 "InvestigationDiscovery(INVDISC).uk": "UK/InvestigationDiscovery.uk.png",
 "InvestigationDiscovery.us": "USA/InvestigationDiscovery.us.png",
 "InvestigationDiscoveryPacific.us": "USA/InvestigationDiscovery.us.png",
-"Investiga\u00e7\u00e3oDiscovery(IDB).br": "Brazil/InvestigacaoDiscovery.br.png",
+"InvestigaçãoDiscovery(IDB).br": "Brazil/InvestigacaoDiscovery.br.png",
 "Ishwar.TV.in": "India/IshwarTV.in.png",
 "JAKTV.id": "Indonesia/JAKTV.id.png",
 "Jai.Maharashtra.in": "India/JaiMaharashtra.in.png",
@@ -2429,7 +2429,7 @@
 "KartoonChannel!.pluto": "USA/Kartoon.Channel.tubi.png",
 "Kashish.News.in": "India/KashishNews.in.png",
 "Khabar.Fast.in": "India/KhabarFast.in.png",
-"Kh\u00e1nh.H\u00f2a.vn": "Vietnam/KhanhHoa.vn-2.png",
+"Khánh.Hòa.vn": "Vietnam/KhanhHoa.vn-2.png",
 "KidZoneMax.sa": "Saudi_Arabia/KidsZone+.sa.png",
 "KidsInTheHall.us": "USA/KidsInTheHall.us.png",
 "KidsTV.id": "Indonesia/KidsTV.id.png",
@@ -2566,7 +2566,7 @@
 "MLBNetwork(MLBN).ca": "Canada/MLBNetwork.ca-2.png",
 "MLBStrikeZone.us": "USA/MLBStrikeZone.us.png",
 "MLS-AustinFC.us": "USA/AustinFC.mls.png",
-"MLS-CFMontr\u00e9al.us": "USA/CFMontreal.mls.png",
+"MLS-CFMontréal.us": "USA/CFMontreal.mls.png",
 "MLS-CharlotteFC.us": "USA/CharlotteFC.mls.png",
 "MLS-ChicagoFireFC.us": "USA/MLSChicagoFireFC.js.us.png",
 "MLS-ColoradoRapids.us": "USA/MLSColoradoRapids.js.us.png",
@@ -2639,8 +2639,8 @@
 "ManchesterUnitedTelevision(MUTV).uk": "UK/ManchesterUnited.epl.png",
 "Manorama.News.in": "India/ManoramaNews.in.png",
 "ManoranjanTV.in": "India/ManoranjanTV.in.png",
-"MariaVisi\u00f3n(MARIA).cr": "Costa_Rica/Mariavision.cr.png",
-"MarqueeSports.us": "USA/Womens.Sports.Network.tubi.png",
+"MariaVisión(MARIA).cr": "Costa_Rica/Mariavision.cr.png",
+"MarqueeSports.us": "USA/MarqueeSportsNetwork.png",
 "MasperoZaman.eg": "Egypt/MasperoZaman.eg.png",
 "MassachusettsMinutemen.ncaaf": "myepg-logo.png",
 "Mathrubhumi.News.in": "India/MathrubhumiNews.in.png",
@@ -2798,7 +2798,7 @@
 "MysteryX(MYSTXUK).uk": "UK/Yesterday.uk.png",
 "MzansiBioskop.za": "South_Africa/MzansiBioskop.za.png",
 "MzansiMusic.za": "South_Africa/MzansiMagic.za.png",
-"M\u00e1sChic.mx": "Mexico/MasChic.mx.png",
+"MásChic.mx": "Mexico/MasChic.mx.png",
 "N24.DOKU.de": "Germany/N24Doku.de.png",
 "NBA-LosAngelesLakers.us": "USA/LosAngelesClippers.nba.png",
 "NBA.League.Pass.1.us2": "myepg-logo.png",
@@ -2819,7 +2819,7 @@
 "NBA15.dko": "USA/NBA15.dko.png",
 "NBATV.ca": "Canada/NBATV.ca.png",
 "NBAtv.us": "USA/NBAtv.us.png",
-"NBC.Sports.Bay.Area.Outer.Market.us2": "USA/NBC.us.png",
+"NBC.Sports.Bay.Area.Outer.Market.us2": "USA/NBC.alt.png",
 "NBC.True.CRMZ.us2": "USA/TrueCRMZ.us.png",
 "NBC10PhiladelphiaNews(WCAUSTR).us": "USA/NFL Philadelphia Eagles.png",
 "NBC4NewYorkNews(WNBCSTR).us": "USA/NFL New York Jets.png",
@@ -2900,17 +2900,17 @@
 "NBCNewsNOW.sxm": "USA/NBCNewsNOW.sxm.png",
 "NBCNewsNowHD.uk": "UK/NBCNewsNow.uk-2.png",
 "NBCSN.us": "USA/NBCSN.us.png",
-"NBCSports4K.us": "USA/NBC.us.png",
+"NBCSports4K.us": "USA/NBC.alt.png",
 "NBCSportsBayArea.us": "USA/NBCSportsBayArea.us.png",
 "NBCSportsBayAreaPlus.us": "USA/NBCSportsBayArea.us.png",
 "NBCSportsBoston.us": "USA/NBCSportsBoston.us.png",
 "NBCSportsCaliforniaPlus.us": "USA/NBCSportsCaliforniaPlus.us.png",
-"NBCSportsCaliforniaPlus2HDStreaming(NBCSCST).us": "USA/NBC.us.png",
+"NBCSportsCaliforniaPlus2HDStreaming(NBCSCST).us": "USA/NBC.alt.png",
 "NBCSportsChicago4K.us": "USA/NBCSportsChicago.us.png",
-"NBCSportsNOW.pluto": "USA/NBC.us.png",
-"NBCSportsNetwork(NBCSN).us": "USA/NBC.us.png",
+"NBCSportsNOW.pluto": "USA/NBC.alt.png",
+"NBCSportsNetwork(NBCSN).us": "USA/NBC.alt.png",
 "NBCSportsPhiladelphia.us": "USA/NBCSportsPhiladelphia.us.png",
-"NBCSportsPhiladelphiaPlus.us": "USA/NBC.us.png",
+"NBCSportsPhiladelphiaPlus.us": "USA/NBC.alt.png",
 "NBCWAFF.us": "USA/NBCWAFF.us.png",
 "NBCWAGT.us": "USA/NBCWAGT.us.png",
 "NBCWALB.us": "USA/NBCWALB.us.png",
@@ -3163,7 +3163,7 @@
 "NSports.br": "myepg-logo.png",
 "NTN24.co": "Colombia/NTN24.co.png",
 "NTV(Independent)(CJON).ca": "Canada/CJON-NTV.ca.png",
-"Naci\u00f3nDeportes3(FSP3).us": "USA/ViX+Deportes03.us-2.png",
+"NaciónDeportes3(FSP3).us": "USA/ViX+Deportes03.us-2.png",
 "NandighoshaTV.in": "India/NandighoshaTV.in.png",
 "NashBridges.pluto": "USA/Nash.Bridges.tubi.png",
 "NatGeoWild.br": "Brazil/NatGeoWild.br.png",
@@ -3213,7 +3213,7 @@
 "Newsy.us2": "USA/Newsy.us.png",
 "NewzroomAfrika.za": "South_Africa/NewzroomAfrika.za.png",
 "NextLevelSports.us": "USA/NextLevelSports.us.png",
-"Ngh\u1ec7.An.(HD).vn": "Vietnam/NGHEAN.vn.png",
+"Nghệ.An.(HD).vn": "Vietnam/NGHEAN.vn.png",
 "Nick.Hindi.in": "India/Nick+.in.png",
 "Nick.Jr..HD.id": "Indonesia/NickJr.id.png",
 "Nick.Tamil.in": "India/Ten-4-Tamil.png",
@@ -3405,7 +3405,7 @@
 "RT.uy": "Uruguay/RT.uy.png",
 "RTNews.us": "USA/RTNews.com.png",
 "RTNewsAr.sa": "Saudi_Arabia/SkyNewsArabia.sa.png",
-"RT\u00c91HD(RTE1HD).uk": "UK/RTEOne.ie.png",
+"RTÉ1HD(RTE1HD).uk": "UK/RTEOne.ie.png",
 "RVTV.us": "USA/RVTV.us.png",
 "RacerNetwork.us": "USA/RacerNetwork.us.png",
 "Racing240.za": "South_Africa/Racing240.za.png",
@@ -3508,7 +3508,7 @@
 "Sat.1Niedersachsen/Bremen(SAT1)(NIEBRE).de": "Germany/SAT.1.de.png",
 "Sathiyam.TV.in": "India/SathiyamTV.in.png",
 "Satsang.TV.in": "India/SatsangTV.in.png",
-"Savoirm\u00e9dia(Independent)(CFTU).ca": "Canada/SavoirMedia-CFTU.ca.png",
+"Savoirmédia(Independent)(CFTU).ca": "Canada/SavoirMedia-CFTU.ca.png",
 "SayYesToTheDress.us": "USA/SayYesToTheDress.us.png",
 "ScaresbyShudder.us": "USA/ScaresbyShudder.us.png",
 "Science(SCIENCE).us": "USA/Mystery.Science.Theater.3000.tubi.png",
@@ -3925,7 +3925,7 @@
 "TennisChannelPlus2(TNNSP02).us": "USA/TennisChannelPlus2.us.png",
 "TennisChannelPlus3(TNNSP03).us": "USA/TennisChannelPlus3.us.png",
 "TennisChannelPlus9(TNNSP09).us": "USA/TennisChannelPlus9.us.png",
-"Thanh.H\u00f3a.TV.HD.vn": "Vietnam/THANHHOA.vn.png",
+"Thanh.Hóa.TV.HD.vn": "Vietnam/THANHHOA.vn.png",
 "Thanthi.TV.in": "India/ThanthiTV.in.png",
 "That'sTV(THATSTV).uk": "UK/ThatsTV.uk.png",
 "Thats.TV.uk": "UK/LegendXtra.uk.png",
@@ -3963,7 +3963,7 @@
 "Three.nz": "New_Zealand/Three.nz.png",
 "Thrill.id": "Indonesia/Thrill.id.png",
 "Thrill.ph": "Philippines/THRILL.ph.png",
-"Th\u00e1i.Nguy\u00ean.vn": "Vietnam/THAINGUYEN.vn.png",
+"Thái.Nguyên.vn": "Vietnam/THAINGUYEN.vn.png",
 "Times.NOW.in": "India/TIMESNOW.in.png",
 "Times.Now.Navbharat.in": "India/TIMESNOW.in.png",
 "TimesNow(TIMES).us": "USA/MSNOW.sxm.png",
@@ -3994,8 +3994,8 @@
 "TrueCrime(TRUCRUK).uk": "UK/TrueCrime.uk.png",
 "TrueCrimeXtra(TCEXTRA).uk": "UK/TrueCrimeXtra.uk.png",
 "TrueFMTV.ph": "Philippines/TrueFMTV.ph.png",
-"Tuy\u00ean.Quang.TV.vn": "Vietnam/TuyenQuang.vn-2.png",
-"T\u00e2y.Ninh.TV.vn": "Vietnam/TAYNINH.vn.png",
+"Tuyên.Quang.TV.vn": "Vietnam/TuyenQuang.vn-2.png",
+"Tây.Ninh.TV.vn": "Vietnam/TAYNINH.vn.png",
 "U&DaveJaVu(UDAVEJV).uk": "UK/Dave.uk.png",
 "U&Drama.ch": "Switzerland/Drama.ch.png",
 "UEFASoccer-P(UEFAP).us": "myepg-logo.png",
@@ -4047,19 +4047,19 @@
 "VisionTV(VISION).ca": "Teams/Vision.png",
 "Vissa.TV.in": "India/VissaTV.in.png",
 "Volver.ar": "Argentina/Volver.ar.png",
-"V\u0129nh.Long.1.HD.vn": "Vietnam/VINHLONG1.vn.png",
-"V\u0129nh.Long.2.HD.vn": "Vietnam/VINHLONG2.vn.png",
-"V\u0129nh.Long.3.HD.vn": "Vietnam/VinhLong3.vn-2.png",
+"Vĩnh.Long.1.HD.vn": "Vietnam/VINHLONG1.vn.png",
+"Vĩnh.Long.2.HD.vn": "Vietnam/VINHLONG2.vn.png",
+"Vĩnh.Long.3.HD.vn": "Vietnam/VinhLong3.vn-2.png",
 "WBTV-CrimeScenes(WBTV5).us": "USA/Crime.Scenes.tubi.png",
 "WDRAachenHD(WDRAAHD).de": "Germany/WDR.de.png",
 "WDRBielefeldHD(WDRBIEH).de": "Germany/WDR.de.png",
 "WDRBonnHD(WDRHD).de": "Germany/WDR.de.png",
 "WDRDortmundHD(WDRDORH).de": "Germany/WDR.de.png",
 "WDRDuisburgHD(WDRDHD).de": "Germany/WDR.de.png",
-"WDRD\u00fcsseldorfHD(WDRDUSH).de": "Germany/WDR.de.png",
+"WDRDüsseldorfHD(WDRDUSH).de": "Germany/WDR.de.png",
 "WDREssenHD(WDRESSH).de": "Germany/WDR.de.png",
-"WDRK\u00f6lnHD(WDRKHD).de": "Germany/WDR.de.png",
-"WDRM\u00fcnsterHD(WDRMUNH).de": "Germany/WDR.de.png",
+"WDRKölnHD(WDRKHD).de": "Germany/WDR.de.png",
+"WDRMünsterHD(WDRMUNH).de": "Germany/WDR.de.png",
 "WDRSiegenHD(WDRSIEH).de": "Germany/WDR.de.png",
 "WDRWuppertalHD(WDRWHD).de": "Germany/WDR.de.png",
 "WEEK-DT.us_locals1": "USA/WEEK.png",
@@ -10285,7 +10285,7 @@
 "dummy.27429011": "myepg-logo.png",
 "dummy.27429359": "myepg-logo.png",
 "dummy.27429621": "myepg-logo.png",
-"eExtra\u00a0HD.za": "South_Africa/eTVExtra.za.png",
+"eExtra HD.za": "South_Africa/eTVExtra.za.png",
 "eMoviesExtra.za": "South_Africa/eMoviesExtra.za.png",
 "eNCA.za": "South_Africa/eNewsChannelAfrica.za.png",
 "eToonz.za": "South_Africa/eToonz.za.png",
@@ -10792,7 +10792,7 @@
 "iptveditor.p12.c27381047": "USA/FoxNewsChannel.us.png",
 "iptveditor.p12.c27381048": "USA/Bloomberg.us.png",
 "iptveditor.p12.c27381049": "USA/BloombergQuicktake.us.png",
-"iptveditor.p12.c27381052": "USA/NBC.us.png",
+"iptveditor.p12.c27381052": "USA/NBC.alt.png",
 "iptveditor.p12.c27381053": "USA/WCAU.png",
 "iptveditor.p12.c27381057": "USA/News12Brooklyn.us.png",
 "iptveditor.p12.c27381062": "USA/News12Bronx.us.png",
@@ -10826,7 +10826,7 @@
 "iptveditor.p12.c27381198": "USA/NBCSportsCalifornia.us.png",
 "iptveditor.p12.c27381199": "USA/ChicagoSportsNetwork.us.png",
 "iptveditor.p12.c27381200": "USA/NBCSportsChicagoPlus.us.png",
-"iptveditor.p12.c27381203": "USA/Big10+Washington.us.png",
+"iptveditor.p12.c27381203": "USA/MonumentalSportsNetwork.us.png",
 "iptveditor.p12.c27381206": "USA/SpaceCityHomeNetwork.us.png",
 "iptveditor.p12.c27381207": "USA/ESPN.us.png",
 "iptveditor.p12.c27381210": "USA/ESPNU.us.png",
@@ -10847,7 +10847,7 @@
 "iptveditor.p12.c27381237": "USA/MSG2Plus.us.png",
 "iptveditor.p12.c27381243": "USA/NBCSportsCalifornia.us.png",
 "iptveditor.p12.c27381244": "USA/NBCSportsWashington.us.png",
-"iptveditor.p12.c27381246": "USA/NBC.us.png",
+"iptveditor.p12.c27381246": "USA/NBC.alt.png",
 "iptveditor.p12.c27381247": "USA/SECNetwork.us.png",
 "iptveditor.p12.c27381248": "USA/MonumentalSportsNetwork.us.png",
 "iptveditor.p12.c27381249": "USA/SNY.us.png",
@@ -11016,7 +11016,7 @@
 "iptveditor.p12.c27382126": "USA/TheBobRossChannel.us.png",
 "iptveditor.p12.c27382158": "USA/TheStandUpChannel.us.png",
 "iptveditor.p12.c27382159": "USA/TheThreeStooges+.us.png",
-"iptveditor.p12.c27382162": "USA/Womens.Sports.Network.tubi.png",
+"iptveditor.p12.c27382162": "USA/MarqueeSportsNetwork.png",
 "iptveditor.p12.c27382168": "USA/TMZ.us.png",
 "iptveditor.p12.c27382171": "USA/TODAYAllDay.us.png",
 "iptveditor.p12.c27382173": "USA/TopGearenespanol.pluto.png",
@@ -11035,7 +11035,7 @@
 "iptveditor.p12.c27382220": "USA/ABCWSOC.us.png",
 "iptveditor.p12.c27382243": "USA/ABCWABC.us.png",
 "iptveditor.p12.c27382389": "USA/CBS.png",
-"iptveditor.p12.c27382390": "USA/NBC.us.png",
+"iptveditor.p12.c27382390": "USA/NBC.alt.png",
 "iptveditor.p12.c27382392": "USA/ABC.png",
 "iptveditor.p12.c27382395": "USA/ABCNewsLive.sxm.png",
 "iptveditor.p12.c27382396": "USA/ACCDigitalNetwork.us.png",
@@ -11212,7 +11212,7 @@
 "iptveditor.p12.c27382880": "USA/MovieSphere.us-2.png",
 "iptveditor.p12.c27382883": "USA/Mystery.Science.Theater.3000.tubi.png",
 "iptveditor.p12.c27382886": "USA/NBA.us.png",
-"iptveditor.p12.c27382887": "USA/NBC.us.png",
+"iptveditor.p12.c27382887": "USA/NBC.alt.png",
 "iptveditor.p12.c27382893": "USA/OuterSphere.tubi.png",
 "iptveditor.p12.c27382895": "USA/PLL.Network.tubi.png",
 "iptveditor.p12.c27382897": "USA/Scripps.News.tubi.png",
@@ -11234,7 +11234,7 @@
 "iptveditor.p12.c27382927": "USA/WEWS.png",
 "iptveditor.p12.c27382928": "USA/WFTV.png",
 "iptveditor.p12.c27382930": "USA/WKYC.png",
-"iptveditor.p12.c27382931": "USA/Womens.Sports.Network.tubi.png",
+"iptveditor.p12.c27382931": "USA/MarqueeSportsNetwork.png",
 "iptveditor.p12.c27383086": "USA/UFC3.UFC.png",
 "iptveditor.p12.c27383087": "USA/UFC3.UFC.png",
 "iptveditor.p12.c27383088": "USA/UFC3.UFC.png",
@@ -11291,7 +11291,7 @@
 "iptveditor.p12.c27383940": "USA/ABC.png",
 "iptveditor.p12.c27383941": "USA/CBS.png",
 "iptveditor.p12.c27383942": "USA/FOX.alt.png",
-"iptveditor.p12.c27383943": "USA/NBC.us.png",
+"iptveditor.p12.c27383943": "USA/NBC.alt.png",
 "iptveditor.p12.c27383948": "USA/NCAAF.alt.001.png",
 "iptveditor.p12.c27383950": "USA/NCAAF.alt.001.png",
 "iptveditor.p12.c27383951": "USA/NCAAF.alt.001.png",
@@ -12294,7 +12294,7 @@
 "iptveditor.p12.c27415854": "Colombia/Canal1.co.png",
 "iptveditor.p12.c27415868": "Colombia/DIRECTVSports+.co.png",
 "iptveditor.p12.c27415869": "Colombia/DIRECTVSports2.co.png",
-"iptveditor.p12.c27415884": "Colombia/Se\u00f1alColombia.co.png",
+"iptveditor.p12.c27415884": "Colombia/SeñalColombia.co.png",
 "iptveditor.p12.c27415888": "Colombia/CanalTRO.co.png",
 "iptveditor.p12.c27415902": "Costa_Rica/ExtraTV.cr.png",
 "iptveditor.p12.c27415918": "Costa_Rica/Multimedios.cr.png",
@@ -12909,7 +12909,7 @@
 "mioSports.sg": "Singapore/mioSports.sg.png",
 "mioSports2.sg": "Singapore/mioSports2.sg.png",
 "mioSports3.sg": "Singapore/mioSports3.sg.png",
-"m\u00fcnchen.tv.de": "Germany/munchen.tv.de.png",
+"münchen.tv.de": "Germany/munchen.tv.de.png",
 "nhl_event17.p13": "USA/NHL.alt.png",
 "nhl_event18.p13": "USA/NHL.alt.png",
 "rbbBerlin.de": "Germany/rbbBerlin.de.png",
@@ -12936,7 +12936,7 @@
 "tvNPremium.ph": "Philippines/tvNPremium.ph.png",
 "tvOne.id": "Indonesia/tvOne.id.png",
 "tvingolstadt.de": "Germany/tv.ingolstadt.de.png",
-"\u00a1HOLA!TV(HOLALA).ec": "Ecuador/GOLTV.ec.png"
+"¡HOLA!TV(HOLALA).ec": "Ecuador/GOLTV.ec.png"
 },
 "by_name": {
 "011pmblackhawkssenators": {
@@ -16426,7 +16426,8 @@
 "247": "247/MiamiVice.png"
 },
 "247midsomermurders": {
-"247": "247/MidsomerMurders.png"
+"247": "247/MidsomerMurders.png",
+"USA": "247/MidsomerMurders.png"
 },
 "247mightymagiswords": {
 "247": "247/MightyMagiswords.png"
@@ -16849,7 +16850,8 @@
 "247": "247/OnePunchManWanpanman.png"
 },
 "247onetreehill": {
-"247": "247/OneTreeHill.png"
+"247": "247/OneTreeHill.png",
+"USA": "247/OneTreeHill.png"
 },
 "247onlyfoolsandhorses": {
 "247": "247/OnlyFoolsAndHorses.png"
@@ -17524,7 +17526,8 @@
 "247": "247/Scream.png"
 },
 "247scrubs": {
-"247": "247/Scrubs.png"
+"247": "247/Scrubs.png",
+"USA": "247/Scrubs.png"
 },
 "247sealteam": {
 "247": "247/SEALTeam.png"
@@ -18733,7 +18736,8 @@
 "247": "247/TheObjectofMurder.png"
 },
 "247theoc": {
-"247": "247/TheOC.png"
+"247": "247/TheOC.png",
+"USA": "247/TheOC.png"
 },
 "247theoffice": {
 "247": "247/TheOffice.png"
@@ -19727,7 +19731,7 @@
 "USA": "USA/CBSWCBS.us.png"
 },
 "a3newyork04wnbcnbc": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "a3newyork04wnbcnbcnewyorkcty": {
 "USA": "USA/NBCWNBC.us.png"
@@ -20976,7 +20980,7 @@
 },
 "amcplus": {
 "UK": "UK/AMC.uk.png",
-"USA": "USA/AMCPlus.us.png"
+"USA": "USA/AMCPlus.png"
 },
 "amcpluscanada": {
 "Canada": "Canada/AMC.ca.png"
@@ -21605,7 +21609,7 @@
 "Malaysia": "Malaysia/Astro+Sports+Plus.png"
 },
 "atandtsportsnetrockymountain": {
-"USA": "USA/ATTSportsNetRockyMountain.us.png"
+"USA": "USA/ATandTSportsNetRockyMountain.png"
 },
 "atandtsportsnetsouthwest": {
 "USA": "USA/ATTSportsNetSouthWest.us.png"
@@ -22475,7 +22479,7 @@
 "Canada": "Canada/BBCC.png"
 },
 "bbccomedy": {
-"USA": "USA/Comedy.TV.us.png"
+"USA": "USA/BBCComedy.png"
 },
 "bbcearth": {
 "Canada": "Canada/BBCEarth.ca.png",
@@ -23122,7 +23126,7 @@
 "South_Africa": "South_Africa/BigBrotherMzansi.za.png"
 },
 "bigtennetwork": {
-"USA": "USA/NCAAF.alt.001.png"
+"USA": "USA/BigTenNetwork.png"
 },
 "bigtennetworkalt": {
 "USA": "USA/NCAAF.alt.001.png"
@@ -23288,7 +23292,7 @@
 "USA": "USA/HBO.Boxing.tubi.png"
 },
 "boxingtv": {
-"USA": "USA/HBO.Boxing.tubi.png"
+"USA": "USA/BoxingTV.png"
 },
 "boxoffice": {
 "myepg-logo.png": "myepg-logo.png"
@@ -25367,7 +25371,7 @@
 "myepg-logo.png": "myepg-logo.png"
 },
 "cbsnewsnewyork": {
-"USA": "USA/News.12.New.York.tubi.png",
+"USA": "USA/CBSNewsNewYork.png",
 "myepg-logo.png": "myepg-logo.png"
 },
 "cbsnewspittsburgh": {
@@ -26087,7 +26091,7 @@
 "USA": "USA/CourtTV.us.png"
 },
 "cowboy": {
-"USA": "USA/S-Channel.us.png"
+"USA": "USA/TheCowboyChannel.us.png"
 },
 "cowboyway": {
 "USA": "USA/CowboyWay.us.png"
@@ -26154,7 +26158,7 @@
 "Philippines": "Philippines/Crime&Investigation.ph.png"
 },
 "crimeandjustice": {
-"USA": "USA/CBS Justice.png"
+"USA": "USA/CrimeAndJustice.png"
 },
 "crimecultskillers": {
 "USA": "USA/Crime.Cults.Killers.tubi.png"
@@ -26176,7 +26180,7 @@
 "UK": "UK/ID.uk.png"
 },
 "crimescenes": {
-"USA": "USA/ViceNews.us.png"
+"USA": "USA/CrimeScenes.png"
 },
 "crimescenetv": {
 "USA": "USA/SundanceTV.us.png"
@@ -26212,10 +26216,10 @@
 "USA": "USA/NBCSportsPhiladelphia.us.png"
 },
 "csnphiladelphiaplus": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "csnwashington": {
-"USA": "USA/Big10+Washington.us.png"
+"USA": "USA/MonumentalSportsNetwork.us.png"
 },
 "cspan": {
 "USA": "USA/CSPAN.us.png"
@@ -26569,13 +26573,13 @@
 "USA": "USA/WPSG.png"
 },
 "cwpittsburgh": {
-"USA": "USA/WPCW.png"
+"USA": "USA/CW.png"
 },
 "cwpix11wpixnewyork": {
 "USA": "USA/WPIX.png"
 },
 "cwsacramento": {
-"USA": "USA/KMAX.png"
+"USA": "USA/CW.png"
 },
 "cwsanfrancisco": {
 "USA": "USA/KBCW.png"
@@ -26981,7 +26985,7 @@
 "Philippines": "Philippines/DISCOVERYCHANNEL.ph.png",
 "Saudi_Arabia": "Saudi_Arabia/Discovery.sa.png",
 "UK": "UK/DiscoveryChannel.uk.png",
-"USA": "USA/Discovery Turbo.png"
+"USA": "USA/DiscoveryChannel.us.png"
 },
 "discoveryarabicsa": {
 "Saudi_Arabia": "Saudi_Arabia/DiscoveryID.sa.png"
@@ -27065,7 +27069,7 @@
 "Canada": "Canada/DiscoveryVelocity.ca.png"
 },
 "discoverywest": {
-"USA": "USA/DiscoveryTurbo.us.png"
+"USA": "USA/DiscoveryChannel.us.png"
 },
 "discoveryworld": {
 "Brazil": "Brazil/DiscoveryWorld.br.png",
@@ -27537,7 +27541,7 @@
 "Mexico": "Mexico/DistritoComedia.mx.png"
 },
 "diy": {
-"USA": "USA/DIY.us.png"
+"USA": "USA/MagnoliaNetwork.us.png"
 },
 "dkobtnplus08": {
 "USA": "USA/BTN+08.dko.png"
@@ -28875,7 +28879,7 @@
 "UK": "UK/Falkirk.spfl.png"
 },
 "familyfeud": {
-"USA": "USA/Family.Faves.tubi.png"
+"USA": "USA/FamilyFeudSteveHarvey.peacocktv.png"
 },
 "familyfeudsteveharvey": {
 "USA": "USA/FamilyFeudSteveHarvey.peacocktv.png"
@@ -28993,7 +28997,7 @@
 "USA": "USA/FilmRiseAction.us.png"
 },
 "filmriseblacktv": {
-"USA": "USA/Filmrise Classic TV.png"
+"USA": "USA/FilmRise.Black.TV.tubi.png"
 },
 "filmrisebritishtv": {
 "USA": "USA/FilmRiseBritishTV.us.png"
@@ -31006,7 +31010,7 @@
 "Brazil": "Brazil/FOXSports.br.png"
 },
 "foxsportsdetroit": {
-"USA": "USA/FoxSportsDetroit.us.png"
+"USA": "USA/FanDuelSportsNetworkDetroit.us.png"
 },
 "foxsportsextra": {
 "USA": "USA/FOX.alt.png"
@@ -31131,7 +31135,7 @@
 "USA": "USA/Fubo.Sports.Network.tubi.png"
 },
 "fubosports2": {
-"USA": "USA/Fubo.Sports.Network.tubi.png"
+"USA": "Canada/fuboSportsNetwork2.ca.png"
 },
 "fubosportsnetwork": {
 "Canada": "Canada/fuboSportsNetwork.ca-2.png",
@@ -31150,7 +31154,7 @@
 "USA": "USA/Fuse.us.png"
 },
 "fusemusic": {
-"USA": "USA/FuseMusic.us.png"
+"USA": "USA/Fuse.us.png"
 },
 "futura": {
 "Brazil": "Brazil/Futura.br.png"
@@ -31162,7 +31166,8 @@
 "USA": "USA/NFHS024.alt.png"
 },
 "fxmovies": {
-"Mexico": "Mexico/FXMovies.mx.png"
+"Mexico": "Mexico/FXMovies.mx.png",
+"USA": "Mexico/FXMovies.mx.png"
 },
 "fxx": {
 "Canada": "Canada/FXX.ca.png",
@@ -31257,7 +31262,7 @@
 "myepg-logo.png": "myepg-logo.png"
 },
 "generationdrama": {
-"USA": "USA/tvb-drama.us.png"
+"USA": "USA/GenerationDrama.png"
 },
 "geonews": {
 "UK": "UK/GEONews.uk.png"
@@ -31272,7 +31277,7 @@
 "myepg-logo.png": "myepg-logo.png"
 },
 "getcomedy": {
-"USA": "USA/Comedy.TV.us.png"
+"USA": "USA/GetComedy.png"
 },
 "gettv": {
 "USA": "USA/getTV.us.png"
@@ -31473,7 +31478,7 @@
 "USA": "USA/ESPN.us.png"
 },
 "great": {
-"USA": "USA/GreatAmericanCountry.us.png"
+"USA": "USA/GREATtv.png"
 },
 "greataction": {
 "UK": "UK/GREAT!action.uk.png"
@@ -32359,7 +32364,7 @@
 "USA": "USA/HuntChannel.us.png"
 },
 "hunter": {
-"USA": "USA/TENNIS_PLUS.png"
+"USA": "USA/HUNTER.png"
 },
 "hunters": {
 "247": "247/Hunters.png"
@@ -33749,7 +33754,7 @@
 "myepg-logo.png": "myepg-logo.png"
 },
 "logo": {
-"USA": "USA/4k_Logo.png"
+"USA": "USA/Logo.us.png"
 },
 "logosbeinsports8ar": {
 "beIN": "beIN/bein_SPORTS.bi-en.png"
@@ -34081,7 +34086,7 @@
 "USA": "USA/ESPN.us.png"
 },
 "marqueesportsnetwork": {
-"USA": "USA/Womens.Sports.Network.tubi.png"
+"USA": "USA/MarqueeSportsNetwork.png"
 },
 "marshallvslouisianasat19dec1600estusexclusiveusespnplusppv176": {
 "USA": "USA/ESPN.us.png"
@@ -35198,7 +35203,7 @@
 "USA": "USA/MSG.us.png"
 },
 "msg2": {
-"USA": "USA/MSG.us.png"
+"USA": "USA/MSG2.us.png"
 },
 "msg2plus": {
 "USA": "USA/MSG2Plus.us.png"
@@ -35401,7 +35406,7 @@
 "Mexico": "Mexico/ComedyCentral.mx.png"
 },
 "mxdepelicula": {
-"Mexico": "Mexico/DePel\u00edcula.mx.png"
+"Mexico": "Mexico/DePelícula.mx.png"
 },
 "mxdiscovery": {
 "Mexico": "Mexico/DiscoveryChannel.mx.png"
@@ -36109,7 +36114,7 @@
 "USA": "USA/NBAtv.us.png"
 },
 "nbc": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "nbc10albanygawalb": {
 "USA": "USA/NBCWALB.us.png"
@@ -36760,7 +36765,7 @@
 "myepg-logo.png": "myepg-logo.png"
 },
 "nbcgolf": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "nbcgreenbaynewswgba": {
 "USA": "USA/NBCWGBA.us.png"
@@ -36796,7 +36801,7 @@
 "USA": "USA/NBCWLEX.us.png"
 },
 "nbclosangeles": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "nbclouisiana": {
 "myepg-logo.png": "myepg-logo.png"
@@ -36842,7 +36847,7 @@
 },
 "nbcnewsnow": {
 "UK": "UK/NBCNewsNOW.uk.png",
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "nbcnewsnowhd": {
 "UK": "UK/NBCNewsNow.uk-2.png"
@@ -36893,16 +36898,16 @@
 "myepg-logo.png": "myepg-logo.png"
 },
 "nbcsports": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "nbcsportsbayarea": {
 "USA": "USA/NBCSportsBayArea.us.png"
 },
 "nbcsportsbayareaoutermarket": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "nbcsportsbayareaplusalternate": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "nbcsportsboston": {
 "USA": "USA/NBCSportsBoston.us.png"
@@ -36914,10 +36919,10 @@
 "USA": "USA/NBCSportsCaliforniaPlus.us.png"
 },
 "nbcsportscaliforniaplus2": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "nbcsportscaliforniaplus2streaming": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "nbcsportschicago": {
 "USA": "USA/NBCSportsChicago.us.png"
@@ -36926,16 +36931,16 @@
 "USA": "USA/NBCSportsChicagoPlus.us.png"
 },
 "nbcsportsnetwork": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "nbcsportsnow": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "nbcsportsphiladelfia": {
 "USA": "USA/NBCSportsPhiladelphia.us.png"
 },
 "nbcsportswashington": {
-"USA": "USA/NBCSportsWashington.us.png"
+"USA": "USA/MonumentalSportsNetwork.us.png"
 },
 "nbcstlouisnewsksdk": {
 "USA": "USA/NBCKSDK.us.png"
@@ -42283,7 +42288,8 @@
 "myepg-logo.png": "myepg-logo.png"
 },
 "paramountpluswithshowtime": {
-"Canada": "Canada/ParamountNetwork.ca.png"
+"Canada": "Canada/ParamountNetwork.ca.png",
+"USA": "USA/Paramount+withShowtime.us.png"
 },
 "paramountpluswithshowtimeeast": {
 "USA": "USA/Paramount+withShowtime.us.png"
@@ -42944,10 +42950,10 @@
 "USA": "USA/Nash.Bridges.tubi.png"
 },
 "plutonbcnewsnow": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "plutonbcsportsnow": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "plutonews12newyork": {
 "USA": "USA/News.12.New.York.tubi.png"
@@ -43767,7 +43773,7 @@
 "Philippines": "Philippines/RPTV.ph.png"
 },
 "rtdocumentary": {
-"USA": "USA/Documentary+.us.png"
+"USA": "UK/RT.uk.png"
 },
 "rte1": {
 "UK": "UK/RTEOne.ie.png"
@@ -43827,7 +43833,7 @@
 "USA": "USA/PPV.png"
 },
 "ryzsports": {
-"USA": "USA/Sky Sports F1.png"
+"USA": "USA/RyzSports.png"
 },
 "s4c": {
 "UK": "UK/S4C.uk.png"
@@ -44025,7 +44031,7 @@
 "USA": "USA/ScaresbyShudder.us.png"
 },
 "science": {
-"USA": "USA/Mystery.Science.Theater.3000.tubi.png"
+"USA": "USA/ScienceChannel.png"
 },
 "scienceisamazing": {
 "USA": "USA/ScienceIsAmazing.us.png"
@@ -44088,7 +44094,7 @@
 "USA": "USA/ESPN.us.png"
 },
 "senal": {
-"Colombia": "Colombia/Se\u00f1alColombia.co.png"
+"Colombia": "Colombia/SeñalColombia.co.png"
 },
 "senalcolombia": {
 "Colombia": "Colombia/SenalColombia.co.png"
@@ -45593,7 +45599,8 @@
 "South_Africa": "South_Africa/ACTION.za.png"
 },
 "supersporttennis": {
-"South_Africa": "South_Africa/SuperSportTennis.za.png"
+"South_Africa": "South_Africa/SuperSportTennis.za.png",
+"USA": "South_Africa/SuperSportTennis.za.png"
 },
 "supersportvariety1": {
 "South_Africa": "South_Africa/SuperSportVariety1.za.png"
@@ -46476,7 +46483,7 @@
 "USA": "USA/The.Conners.tubi.png"
 },
 "thecowboy": {
-"USA": "USA/S-Channel.us.png"
+"USA": "USA/TheCowboyChannel.us.png"
 },
 "thedesignnetwork": {
 "USA": "USA/TheDesignNetwork.us.png"
@@ -46841,7 +46848,8 @@
 "USA": "USA/ESPN.us.png"
 },
 "trtworld": {
-"UK": "UK/TRTWorld.uk.png"
+"UK": "UK/TRTWorld.uk.png",
+"USA": "UK/TRTWorld.uk.png"
 },
 "truecrime": {
 "UK": "UK/TrueCrime.uk.png"
@@ -47763,7 +47771,8 @@
 "USA": "USA/UNIVERSO.us.png"
 },
 "univision": {
-"Costa_Rica": "Costa_Rica/Univision.cr.png"
+"Costa_Rica": "Costa_Rica/Univision.cr.png",
+"USA": "USA/Univision.us.png"
 },
 "univisioncanada": {
 "Canada": "Canada/Univision.ca.png"
@@ -47787,7 +47796,7 @@
 "247": "247/Upload.png"
 },
 "uptv": {
-"USA": "USA/Stand-UpTV.pluto.png"
+"USA": "USA/UPtv.us.png"
 },
 "us365blk": {
 "USA": "USA/365BLK.us.png"
@@ -52099,10 +52108,10 @@
 "USA": "USA/NBAtv.us.png"
 },
 "usnbc": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "usnbceastwnbc": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "usnbckagsbryancollegestationtx": {
 "USA": "USA/NBCKAGS.us.png"
@@ -52351,7 +52360,7 @@
 "USA": "USA/NBCSN.us.png"
 },
 "usnbcsports": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "usnbcsportsbayarea": {
 "USA": "USA/NBCSportsBayArea.us.png"
@@ -52376,7 +52385,7 @@
 "USA": "USA/NBCSportsPhiladelphia.us.png"
 },
 "usnbcsportsphiladelphiaplus": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "usnbcwaffhuntsvilleal": {
 "USA": "USA/NBCWAFF.us.png"
@@ -54538,7 +54547,7 @@
 "USA": "USA/FOX.alt.png"
 },
 "vncaab07": {
-"USA": "USA/NBC.us.png"
+"USA": "USA/NBC.alt.png"
 },
 "vncaab08": {
 "USA": "USA/NCAAB08.v.png"
@@ -55350,7 +55359,7 @@
 "UK": "UK/WolverhamptonWanderers.efl.png"
 },
 "womenssportsnetwork": {
-"USA": "USA/CBSSportsGolazoNetwork.us.png"
+"USA": "USA/WomensSportsNetwork.us.png"
 },
 "woohoo": {
 "Brazil": "Brazil/WooHoo.br.png"
@@ -55473,7 +55482,7 @@
 "USA": "USA/WWAY.png"
 },
 "wwe": {
-"USA": "USA/WWE.NXT.png"
+"USA": "South_Africa/WWE.za-2.png"
 },
 "wwesuperslam": {
 "South_Africa": "South_Africa/WWE.za-2.png"
@@ -56009,7 +56018,8 @@
 "India": "India/ZeeThirai.in.png"
 },
 "zeetv": {
-"India": "India/ZeeTV.in.png"
+"India": "India/ZeeTV.in.png",
+"USA": "Canada/ZEETV.ca.png"
 },
 "zeetvcanada": {
 "Canada": "Canada/ZEETV.ca.png"
@@ -56053,6 +56063,426 @@
 },
 "zthebeginningofeverything": {
 "247": "247/ZTheBeginningofEverything.png"
+},
+"bigbrother1": {
+"USA": "USA/BigBrotherCamera1.us.png"
+},
+"bigbrother2": {
+"USA": "USA/BigBrotherCamera2.us.png"
+},
+"bigbrother3": {
+"USA": "USA/BigBrotherCamera3.us.png"
+},
+"bigbrother4": {
+"USA": "USA/BigBrotherCamera4.us.png"
+},
+"bigbrotherquadview": {
+"USA": "USA/BigBrotherCamera1.us.png"
+},
+"axstvnow": {
+"USA": "USA/AXSTVNow.png"
+},
+"fitetv247": {
+"USA": "USA/FiteTV.png"
+},
+"fubosports3": {
+"USA": "USA/fuboSportsNetwork3.us.png"
+},
+"fubosports4": {
+"USA": "USA/fuboSportsNetwork4.us.png"
+},
+"fubosports5": {
+"USA": "USA/fuboSportsNetwork5.us.png"
+},
+"nbcbostonnewspc": {
+"USA": "USA/NBCBostonNews.png"
+},
+"nbcbostonnews": {
+"USA": "USA/NBCBostonNews.png"
+},
+"nbcchicagonews": {
+"USA": "USA/NBCChicagoNews.png"
+},
+"nbcchicagonewspc": {
+"USA": "USA/NBCChicagoNews.png"
+},
+"nbcnewyorknews": {
+"USA": "USA/NBCNewYorkNews.png"
+},
+"nbcnewyorknewspc": {
+"USA": "USA/NBCNewYorkNews.png"
+},
+"nbcphiladelphianewspc": {
+"USA": "USA/NBCPhiladelphiaNews.png"
+},
+"nbcphiladelphianews": {
+"USA": "USA/NBCPhiladelphiaNews.png"
+},
+"nbcsouthfloridanews": {
+"USA": "USA/NBCSouthFloridaNews.png"
+},
+"nbcsouthfloridanewspc": {
+"USA": "USA/NBCSouthFloridaNews.png"
+},
+"nbcnewenglandcablenewsnecn": {
+"USA": "USA/NECN.us.png"
+},
+"nbcsyfyeast": {
+"USA": "USA/Syfy.us.png"
+},
+"fox5sandiego": {
+"USA": "USA/FOX.alt.png"
+},
+"fox5pluswashington": {
+"USA": "USA/FOX.alt.png"
+},
+"fox9plusminneapolis": {
+"USA": "USA/FOX.alt.png"
+},
+"fox21asheville": {
+"USA": "USA/FOXWHNS.us.png"
+},
+"fox29palmbeach": {
+"USA": "USA/WFLX.png"
+},
+"fox35plusorlando": {
+"USA": "USA/FOX.alt.png"
+},
+"fox50": {
+"USA": "USA/FOXWRAZ.us.png"
+},
+"foxnetaplena": {
+"USA": "USA/FOX.alt.png"
+},
+"foxnetcharlottesvilleva": {
+"USA": "USA/FOX.alt.png"
+},
+"cw35sanantonio": {
+"USA": "USA/CW.png"
+},
+"cw44sanfrancisco": {
+"USA": "USA/KBCW.png"
+},
+"cw44tampa": {
+"USA": "USA/WTOG.png"
+},
+"cw39miami": {
+"USA": "USA/WSFL.png"
+},
+"cw39wsfltvmiami": {
+"USA": "USA/WSFL.png"
+},
+"cw57philadelphia": {
+"USA": "USA/WPSG.png"
+},
+"cw58nashville": {
+"USA": "USA/WNAB.png"
+},
+"univision23wltvmiamihs": {
+"USA": "USA/Univision.us.png"
+},
+"abc3340birmingham": {
+"USA": "USA/ABC.png"
+},
+"foxsportsprimeticket": {
+"USA": "USA/FanDuelSportsNetworkSoCal.us.png"
+},
+"foxsportswest": {
+"USA": "USA/FanDuelSportsNetworkWest.us.png"
+},
+"foxsportskansascitypl": {
+"USA": "USA/FanDuelSportsNetworkKansasCityExtra.us.png"
+},
+"foxsportssouthwestpl": {
+"USA": "USA/FanDuelSportsNetworkSouthwest.us.png"
+},
+"foxsportssoccer": {
+"USA": "USA/FoxSoccerPlus.us.png"
+},
+"foxsportsdeportes": {
+"USA": "USA/FoxDeportes.us.png"
+},
+"rootsports": {
+"USA": "USA/ROOTSports.png"
+},
+"sportsnetlalakers": {
+"USA": "USA/SpectrumSportsNetLALakers.us.png"
+},
+"tennischannelplus1": {
+"USA": "USA/TennisChannelPlus1.png"
+},
+"spike": {
+"USA": "USA/ParamountNetwork.us.png"
+},
+"premierleague": {
+"USA": "USA/PremierLeagueTV.png"
+},
+"formula1channelfm1tv": {
+"USA": "USA/F1TV.us.001.png"
+},
+"formula1fm1tv": {
+"USA": "USA/F1TV.us.001.png"
+},
+"jewelrytv": {
+"USA": "USA/JewelryTelevision.us.png"
+},
+"msgsnzone2": {
+"USA": "USA/MSGPlus.us.png"
+},
+"gtmsgsnzone2": {
+"USA": "USA/MSGPlus.us.png"
+},
+"gtmsgzone2": {
+"USA": "USA/MSG.us.png"
+},
+"msgzone2": {
+"USA": "USA/MSG.us.png"
+},
+"thevictorychannel": {
+"USA": "USA/VictoryChannel.us.png"
+},
+"thevictory": {
+"USA": "USA/VictoryChannel.us.png"
+},
+"afvfamily": {
+"USA": "USA/AmericasFunniestHomeVideos.us.png"
+},
+"circletv": {
+"USA": "USA/CircleCountry.us.png"
+},
+"spectrumnewsny1": {
+"USA": "USA/SpectrumNewsNY1.png"
+},
+"latinpasiones": {
+"USA": "Colombia/Pasiones.co.png"
+},
+"abcnewsinternational": {
+"USA": "USA/ABC.png"
+},
+"outermax": {
+"USA": "USA/OuterMax.png"
+},
+"abc25disctrictofcolumbia": {
+"USA": "USA/ABC.png"
+},
+"pac12arizona": {
+"USA": "USA/Pac12Insider.us.png"
+},
+"pac12bayarea": {
+"USA": "USA/Pac12Insider.us.png"
+},
+"pac12mountain": {
+"USA": "USA/Pac12Insider.us.png"
+},
+"pac12national": {
+"USA": "USA/Pac12Insider.us.png"
+},
+"pac12oregon": {
+"USA": "USA/Pac12Insider.us.png"
+},
+"pac12losangeles": {
+"USA": "USA/Pac12Insider.us.png"
+},
+"pac12washington": {
+"USA": "USA/Pac12Insider.us.png"
+},
+"tennischannelplus2": {
+"USA": "USA/TennisChannelPlus2.us.png"
+},
+"tennischannelplus3": {
+"USA": "USA/TennisChannelPlus3.us.png"
+},
+"tennischannelplus4": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"tennisplus4": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"tennisplus5": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"tennischannelplus5": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"tennischannelplus6": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"tennisplus6": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"tennischannelplus7": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"tennisplus7": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"tennisplus8": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"tennischannelplus8": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"tennisplus10": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"tennischannelplus10": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"tennischannelplus11": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"tennisplus11": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"tennischannelplus12": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"tennisplus12": {
+"USA": "USA/TENNIS_PLUS.png"
+},
+"dazncombat": {
+"USA": "USA/DAZN.png"
+},
+"daznwomansfootball": {
+"USA": "USA/DAZN.png"
+},
+"daznfastplus": {
+"USA": "USA/DAZN.png"
+},
+"daznrise": {
+"USA": "USA/DAZN.png"
+},
+"foxsportscollegeatlantic": {
+"USA": "USA/FOX.alt.png"
+},
+"foxsportscollegecentral": {
+"USA": "USA/FOX.alt.png"
+},
+"foxsportscollegepacific": {
+"USA": "USA/FOX.alt.png"
+},
+"foxsportsnetbase": {
+"USA": "USA/FOX.alt.png"
+},
+"foxsportssportstimeohio": {
+"USA": "USA/FOX.alt.png"
+},
+"foxsportstimeohio": {
+"USA": "USA/FOX.alt.png"
+},
+"nbcsportsnorthwest": {
+"USA": "USA/NBC.alt.png"
+},
+"moviemax": {
+"USA": "USA/MovieMax.png"
+},
+"fyi": {
+"USA": "USA/FYI.us.png"
+},
+"hallmarkmoviesmysteries": {
+"USA": "USA/HallmarkMystery.us.png"
+},
+"idinvestigationdiscovery": {
+"USA": "USA/InvestigationDiscovery.us.png"
+},
+"reelzfamus": {
+"USA": "USA/ReelzChannel.us.png"
+},
+"news12connecticut": {
+"USA": "USA/News12.png"
+},
+"spectrumnews1": {
+"USA": "USA/SpectrumNews1Ohio.us.png"
+},
+"epix": {
+"USA": "USA/MGM+.us.png"
+},
+"epixdrivein": {
+"USA": "USA/MGM+DriveIn.us.png"
+},
+"petergriffin24h": {
+"USA": "247/FamilyGuy.png"
+},
+"cw": {
+"USA": "USA/CW.png"
+},
+"thecw": {
+"USA": "USA/CW.png"
+},
+"cnc3trinidad": {
+"USA": "USA/CNC3.png"
+},
+"elevensports": {
+"USA": "USA/ElevenSports.png"
+},
+"historyhit": {
+"USA": "USA/HistoryHit.png"
+},
+"keytv": {
+"USA": "USA/KeyTV.png"
+},
+"logotv": {
+"USA": "USA/Logo.us.png"
+},
+"losangelessparks": {
+"USA": "USA/LosAngelesSparks.png"
+},
+"ryzsportsnetwork": {
+"USA": "USA/RyzSports.png"
+},
+"rallytv": {
+"USA": "USA/RallyTV.png"
+},
+"foxsportssouthwest": {
+"USA": "USA/FanDuelSportsNetworkSouthwest.us.png"
+},
+"foxsportsarizona": {
+"USA": "USA/FOX.alt.png"
+},
+"foxnetpresqueisleme": {
+"USA": "USA/FOX.alt.png"
+},
+"foxnetshermantx": {
+"USA": "USA/FOX.alt.png"
+},
+"foxwevv2owensboro": {
+"USA": "USA/FOX.alt.png"
+},
+"fox13albuquerque": {
+"USA": "USA/FOX.alt.png"
+},
+"fox44evansville": {
+"USA": "USA/FOX.alt.png"
+},
+"foxkrqedt2albuquerquenewmexico": {
+"USA": "USA/FOX.alt.png"
+},
+"cw8missoula": {
+"USA": "USA/CW.png"
+},
+"cw44stpetersburg": {
+"USA": "USA/WTOG.png"
+},
+"cbs5kpixsanfrancisco": {
+"USA": "USA/CBSKPIX.us.png"
+},
+"foxkrqealbuquerque": {
+"USA": "USA/FOX.alt.png"
+},
+"foxwevvevansville": {
+"USA": "USA/FOX.alt.png"
+},
+"sciencechannel": {
+"USA": "USA/ScienceChannel.png"
+},
+"cowboychannel": {
+"USA": "USA/TheCowboyChannel.us.png"
+},
+"thecowboychannel": {
+"USA": "USA/TheCowboyChannel.us.png"
+},
+"discoverychannel": {
+"USA": "USA/DiscoveryChannel.us.png"
 }
 }
 }

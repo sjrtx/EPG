@@ -81,8 +81,9 @@ def fetch(src, dest, label="download"):
                 break
             except Exception as e:
                 retry_spent += time.monotonic() - began
-                # 401/404/410: wrong login or address, trying again won't help
-                final = wait is None or getattr(e, "code", None) in (401, 404, 410)
+                # 401/404/410 (wrong login or address) or a refused certificate: trying again won't help
+                final = wait is None or getattr(e, "code", None) in (401, 404, 410) \
+                    or type(getattr(e, "reason", None)).__name__ == "SSLCertVerificationError"
                 if final or retry_spent + wait > RETRY_BUDGET:
                     raise
                 print(f"{label}: try {n} failed ({describe_error(e)}); trying again in {wait} s", flush=True)
@@ -233,10 +234,28 @@ def name_from_id(cid):
 ATTR = re.compile(r'([\w-]+)="([^"]*)"')
 
 
+def own_entries(key, tid, name, seen):
+    """The guide entries for a channel: [(key, id)]. Services give one id to different channels (HBO and HBO WEST,
+    FOX SPORTS DETROIT and ARIZONA), sometimes only changing its capitals (FX.us, fx.us). The first channel keeps the id;
+    the others, and a west coast feed whose id doesn't say so, get an entry by name, which players look for first."""
+    if not key:
+        return []
+    out, n, low = [], norm(name), key.lower()
+    other = seen.setdefault(("id", low), n) != n  # who has this id, whatever its capitals
+    west = bool(re.search(r"(west|pacific)$", n)) and not re.search(r"west|pacific", low)
+    if key not in seen:
+        seen[key] = n
+        out.append((key, tid))
+    if tid and name and name not in seen and (other or west):
+        seen[name] = n
+        out.append((name, ""))
+    return out
+
+
 def parse_playlist(path):
     with open_maybe_gz(path) as f:
         text = f.read().decode("utf-8", "replace")
-    chans, seen = [], set()
+    chans, seen = [], {}
     for line in text.splitlines():
         if not line.startswith("#EXTINF"):
             continue
@@ -245,15 +264,13 @@ def parse_playlist(path):
         name = rest.split(",", 1)[1].strip() if "," in rest else ""
         tid = attrs.get("tvg-id", "")
         key = tid or attrs.get("tvg-name", "") or name
-        if not key or key in seen:
-            continue
-        seen.add(key)
         cc = country_of_id(tid) or prefix_country(name)
-        chans.append({
-            "key": key, "tvg_id": tid, "name": name or attrs.get("tvg-name", key),
-            "tvg_name": attrs.get("tvg-name", ""), "logo": attrs.get("tvg-logo", ""),
-            "group": attrs.get("group-title", ""), "cc": cc,
-        })
+        for key, tid in own_entries(key, tid, name, seen):
+            chans.append({
+                "key": key, "tvg_id": tid, "name": name or attrs.get("tvg-name", key),
+                "tvg_name": attrs.get("tvg-name", ""), "logo": attrs.get("tvg-logo", ""),
+                "group": attrs.get("group-title", ""), "cc": cc,
+            })
     return chans
 
 
@@ -276,22 +293,20 @@ def xtream_channels(api, tmp):
         with open(p, "rb") as f:
             return json.loads(f.read())
     cats = {str(c["category_id"]): c["category_name"] for c in get("get_live_categories")}
-    chans, seen = [], set()
+    chans, seen = [], {}
     for s in get("get_live_streams"):
         if str(s.get("is_adult", "0")) == "1":
             continue
         name = (s.get("name") or "").strip()
         tid = (s.get("epg_channel_id") or "").strip()
         key = tid or name  # TiviMate links an Xtream channel to the guide by epg_channel_id
-        if not key or key in seen:
-            continue
-        seen.add(key)
         group = cats.get(str(s.get("category_id")), "")
-        chans.append({
-            "key": key, "tvg_id": tid, "name": name, "tvg_name": "",
-            "logo": s.get("stream_icon") or "", "group": group,
-            "cc": country_of_id(tid) or prefix_country(group) or prefix_country(name),
-        })
+        cc = country_of_id(tid) or prefix_country(group) or prefix_country(name)
+        for key, tid in own_entries(key, tid, name, seen):
+            chans.append({
+                "key": key, "tvg_id": tid, "name": name, "tvg_name": "",
+                "logo": s.get("stream_icon") or "", "group": group, "cc": cc,
+            })
     return chans
 
 

@@ -219,7 +219,7 @@ AT&T: DENVER NUGGETS ᴿᴬᵂ,AT&T: DENVER NUGGETS ᴿᴬᵂ,US| AT&T ᴿᴬᵂ
 AT&T: DESTINATION AMERICA ᴿᴬᵂ,AT&T: DESTINATION AMERICA ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,DestinationAmerica.us,name,0.95,
 AT&T: DETROIT PISTONS ᴿᴬᵂ,AT&T: DETROIT PISTONS ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-sports,NBA-DetroitPistons.us,name,0.95,
 AT&T: DETROIT TIGERS ᴿᴬᵂ,AT&T: DETROIT TIGERS ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-sports,MLB-DetroitTigers.us,name,0.95,
-AT&T: DHARM SANDESH ᴿᴬᵂ,AT&T: DHARM SANDESH ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,US2100005WS (0.64)
+AT&T: DHARM SANDESH ᴿᴬᵂ,AT&T: DHARM SANDESH ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,6ef681a73be6db40728e31688bd4f365 (0.72)
 AT&T: DINOS 24/7 ᴿᴬᵂ,AT&T: DINOS 24/7 ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,pluto,673bf05ddaad7f0008ac7a5c,name,0.95,
 AT&T: DISCOVER PAKISTAN ᴿᴬᵂ,AT&T: DISCOVER PAKISTAN ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,I221.45955.schedulesdirect.org (0.76)
 AT&T: DISCOVERY ᴿᴬᵂ,AT&T: DISCOVERY ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Discovery.Channel.HD.us2,name,0.95,
@@ -502,7 +502,7 @@ AT&T: MTV PLUTO TV ᴿᴬᵂ,AT&T: MTV PLUTO TV ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶
 AT&T: MTV SPANKIN NEW PLUTO TV ᴿᴬᵂ,AT&T: MTV SPANKIN NEW PLUTO TV ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,5d14fdb8ca91eedee1633117 (0.79)
 AT&T: MTV2 ᴿᴬᵂ,AT&T: MTV2 ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,MTV2.us,name,0.95,
 AT&T: MULTIMEDIOS COSTA RICA ᴿᴬᵂ,AT&T: MULTIMEDIOS COSTA RICA ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,Multimedios.USA.us2 (0.76)
-AT&T: MULTIMEDIOS TELEVISIÓN ᴿᴬᵂ,AT&T: MULTIMEDIOS TELEVISIÓN ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,mx.Canal Multimedios (0.76)
+AT&T: MULTIMEDIOS TELEVISIÓN ᴿᴬᵂ,AT&T: MULTIMEDIOS TELEVISIÓN ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,I489.109612.schedulesdirect.org (0.76)
 AT&T: MY LITTLE PONY ᴿᴬᵂ,AT&T: MY LITTLE PONY ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,samsung,US2900011CJ,name,0.95,
 AT&T: MYSTERIOUS WORLDS ᴿᴬᵂ,AT&T: MYSTERIOUS WORLDS ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,pluto,6ad7a32a91d45be5658a50fa,name,0.95,
 AT&T: MYSTERY SCIENCE THEATER 3000 ᴿᴬᵂ,AT&T: MYSTERY SCIENCE THEATER 3000 ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,MysteryScienceTheater3000.us,name,0.95,
@@ -1391,16 +1391,18 @@ TV: YES ᴿᴬᵂ,TV: YES ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,YES
 TV: YU-GI-OH! ᴿᴬᵂ,TV: YU-GI-OH! ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,pluto,5f4ec10ed9636f00089b8c89,name,0.95,
 TV: ZONA TUDN ᴿᴬᵂ,TV: ZONA TUDN ᴿᴬᵂ,US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ,xumo,99951563,name,0.95,
 ## ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ ##,## ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ ##,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
-US: BIG BROTHER 1 4K,US: BIG BROTHER 1 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,BigBrotherCamera1.us (0.79)
-US: BIG BROTHER 2 4K,US: BIG BROTHER 2 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,BigBrotherCamera2.us (0.79)
-US: BIG BROTHER 3 4K,US: BIG BROTHER 3 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,BigBrotherCamera3.us (0.79)
-US: BIG BROTHER 4 4K,US: BIG BROTHER 4 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,BigBrotherCamera4.us (0.79)
-US: BIG BROTHER QUAD VIEW 4K,US: BIG BROTHER QUAD VIEW 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,6661f11a41af6400080e90d8 (0.71)
+US: BIG BROTHER 1 4K,US: BIG BROTHER 1 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,BigBrotherCamera1.us,manual,1.0,
+US: BIG BROTHER 2 4K,US: BIG BROTHER 2 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,BigBrotherCamera2.us,manual,1.0,
+US: BIG BROTHER 3 4K,US: BIG BROTHER 3 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,BigBrotherCamera3.us,manual,1.0,
+US: BIG BROTHER 4 4K,US: BIG BROTHER 4 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,BigBrotherCamera4.us,manual,1.0,
+US: BIG BROTHER QUAD VIEW 4K,US: BIG BROTHER QUAD VIEW 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,BigBrotherCameraQ.us,manual,1.0,
 AandE.us,US: A&E HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,AandE.us,id,1.0,
 ACCNetwork.us,US: ACC NETWORK HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,ACCNetwork.us,id,1.0,
 AMC.us,US: AMC HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,AMC.us,id,1.0,
+US: AMC PLUS,US: AMC PLUS,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,AMC+.us2,name,0.95,
 US: AMERICA HEROES HD,US: AMERICA HEROES HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,US-American Heroes Channel,name,0.95,
 animalplanet.us,US: ANIMAL PLANET HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,animalplanet.us,id,1.0,
+US: ANIMAL PLANET WEST HD,US: ANIMAL PLANET WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,animalplanet.us,name,0.95,
 AntennaTV.us,US: ANTENNA TV,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,AntennaTV.us,id,1.0,
 AspireTV.us,US: ASPIRE HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,AspireTV.us,id,1.0,
 AWealthofEntertainment.us,US: AWE HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,AWealthofEntertainment.us,id,1.0,
@@ -1416,6 +1418,7 @@ US: AXS TV NOW,US: AXS TV NOW,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,
 PlutoBounceXL.us,US: BOUNCE XL,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,BounceXL.us,name,0.95,
 BounceTV.us,US: BOUNCE TV HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,BounceTV.us,id,1.0,
 Bravo.us,US: BRAVO HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Bravo.us,id,1.0,
+US: BRAVO WEST HD,US: BRAVO WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,BravoPacific.us,name,0.95,
 US: BRAVO EAST HD,US: BRAVO EAST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Bravo.us,name,0.95,
 US: CATCHY COMEDY HD,US: CATCHY COMEDY HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Catchy.Comedy.us2,name,0.95,
 BrighamYoungUniversity.us,US: BYU TV,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,BrighamYoungUniversity.us,id,1.0,
@@ -1441,12 +1444,15 @@ DiscoveryChannel.us,US: DISCOVERY HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰�
 DiscoveryFamily.us,US: DISCOVERY FAMILY HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,DiscoveryFamily.us,id,1.0,
 DiscoveryLife.us,US: DISCOVERY LIFE HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,DiscoveryLife.us,id,1.0,
 discoveryscience.us,US: DISCOVERY SCIENCE HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,discoveryscience.us,id,1.0,
+US: DISCOVERY WEST HD,US: DISCOVERY WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,DiscoveryChannel.us,name,0.95,
 US: DISCOVERY EAST HD,US: DISCOVERY EAST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,DiscoveryChannel.us,name,0.95,
 DogTV.us,US: DOG TV HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,DogTV.us,id,1.0,
-US: DIY HD,US: DIY HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,ca.Do It Yourself Network (Canada),name,0.95,
+US: DIY HD,US: DIY HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,MagnoliaNetwork.us,manual,1.0,
 WKMGDT2.us,US: DABL,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WKMGDT2.us,id,1.0,
 US: MYTV 9 (WCTX)  WATERBURY HD,US: MYTV 9 (WCTX)  WATERBURY HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WCTX-DT.us_locals1,callsign,0.9,
 EEntertainment.us,US: E! ENTERTAINMENT WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,EEntertainment.us,id,1.0,
+US: E! ENTERTAINMENT WEST HD,US: E! ENTERTAINMENT WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,EEntertainment.us,name,0.95,
+US: E! ENTERTAINMENT HD,US: E! ENTERTAINMENT HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,EEntertainment.us,name,0.95,
 EWTN.us,US: EWTN CATHOLIC,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,EWTN.us,id,1.0,
 US: FASHION ONE ᵁᴴᴰ 3840P,US: FASHION ONE ᵁᴴᴰ 3840P,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,I316.120844.schedulesdirect.org (0.80)
 FamilyEntertainment.us,US: FETV,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,FamilyEntertainment.us,id,1.0,
@@ -1454,10 +1460,15 @@ US: TBS WEST,US: TBS WEST,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptv
 foodnetwork.us,US: FOOD NETWORK HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,foodnetwork.us,id,1.0,
 US: FOX SOUL,US: FOX SOUL,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,FOX.SOUL.us2,name,0.95,
 Freeform.us,US: FREEFORM WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Freeform.us,id,1.0,
+US: FREEFORM WEST HD,US: FREEFORM WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FreeformPacific.us,name,0.95,
+US: FREEFORM EAST HD,US: FREEFORM EAST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Freeform.us,name,0.95,
 FX.us,US: FX WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,FX.us,id,1.0,
+US: FX WEST HD,US: FX WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,FX.us,name,0.95,
 fx.us,US: FX HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,FX.us,id,1.0,
+US: FX HD,US: FX HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,FX.us,name,0.95,
 US: FXM HD,US: FXM HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgtalk-us,I258.14988.schedulesdirect.org,name,0.95,
 FXX.us,US: FXX HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,FXX.us,id,1.0,
+US: FXX WEST HD,US: FXX WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,FXX.us,name,0.95,
 US: FL WMBB ABC 13,US: FL WMBB ABC 13,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WMBB-DT.us_locals1,callsign,0.9,
 fyi.us,US: FYI HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,fyi.us,id,1.0,
 US: GAME TV HD,US: GAME TV HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,us.Game TV,name,0.95,
@@ -1468,11 +1479,13 @@ US: Game Show Central,US: Game Show Central,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ �
 GameShowNetwork.us,US: GSN HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,GameShowNetwork.us,id,1.0,
 HallmarkDrama.us,US: HALLMARK DRAMA HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Hallmark.Family.us2,name,0.95,alias
 Hallmark.us,US: HALLMARK HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Hallmark.us,id,1.0,
+US: HALLMARK M & M HD,US: HALLMARK M & M HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,HallmarkMoviesMysteries.us,name,0.95,
 HallmarkMoviesMysteries.us,US: HALLMARK MOVIES/MYSTERIES 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,HallmarkMoviesMysteries.us,id,1.0,
 HBOComedy.us,US: HBO COMEDY HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,HBOComedy.us,id,1.0,
 US: HD NET MOVIES HD,US: HD NET MOVIES HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,HDNetMovies.us,name,0.95,
 HeroesAndIconsTV.us,US: HEROES & ICONS,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,HeroesAndIconsTV.us,id,1.0,
 hgtv.us,US: HGTV HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,hgtv.us,id,1.0,
+US: HGTV WEST HD,US: HGTV WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,hgtv.us,name,0.95,
 HistoryChannel.us,US: HISTORY HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,HistoryChannel.us,id,1.0,
 HLN.us,US: HLN HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,HLN.us,id,1.0,
 HopeChannel.us,US: HOPE CHANNEL,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,HopeChannel.us,id,1.0,
@@ -1500,14 +1513,14 @@ MeTVPlus.us,US: MeTV Plus (WZME) HD (SP),US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶�
 US: MGM HD,US: MGM HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,US-MGM HD (USA),name,0.95,
 MotorTrend.us,US: MOTORTREND HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,MotorTrend.us,id,1.0,
 MilitaryHistory.us,US: MILITARY HISTORY,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,MilitaryHistory.us,id,1.0,
-MadisonSquareGarden2.us,US: MSG 2 HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,MSG2.us,name,0.95,
+MadisonSquareGarden2.us,US: MSG 2 HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MSG2.HD.us2,manual,1.0,
 MadisonSquareGarden.us,US: MSG HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,MSGZone1.us,name,0.95,
 MadisonSquareGardenPlus.us,US: MSG PLUS HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MSG.Plus.us2,name,0.95,
 MTV.us,US: MTV HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,MTV.us,id,1.0,
 US: MEGA TV,US: MEGA TV,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Mega.TV.HD.us2,name,0.95,
 MTV2.us,US: MTV 2 HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,MTV2.us,id,1.0,
 US: MUSIC CHOICE  MAX,US: MUSIC CHOICE  MAX,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,MusicChoiceJazz.us (0.83)
-US:  THE VICTORY CHANNEL HD,US:  THE VICTORY CHANNEL HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,6a1610bebdf296985fd95603-6720271c727d52d7a0e0b495 (0.70)
+US:  THE VICTORY CHANNEL HD,US:  THE VICTORY CHANNEL HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,VictoryChannel.us,manual,1.0,
 US:  MUSIC CHOICE POP HITS,US:  MUSIC CHOICE POP HITS,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,MusicChoicePopHits.us,name,0.95,
 US: MUSIC CHOICE TROPICALES HD,US: MUSIC CHOICE TROPICALES HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,MusicChoiceTropicales.us,name,0.95,
 US: MUSIC CHOICE CLASSIC COUNTRY HD,US: MUSIC CHOICE CLASSIC COUNTRY HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,MusicChoiceClassicCountry.us,name,0.95,
@@ -1515,7 +1528,7 @@ US: MUSIC CHOICE HIP-HOP AND R&B,US: MUSIC CHOICE HIP-HOP AND R&B,US| ENTERTAINM
 US: MUSIC CHOICE: HIP-HOP CLASSICS,US: MUSIC CHOICE: HIP-HOP CLASSICS,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,MusicChoiceHip-HopClassics.us,name,0.95,
 NatGeo.us,US: : NATIONAL GEOGRAPHIC HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,NatGeo.us,id,1.0,
 MTVLive.us,US: MTV LIVE HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,MTVLive.us,id,1.0,
-US:  LATIN PASIONES,US:  LATIN PASIONES,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,97db4de8d8568332f9743c3999e67b3e (0.60)
+US:  LATIN PASIONES,US:  LATIN PASIONES,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,Pasiones.us,manual,1.0,
 NatGeoWild.us,US: : NATIONAL GEOGRAPHIC WILD HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,NatGeoWild.us,id,1.0,
 KARK.us,US: NBC 4 LITTLE ROCK AR (KARK),US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KARK.us,id,1.0,
 OutdoorChannel.us,US: OUTDOOR CHANNEL HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,OutdoorChannel.us,id,1.0,
@@ -1523,8 +1536,9 @@ OutsideTV.us,US: OUTSIDE TV HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ
 Ovation.us,US: OVATION HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Ovation.us,id,1.0,
 US: OWN HD,US: OWN HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,OWN.us,name,0.95,
 Oxygen.us,US: OXYGEN HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Oxygen.us,id,1.0,
+US: OXYGEN WEST HD,US: OXYGEN WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Oxygen.us,name,0.95,
 ParamountNetwork.us,US: PARAMOUNT HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,ParamountNetwork.us,id,1.0,
-US: JEWELRY tv,US: JEWELRY tv,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,lg,LG_jewelrytv_amg01579c2_us,name,0.95,
+US: JEWELRY tv,US: JEWELRY tv,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,JewelryTelevision.us,manual,1.0,
 US: PBS HD,US: PBS HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,PBS.us,name,0.95,
 PixLTV.us,US: PIXL HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,PixLTV.us,id,1.0,
 Pop.uk,US: POP HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Pop.uk,id,1.0,
@@ -1532,19 +1546,21 @@ PursuitChannel.us,US: PURSUIT CHANNEL HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶�
 QVCPlus.us,US: QVC 2 HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,QVCPlus.us,id,1.0,
 QVC.us,US: QVC HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,QVC.us,id,1.0,
 US: RED BULL TV HD,US: RED BULL TV HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,RedBullTV.us,name,0.95,
-US: AFV FAMILY,US: AFV FAMILY,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+US: AFV FAMILY,US: AFV FAMILY,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,samsung,US4100038R9,manual,1.0,
 reelzchannel.us,US: REELZ FAMUS HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,reelzchannel.us,id,1.0,
 RetroPlex.us,US: RETROPLEX HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,RetroPlex.us,id,1.0,
 RetroTV.us,US: RETRO TV,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,RetroTV.us,id,1.0,
 Revolt.us,US: REVOLT HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Revolt.us,id,1.0,
 RFDTV.us,US: RFD TV HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,RFDTV.us,id,1.0,
 US: THE SPOT 66 (WXPX) TARMA HD,US: THE SPOT 66 (WXPX) TARMA HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WXPX-DT.us_locals1,callsign,0.9,
-US: RT DOCUMENTARY HD,US: RT DOCUMENTARY HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+US: RT DOCUMENTARY HD,US: RT DOCUMENTARY HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,RTDocEnglish.ru,manual,1.0,
 SECNetwork.us,US: SEC NETWORK HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,SECNetwork.us,id,1.0,
 US: SHOWTIME BET HD,US: SHOWTIME BET HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,Showtime.us,name,0.95,
 SmithsonianChannel.us,US: SMITHSONIAN CHANNEL HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,SmithsonianChannel.us,id,1.0,
+US: SMITHSONIAN CHANNEL WEST HD,US: SMITHSONIAN CHANNEL WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,SmithsonianChannel.us,name,0.95,
 SundanceTV.us,US: SUNDANCE HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,SundanceTV.us,id,1.0,
 Syfy.us,US: SYFY HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Syfy.us,id,1.0,
+US: SYFY WEST HD,US: SYFY WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Syfy.us,name,0.95,
 US: SPECTRUM BAY NEWS 9 HD,US: SPECTRUM BAY NEWS 9 HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,SpectrumNewsBayNews9.us,fuzzy,0.89,
 Tastemade.us,US: TASTEMADE HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Tastemade.us,id,1.0,
 TBN.us,US: TBN,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,TBN.us,id,1.0,
@@ -1559,15 +1575,20 @@ US: TLC HD,US: TLC HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-
 US: TLC WEST,US: TLC WEST,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,TLCPacific.us,name,0.95,
 TNT.us,US: TNT HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,TNT.us,id,1.0,
 US: TNT 4K,US: TNT 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,TNT.us,name,0.95,
+US: TNT WEST 4K,US: TNT WEST 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,TNTPacific.us,name,0.95,alias
 US: TNT EAST 4K,US: TNT EAST 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,TNT.us,name,0.95,
 TravelChannel.us,US: TRAVEL CHANNEL HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,TravelChannel.us,id,1.0,
+US: TRAVEL CHANNEL WEST HD,US: TRAVEL CHANNEL WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,TravelChannel.us,name,0.95,
 truTV.us,US: TRUTV 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,truTV.us,id,1.0,
+US: TRUTV WEST 4K,US: TRUTV WEST 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,truTV.us,name,0.95,
 TVLand.us,US: TV LAND HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,TVLand.us,id,1.0,
 TVOne.us,US: TV ONE HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,TVOne.us,id,1.0,
 US: TVG NETWORK,US: TVG NETWORK,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelTV.us,name,0.95,alias
 US: TVG NETWORK 2,US: TVG NETWORK 2,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,US-TVG 2 - Horse Racing,name,0.95,
 UpliftingEntertainment.us,US: UP TV HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,UpliftingEntertainment.us,id,1.0,
 USANetwork.us,US: USA NETWORK 4K,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,USANetwork.us,id,1.0,
+US: USA NETWORK EAST HD,US: USA NETWORK EAST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgtalk-us,I242.58452.schedulesdirect.org,name,0.95,
+US: USA NETWORK WEST HD,US: USA NETWORK WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,USANetworkPacific.us,name,0.95,
 VH1.us,US: VH 1 HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,VH1.us,id,1.0,
 US: VICELAND HD,US: VICELAND HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,US-Viceland USA,name,0.95,
 WeTV.us,US: WE TV HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WeTV.us,id,1.0,
@@ -1576,7 +1597,7 @@ US: OVATION,US: OVATION,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provid
 US: LAW & CRIME,US: LAW & CRIME,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Law.and.Crime.us2,name,0.95,
 US: EL REY,US: EL REY,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,tcl,CI630567,name,0.95,
 US: GREAT AMERICAN FAITH & LIVING,US: GREAT AMERICAN FAITH & LIVING,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Great.American.Faith.and.Living.us2,name,0.95,
-US: CIRCLE TV HD,US: CIRCLE TV HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,Circle.Country.us2 (0.67)
+US: CIRCLE TV HD,US: CIRCLE TV HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,CircleCountry.us,manual,1.0,
 US: DUS (S),US: DUS (S),US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 US: SPACE CITY HOME NETWORK HD,US: SPACE CITY HOME NETWORK HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Space.City.Home.Network.HD.us2,name,0.95,
 US: WORLD FISHING NETWORK HD,US: WORLD FISHING NETWORK HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,WorldFishingNetwork.us,name,0.95,
@@ -1593,7 +1614,7 @@ US: SPECTRUM SPORTS 1 ᴴᴰ,US: SPECTRUM SPORTS 1 ᴴᴰ,US| SPECTRUM NETWORK �
 US: SPECTRUM SPORTS 2 ᴴᴰ,US: SPECTRUM SPORTS 2 ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,SpectrumXCast2.us (0.76)
 US: SPECTRUM OC16 ᴴᴰ,US: SPECTRUM OC16 ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,Spectrum.OC16.us_locals1,name,0.95,
 US: SPECTRUM NEWS SAN ANTONIO ᴴᴰ,US: SPECTRUM NEWS SAN ANTONIO ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Spectrum.News.1.-.San.Antonio.us2,name,0.95,alias
-US: SPECTRUM NEWS NY1 ᴴᴰ,US: SPECTRUM NEWS NY1 ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,no source has this channel
+US: SPECTRUM NEWS NY1 ᴴᴰ,US: SPECTRUM NEWS NY1 ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Spectrum.News.-.NY1.-.STVA.us2,manual,1.0,
 US: SPECTRUM NEWS MO ST LOUIS- IP ᴴᴰ,US: SPECTRUM NEWS MO ST LOUIS- IP ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Spectrum.News+.us2,name,0.95,alias
 US: SPECTRUM NEWS AUSTIN ᴴᴰ,US: SPECTRUM NEWS AUSTIN ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Spectrum.News.1.-.Austin.us2,name,0.95,alias
 US: SPECTRUM NEWS 13 ᴴᴰ,US: SPECTRUM NEWS 13 ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,SpectrumNews13.us,name,0.95,
@@ -1636,7 +1657,7 @@ US: SPECTRUM NEWS 1 (CAROLINAS) - MOUNTAIN ᴴᴰ,US: SPECTRUM NEWS 1 (CAROLINAS
 US: SPECTRUM NEWS 1 (CAROLINAS) - COASTAL ᴴᴰ,US: SPECTRUM NEWS 1 (CAROLINAS) - COASTAL ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Spectrum.News.1.(Carolinas).-.Coastal.STVA.us2,fuzzy,0.94,
 US: SPECTRUM NEWS 1 (CAROLINAS) - CHARLOTTE ᴴᴰ,US: SPECTRUM NEWS 1 (CAROLINAS) - CHARLOTTE ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Spectrum.News.1.(Carolinas).-.Charlotte.STVA.us2,fuzzy,0.94,
 US: SPECTRUM NEWS 1 (CAROLINAS) -  GREENSBORO ᴴᴰ,US: SPECTRUM NEWS 1 (CAROLINAS) -  GREENSBORO ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Spectrum.News.1.(Carolinas).-.Greensboro.STVA.us2,fuzzy,0.94,
-US: SPECTRUM NEWS - NY1 ᴴᴰ,US: SPECTRUM NEWS - NY1 ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,no source has this channel
+US: SPECTRUM NEWS - NY1 ᴴᴰ,US: SPECTRUM NEWS - NY1 ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Spectrum.News.-.NY1.-.STVA.us2,manual,1.0,
 US: SPECTRUM NEWS - CENTRAL NY ᴴᴰ,US: SPECTRUM NEWS - CENTRAL NY ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Spectrum.News.-.Central.NY.STVA.us2,fuzzy,0.91,
 US: SPECTRUM NEWS - BUFFALO ᴴᴰ,US: SPECTRUM NEWS - BUFFALO ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Spectrum.News.-.Buffalo.-.STVA.us2,fuzzy,0.9,
 US: SPECTRUM NEWS - AUSTIN ᴴᴰ,US: SPECTRUM NEWS - AUSTIN ᴴᴰ,US| SPECTRUM NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Spectrum.News.1.-.Austin.us2,name,0.95,alias
@@ -1712,12 +1733,13 @@ US: BLOOMBERG HD,US: BLOOMBERG HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgsh
 cnn.us,US: CNN HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,cnn.us,id,1.0,
 US: RT NEWS HD,US: RT NEWS HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,RTNews.us,name,0.95,
 US: REAL AMERICA'S VOICE HD,US: REAL AMERICA'S VOICE HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Real.Americas.Voice.us2,name,0.95,
-US: TRT WORLD HD,US: TRT WORLD HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+US: TRT WORLD HD,US: TRT WORLD HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,TRTWorld.tr,manual,1.0,
 Euronews.us,US: EURONEWS,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,Euronews.us,id,1.0,
 US: C-SPAN 2 HD,US: C-SPAN 2 HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,CSPAN2.us2,name,0.95,
 US: C-SPAN 1 HD,US: C-SPAN 1 HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,CSPAN.us,name,0.95,
 US: C-SPAN 3 HD,US: C-SPAN 3 HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,CSPAN3.us2,name,0.95,
 WCBS.us,US: CBS NEWS,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WCBS.us,id,1.0,
+US: CBS HD,US: CBS HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WCBS.us,name,0.95,alias
 WFSB.us,US: CBS HARTFORD (WFSB),US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WFSB.us,id,1.0,
 KYW.us,US: CBS PHILADELPHIA,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KYW.us,id,1.0,
 US: CBS 11 DALLAS TX (KTVT) HD,US: CBS 11 DALLAS TX (KTVT) HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KTVT-DT.us_locals1,callsign,0.9,
@@ -1741,6 +1763,7 @@ US: CW ATLANTA HD,US: CW ATLANTA HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epg
 US: CW CHICAGO HD,US: CW CHICAGO HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WGN-DT.us_locals1,station,0.9,looked up WGN
 WPCW.us,US: CW PITTSBURGH,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WPNT-DT.us_locals1,station,0.9,looked up WPNT
 KMAX.us,US: CW SACRAMENTO HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KMAX.us,id,1.0,
+US: CW SAN FRANCISCO HD,US: CW SAN FRANCISCO HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KRON-DT.us_locals1,station,0.9,looked up KRON
 US: CW SEATTLE HD,US: CW SEATTLE HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,"US-CW (KSTW) Tacoma, WA",name,0.95,
 KQCW.us,US: CW TAMPA BAY HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KQCW.us,id,1.0,
 US: CW 21 SHREVEPORT LA (KPXJ) HD,US: CW 21 SHREVEPORT LA (KPXJ) HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,"loc.CW (KPXJ) Shreveport, LA",name,0.95,
@@ -1793,11 +1816,12 @@ US: KEY TV HD,US: KEY TV HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 US: DISTRICT OF COLUMBIA NETWORK 4K,US: DISTRICT OF COLUMBIA NETWORK 4K,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,I235.55980.schedulesdirect.org (0.65)
 US: DISTRICT KNOWLEDGE NETWORK 4K,US: DISTRICT KNOWLEDGE NETWORK 4K,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 SpectrumNews13.us,US: SPECTRUM NEWS 1 HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,SpectrumNews13.us,id,1.0,
-US: SPECTRUM NEWS NY1 HD,US: SPECTRUM NEWS NY1 HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,no source has this channel
+US: SPECTRUM NEWS NY1 HD,US: SPECTRUM NEWS NY1 HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Spectrum.News.-.NY1.-.STVA.us2,manual,1.0,
 SpectrumSportsNetLA.us,US: SPECTRUM SPORTSNET [LA DODGERS],US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Spectrum.SportsNet.LA.Dodgers.HD.us2,name,0.95,
 US: NEWS NATION HD,US: NEWS NATION HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,NewsNation.us2,name,0.95,
 news7whdh.us,US: 7NEWS BOSTON (WHDH) HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,news7whdh.us,id,1.0,
 MagnoliaNetwork.us,US: Magnolia Network West (Y) HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,MagnoliaNetwork.us,id,1.0,
+US: Magnolia Network West (Y) HD,US: Magnolia Network West (Y) HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,MagnoliaNetwork.us,name,0.95,
 US: ONE AMERICAN NEWS NETWORK HD,US: ONE AMERICAN NEWS NETWORK HD,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,One.America.News.Network.HD.us2,fuzzy,0.98,
 FanDuelMidwestIndiana.us,US: FANDUEL MIDWEST,US| NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkMidwest.us,name,0.95,alias
 #### MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ ####,#### MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ ####,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,divider,0,
@@ -1805,21 +1829,23 @@ HBO.us,US: HBO HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,HBO.us,id,
 HBO2.us,US: HBO 2 HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,HBO2.HD.us2,name,0.95,
 HBOFamily.us,US: HBO FAMILY HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgtalk-latino,I391.34879.schedulesdirect.org,name,0.95,
 HBOSignature.us,US: HBO SIGNATURE HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,HBOSignature.us,id,1.0,
+US: HBO WEST HD,US: HBO WEST HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,HBO.West.us2,name,0.95,
 HBOLatino.us,US: HBO LATINO HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,HBOLatino.us,id,1.0,
 AMCThrillers.us,US: AMC THRILLERS 4K,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,AMCThrillers.us,id,1.0,
 HBOZone.us,US: HBO ZONE HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,HBO.Zone.HD.us2,name,0.95,
-epix.us,US: EPIX HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,epix.us,id,1.0,
+epix.us,US: EPIX HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MGM+.HD.us2,name,0.95,alias
 US: EPIX 2,US: EPIX 2,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MGM+.Hits.HD.us2,name,0.95,alias
-epixdrivein.us,US: EPIX DRIVE IN,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,epixdrivein.us,id,1.0,
+epixdrivein.us,US: EPIX DRIVE IN,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MGM+.Drive-In.us2,name,0.95,alias
 EpixHits.us,US: EPIX HITS,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MGM+.Marquee.HD.us2,name,0.95,alias
 ScreenPix.us,US: SCREENPIX HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,ScreenPix.us,id,1.0,
+US: FOOD NETWORK WEST HD,US: FOOD NETWORK WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,foodnetwork.us,name,0.95,
 ActionMax.us,US: ACTION MAX HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,ActionMAX.HD.us2,name,0.95,
 ScreenPixAction.us,US: SCREENPIX ACTION HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,ScreenPixAction.us,id,1.0,
 Showtime.us,US: SHOWTIME HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Showtime.us,id,1.0,
 ScreenPixVoices.us,US: SCREENPIX VOICES HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,ScreenPixVoices.us,id,1.0,
 Showtime2.us,US: SHOWTIME 2 HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Showtime2.us,id,1.0,
 US: SHOWTIME EAST HD,US: SHOWTIME EAST HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,US-Showtime - Eastern Feed,name,0.95,
-showtimewest.us,US: SHOWTIME WEST HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,showtimewest.us,id,1.0,
+showtimewest.us,US: SHOWTIME WEST HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,US-Showtime West,name,0.95,
 ShowtimeNext.us,US: SHOWTIME NEXT HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,ShowtimeNext.us,id,1.0,
 ShowtimeWomen.us,US: SHOWTIME WOMEN HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,ShowtimeWomen.us,id,1.0,
 ShowtimeExtreme.us,US: SHOWTIME EXTREME HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,ShowtimeExtreme.us,id,1.0,
@@ -1832,6 +1858,9 @@ StartTV.us,US: START TV,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Star
 Cinemax.us,US: CINEMAX HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Cinemax.us,id,1.0,
 US: CINEMAX EAST HD,US: CINEMAX EAST HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,Cinemax.us,name,0.95,
 US: CINEMAX ACTION EAST HD,US: CINEMAX ACTION EAST HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Cinemax.Action.us2,name,0.95,
+US: CINEMAX MOREMAX HDAR,US: CINEMAX MOREMAX HDAR,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,US| CINEMAX MOREMAX HD (0.88)
+US: CINEMAX THRILLERMAX HD,US: CINEMAX THRILLERMAX HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,US| CINEMAX MOREMAX HD (0.75)
+US: CINEMAX WEST HD,US: CINEMAX WEST HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,CineMAXPacific.us,name,0.95,
 US: CINEMAX 5 STAR MAX,US: CINEMAX 5 STAR MAX,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Cinemax.Classics.us2,name,0.95,alias
 US: CINEMA DINAMITA 4K,US: CINEMA DINAMITA 4K,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Cinema.Dinamita.us2,name,0.95,
 US: CINEMAX 5 STARMAX 4K,US: CINEMAX 5 STARMAX 4K,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Cinemax.Classics.us2,name,0.95,alias
@@ -1847,6 +1876,7 @@ MoviePlex.us,US: MOVIEPLEX HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provide
 Starz.us,US: STARZ HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Starz.us,id,1.0,
 US: STARZ BLACK HD,US: STARZ BLACK HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,StarzEncoreBlack.us,name,0.95,
 StarzCinema.us,US: STARZ CINEMA HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,StarzCinema.us,id,1.0,
+US: STARZ CINEMA EAST HD,US: STARZ CINEMA EAST HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,StarzCinema.us,name,0.95,
 StarzComedy.us,US: STARZ COMEDY HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,StarzComedy.us,id,1.0,
 US: STARZ EAST HD,US: STARZ EAST HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgtalk-us,I525.34941.schedulesdirect.org,name,0.95,
 US: STARZ WEST HD,US: STARZ WEST HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,StarzPacific.us,name,0.95,
@@ -1857,9 +1887,11 @@ US: STARZ ENCORE EAST HD,US: STARZ ENCORE EAST HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ �
 StarzEncoreAction.us,US: STARZ ENCORE ACTION HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,StarzEncoreAction.us,id,1.0,
 StarzEncoreBlack.us,US: STARZ ENCORE BLACK HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,StarzEncoreBlack.us,id,1.0,
 StarzEncoreClassics.us,US: STARZ ENCORE CLASSIC HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,StarzEncoreClassics.us,id,1.0,
+US: STARZ ENCORE FAMILY HD,US: STARZ ENCORE FAMILY HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,StarzEncoreFamily.us,name,0.95,
 StarzKidsFamily.us,US: STARZ KIDS & FAMILY HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,StarzKidsFamily.us,id,1.0,
 SonyMovieChannel.us,US: SONY MOVIE CHANNEL HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,SonyMovieChannel.us,id,1.0,
 StarzEncoreWesterns.us,US: STARZ ENCORE WESTERNS HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,StarzEncoreWesterns.us,id,1.0,
+US: STARZ ENCORE WEST HD,US: STARZ ENCORE WEST HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,StarzEncorePacific.us,name,0.95,
 zeetv.us,US: ZEE TV,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,zeetv.us,id,1.0,
 ### HBO ORIGINAL ᴿᴬᵂ ⁶⁰ᶠᵖˢ ###,### HBO ORIGINAL ᴿᴬᵂ ⁶⁰ᶠᵖˢ ###,US| HBO MAX NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,divider,0,
 US: HBO MAX ORIGINAL INFO ᴿᴬᵂ,US: HBO MAX ORIGINAL INFO ᴿᴬᵂ,US| HBO MAX NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
@@ -1985,6 +2017,8 @@ US: 24/7 ONE TREE HILL 4K,US: 24/7 ONE TREE HILL 4K,US| MOVIES ᴴᴰ/ᴿᴬᵂ 
 US: 24/7 MIDSOMER MURDERS 4K,US: 24/7 MIDSOMER MURDERS 4K,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 ##### KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ #####,##### KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ #####,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,divider,0,
 CartoonNetwork.us,US: CARTOON NETWORK HD,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,CartoonNetwork.us,id,1.0,
+US: CARTOON NETWORK EAST HD,US: CARTOON NETWORK EAST HD,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,CartoonNetwork.us,name,0.95,
+US: CARTOON NETWORK WEST HD,US: CARTOON NETWORK WEST HD,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,CartoonNetworkPacific.us,name,0.95,
 US: DISNEY CHANNEL HD,US: DISNEY CHANNEL HD,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Disney.Channel.HD.us2,name,0.95,
 US: DISNEY CHANNEL WEST HD,US: DISNEY CHANNEL WEST HD,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,DisneyChannelPacific.us,name,0.95,
 DisneyJunior.us,US: DISNEY JR HD,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,DisneyJunior.us,id,1.0,
@@ -1994,6 +2028,7 @@ Nicktoons.us,US: NICK TOONS HD,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider
 MeTvToons.us,US: METV TOONS HD,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,MeTvToons.us,id,1.0,
 US: Nick JR HD,US: Nick JR HD,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Nick.Jr.HD.us2,name,0.95,
 Nickelodeon.us,US: NICKELODEON HD,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Nickelodeon.us,id,1.0,
+US: NICKELODEON WEST HD,US: NICKELODEON WEST HD,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Nickelodeon.us,name,0.95,
 Boomerang.us,US: BOOMERANG HD,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Boomerang.us,id,1.0,
 BabyFirstTV.us,US: BABY FIRST HD,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,BabyFirstTV.us,id,1.0,
 US: BABY TV HD,US: BABY TV HD,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,BabyTV.us,name,0.95,
@@ -2002,10 +2037,10 @@ PBSKids.us,US: PBS KIDS,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,PBSKid
 US: 3ABN KIDS NETWORK,US: 3ABN KIDS NETWORK,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,3ABN.Kids.Network.us2,name,0.95,
 AdultSwim.us,US: ADULT SWIM HD,US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,AdultSwim.us,id,1.0,
 ####### NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ #######,####### NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ #######,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,divider,0,
-US: NBC BOSTON NEWS (PC) ᴿᴬᵂ,US: NBC BOSTON NEWS (PC) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,NBCBostonNews.peacocktv (0.81)
+US: NBC BOSTON NEWS (PC) ᴿᴬᵂ,US: NBC BOSTON NEWS (PC) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,NBCBostonNews.peacocktv,manual,1.0,
 US: NBC BRAVO (EAST) (D) ᴿᴬᵂ,US: NBC BRAVO (EAST) (D) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Bravo.us,name,0.95,alias
 US: NBC BRAVO (WEST) (D) ᴿᴬᵂ,US: NBC BRAVO (WEST) (D) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,us.SHOXBET - Pacific,twin,1.0,same as US| SHOXBET (WEST) in the other service
-US: NBC CHICAGO NEWS (PC) ᴿᴬᵂ,US: NBC CHICAGO NEWS (PC) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,NBCChicagoNews.peacocktv (0.82)
+US: NBC CHICAGO NEWS (PC) ᴿᴬᵂ,US: NBC CHICAGO NEWS (PC) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,NBCChicagoNews.peacocktv,manual,1.0,
 US: NBC CNBC ᴿᴬᵂ,US: NBC CNBC ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,CNBC.us,name,0.95,alias
 US: NBC E! (EAST) ᴿᴬᵂ,US: NBC E! (EAST) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgtalk-us,I236.10989.schedulesdirect.org,name,0.95,alias
 US: NBC E! (WEST) ᴿᴬᵂ,US: NBC E! (WEST) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,KCRA.us,fuzzy,0.93,
@@ -2017,14 +2052,14 @@ US: NBC LOS ANGELES NEWS (PC) ᴿᴬᵂ,US: NBC LOS ANGELES NEWS (PC) ᴿᴬᵂ,
 US: NBC LX HOME (PC) ᴿᴬᵂ,US: NBC LX HOME (PC) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,samsung,USBB40000028E,fuzzy,0.9,
 US: NBC MS NOW ᴿᴬᵂ,US: NBC MS NOW ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MS.NOW.HD.us2,name,0.95,alias
 US: NBC NEW ENGLAND CABLE NEWS (NECN) (D) ᴿᴬᵂ,US: NBC NEW ENGLAND CABLE NEWS (NECN) (D) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,NewEnglandCableNews.us,name,0.95,alias
-US: NBC NEW YORK NEWS (PC) ᴿᴬᵂ,US: NBC NEW YORK NEWS (PC) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,NBCNewYorkNews.peacocktv (0.82)
+US: NBC NEW YORK NEWS (PC) ᴿᴬᵂ,US: NBC NEW YORK NEWS (PC) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,NBCNewYorkNews.peacocktv,manual,1.0,
 US: NBC NEWS NOW (A) ᴿᴬᵂ,US: NBC NEWS NOW (A) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,NBCNewsNow.us,name,0.95,
 US: NBC NEWS NOW (D) ᴿᴬᵂ,US: NBC NEWS NOW (D) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,NBCNewsNow.us,name,0.95,
 US: NBC NEWS NOW (H) ᴿᴬᵂ,US: NBC NEWS NOW (H) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,NBCNewsNow.us,name,0.95,
 US: NBC NEWS NOW (PC) ᴿᴬᵂ,US: NBC NEWS NOW (PC) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,NBCNewsNow.us,fuzzy,0.91,
 US: NBC OXYGEN (WEST) ᴿᴬᵂ,US: NBC OXYGEN (WEST) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,us.SHOXBET - Pacific,twin,1.0,same as US| SHOXBET (WEST) in the other service
-US: NBC PHILADELPHIA NEWS (PC) ᴿᴬᵂ,US: NBC PHILADELPHIA NEWS (PC) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,NBCPhiladelphiaNews.peacocktv (0.86)
-US: NBC SOUTH FLORIDA NEWS (PC) ᴿᴬᵂ,US: NBC SOUTH FLORIDA NEWS (PC) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,NBCSouthFloridaNews.peacocktv (0.86)
+US: NBC PHILADELPHIA NEWS (PC) ᴿᴬᵂ,US: NBC PHILADELPHIA NEWS (PC) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,NBCPhiladelphiaNews.peacocktv,manual,1.0,
+US: NBC SOUTH FLORIDA NEWS (PC) ᴿᴬᵂ,US: NBC SOUTH FLORIDA NEWS (PC) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,NBCSouthFloridaNews.peacocktv,manual,1.0,
 US: NBC SPORTS BAY AREA (A) ᴿᴬᵂ,US: NBC SPORTS BAY AREA (A) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,NBCSportsBayArea.us,name,0.95,
 US: NBC SPORTS BAY AREA (D) ᴿᴬᵂ,US: NBC SPORTS BAY AREA (D) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,NBCSportsBayArea.us,name,0.95,
 US: NBC SPORTS BAY AREA (S) ᴿᴬᵂ,US: NBC SPORTS BAY AREA (S) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,NBCSportsBayArea.us,name,0.95,
@@ -2043,7 +2078,7 @@ US: NBC SPORTS NOW (PC) ᴿᴬᵂ,US: NBC SPORTS NOW (PC) ᴿᴬᵂ,US| NBC ᴴ�
 US: NBC SPORTS NOW (S) ᴿᴬᵂ,US: NBC SPORTS NOW (S) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,NBC.Sports.Now.us2,name,0.95,
 US: NBC SPORTS PHILADELPHIA (D) ᴿᴬᵂ,US: NBC SPORTS PHILADELPHIA (D) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,NBCSportsPhiladelphia.us,name,0.95,
 US: NBC SPORTS PHILADELPHIA PLUS (D) ᴿᴬᵂ,US: NBC SPORTS PHILADELPHIA PLUS (D) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,NBC.Sports.Philadelphia.Plus.us2,name,0.95,
-US: NBC SYFY (EAST) ᴿᴬᵂ,US: NBC SYFY (EAST) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,"ca.NBC (WBTS-LD) Boston, MA HD (0.78)"
+US: NBC SYFY (EAST) ᴿᴬᵂ,US: NBC SYFY (EAST) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,Syfy.us,manual,1.0,
 US: NBC SYFY (WEST) ᴿᴬᵂ,US: NBC SYFY (WEST) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,us.SHOXBET - Pacific,twin,1.0,same as US| SHOXBET (WEST) in the other service
 US: NBC UNIVERSO (EAST) (D) ᴿᴬᵂ,US: NBC UNIVERSO (EAST) (D) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgtalk-us,I410.14791.schedulesdirect.org,name,0.95,
 US: NBC USA NETWORK (EAST) ᴿᴬᵂ,US: NBC USA NETWORK (EAST) ᴿᴬᵂ,US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,USANetwork.us,name,0.95,alias
@@ -2574,25 +2609,25 @@ US: FOX SPORTS 2,US: FOX SPORTS 2,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provid
 US: FOX SPORTS COLLEGE ATLANTIC HD,US: FOX SPORTS COLLEGE ATLANTIC HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,613683 (0.67)
 US: FOX SPORTS COLLEGE CENTRAL HD,US: FOX SPORTS COLLEGE CENTRAL HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,I339.30262.schedulesdirect.org (0.67)
 US: FOX SPORTS COLLEGE PACIFIC HD,US: FOX SPORTS COLLEGE PACIFIC HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,I421.30189.schedulesdirect.org (0.63)
-US: FOX SPORTS DETROIT HD,US: FOX SPORTS DETROIT HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,DetroitSportsNet.us,name,0.95,alias
+US: FOX SPORTS DETROIT HD,US: FOX SPORTS DETROIT HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkDetroit.us,manual,1.0,
 US: FOX SPORTS FLORIDA HD,US: FOX SPORTS FLORIDA HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkFlorida.us,name,0.95,alias
 US: FOX SPORTS MID WEST HD,US: FOX SPORTS MID WEST HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkMidwest.us,name,0.95,alias
 US: FOX SPORTS NORTH HD,US: FOX SPORTS NORTH HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkNorth.us,name,0.95,alias
-US: FOX SPORTS PRIME TICKET HD,US: FOX SPORTS PRIME TICKET HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,114654.PlutoTV (0.67)
-US: FOX SPORTS SAN DIEGO HD,US: FOX SPORTS SAN DIEGO HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,I421.30189.schedulesdirect.org (0.75)
+US: FOX SPORTS PRIME TICKET HD,US: FOX SPORTS PRIME TICKET HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkSoCal.us,manual,1.0,
+US: FOX SPORTS SAN DIEGO HD,US: FOX SPORTS SAN DIEGO HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,es-fanduel,FanDuel.Sports.Network.San.Diego.us,manual,1.0,I421.30189.schedulesdirect.org (0.75)
 US: FOX SPORTS SOUTH EAST HD,US: FOX SPORTS SOUTH EAST HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkSoutheast.us,name,0.95,alias
 US: FOX SPORTS SOUTH HD,US: FOX SPORTS SOUTH HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkSouth.us,name,0.95,alias
 US: FOX SPORTS SOUTH WEST HD,US: FOX SPORTS SOUTH WEST HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkSouthwest.us,name,0.95,alias
 US: FOX SPORTS SUN HD,US: FOX SPORTS SUN HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkSun.us,name,0.95,alias
 US: FOX SPORTS TENNESSEE HD,US: FOX SPORTS TENNESSEE HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkTennessee.us,name,0.95,alias
-US: FOX SPORTS WEST HD,US: FOX SPORTS WEST HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkWest.us,name,0.95,alias
+US: FOX SPORTS WEST HD,US: FOX SPORTS WEST HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkWest.us,manual,1.0,
 US: FOX SPORTS ARIZONA HD,US: FOX SPORTS ARIZONA HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,I421.30189.schedulesdirect.org (0.77)
 US: FOX SPORTS KANSAS CITY HD,US: FOX SPORTS KANSAS CITY HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkKansasCity.us,name,0.95,alias
-US: FOX SPORTS KANSAS CITY PL HD,US: FOX SPORTS KANSAS CITY PL HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,I4.1.30912.gracenote.com (0.74)
+US: FOX SPORTS KANSAS CITY PL HD,US: FOX SPORTS KANSAS CITY PL HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkKansasCityExtra.us,manual,1.0,
 US: FOX SPORTS MIDWEST HD,US: FOX SPORTS MIDWEST HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkMidwest.us,name,0.95,alias
 US: FOX SPORTS NETBASE HD,US: FOX SPORTS NETBASE HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,613683 (0.77)
 US: FOX SPORTS OHIO HD,US: FOX SPORTS OHIO HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkOhio.us,name,0.95,alias
-US: FOX SPORTS SOCCER HD,US: FOX SPORTS SOCCER HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,5a74b8e1e22a61737979c6bf (0.75)
+US: FOX SPORTS SOCCER HD,US: FOX SPORTS SOCCER HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FoxSoccerPlus.us,manual,1.0,
 US: FOX SPORTS SOUTHEAST HD,US: FOX SPORTS SOUTHEAST HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkSoutheast.us,name,0.95,alias
 US: FOX SPORTS SOUTHWEST HD,US: FOX SPORTS SOUTHWEST HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkSouthwest.us,name,0.95,alias
 US: FOX SPORTS SOUTHWEST PL HD,US: FOX SPORTS SOUTHWEST PL HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,613695 (0.68)
@@ -2601,10 +2636,10 @@ US: FOX SPORTS WISCONSIN HD,US: FOX SPORTS WISCONSIN HD,US| FOX ᴴᴰ/ᴿᴬᵂ
 US: FOX SPORTS YES NETWORK HD,US: FOX SPORTS YES NETWORK HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,YESNetwork.us,name,0.95,alias
 FoxDeportes.us,US: FOX DEPORTES,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,FoxDeportes.us,id,1.0,
 FoxSoccerPlus.us,US: FOX SOCCER PLUS HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,FoxSoccerPlus.us,id,1.0,
-US: FOX NET [APLENA],US: FOX NET [APLENA],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,I13.1.21223.gracenote.com (0.70)
+US: FOX NET [APLENA],US: FOX NET [APLENA],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FoxWBKBDT4.us,manual,1.0,
 US: FOX NET [BINGHAMPTON NY],US: FOX NET [BINGHAMPTON NY],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WICZ-DT.us_locals1,name,0.95,alias
 US: FOX NET [CHARLES LA],US: FOX NET [CHARLES LA],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KVHP-DT.us_locals1,name,0.95,alias
-US: FOX NET [CHARLOTTESVILLE VA],US: FOX NET [CHARLOTTESVILLE VA],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,I28.1.48341.gracenote.com (0.65)
+US: FOX NET [CHARLOTTESVILLE VA],US: FOX NET [CHARLOTTESVILLE VA],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FOXWCAVDT2.us,manual,1.0,
 US: FOX NET [CLARKSBURG WV],US: FOX NET [CLARKSBURG WV],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WVFX-DT.us_locals1,station,0.9,looked up WVFX
 US: FOX NET [DOTHAN AL],US: FOX NET [DOTHAN AL],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WDFX-DT.us_locals1,station,0.9,looked up WDFX
 US: FOX NET [HARRISONBURG VA],US: FOX NET [HARRISONBURG VA],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WSVF-CD.us_locals1,station,0.9,looked up WSVF
@@ -2621,7 +2656,7 @@ US: FOX NET [SHERMAN TX],US: FOX NET [SHERMAN TX],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶�
 US: FOX NET [WAUSAU],US: FOX NET [WAUSAU],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WZAW-LD.us_locals1,name,0.95,alias
 US: FOX NET [WILMINGTON NC],US: FOX NET [WILMINGTON NC],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WSFX-DT.us_locals1,station,0.9,looked up WSFX
 US: FOX NET [ABILENE TX],US: FOX NET [ABILENE TX],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KXVA-DT.us_locals1,station,0.9,looked up KXVA
-US: FOX SPORTS DEPORTES,US: FOX SPORTS DEPORTES,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,FoxDeportes.us (0.79)
+US: FOX SPORTS DEPORTES,US: FOX SPORTS DEPORTES,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FoxDeportes.us,manual,1.0,
 US: FOX (KABB) SAN ANTONIO HD,US: FOX (KABB) SAN ANTONIO HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KABB-DT.us_locals1,callsign,0.9,
 US: FOX (KBFX) BAKERSFIELD HD,US: FOX (KBFX) BAKERSFIELD HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KBFX-CD.us_locals1,callsign,0.9,
 US: FOX (KBSI) PADUCAH HD,US: FOX (KBSI) PADUCAH HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KBSI-DT.us_locals1,callsign,0.9,
@@ -2658,9 +2693,9 @@ KFQX.us,US: FOX 4 GRAND JUNCTION CO (KFQX) HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠ
 US: FOX 5 (WNYW) NEW YORK HD,US: FOX 5 (WNYW) NEW YORK HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WNYW-DT.us_locals1,callsign,0.9,
 US: FOX 5 (WAGA) ATLANTA HD,US: FOX 5 (WAGA) ATLANTA HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WAGA-DT.us_locals1,callsign,0.9,
 US: FOX 5 (WTTG) WASHINGTON HD,US: FOX 5 (WTTG) WASHINGTON HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WTTG-DT.us_locals1,callsign,0.9,
-US: FOX 5 HD [SAN DIEGO],US: FOX 5 HD [SAN DIEGO],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+US: FOX 5 HD [SAN DIEGO],US: FOX 5 HD [SAN DIEGO],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FOXKSWB.us,manual,1.0,
 US: FOX 5 HD [LAS VEGAS],US: FOX 5 HD [LAS VEGAS],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KVVU-DT.us_locals1,station,0.9,looked up KVVU
-US: FOX 5 PLUS HD [WASHINGTON],US: FOX 5 PLUS HD [WASHINGTON],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,Fox5PlusWDCA.us (0.86)
+US: FOX 5 PLUS HD [WASHINGTON],US: FOX 5 PLUS HD [WASHINGTON],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,Fox5PlusWDCA.us,manual,1.0,
 US: FOX 6 (WBRC) BIRMINGHAM HD,US: FOX 6 (WBRC) BIRMINGHAM HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WBRC-DT.us_locals1,callsign,0.9,
 US: FOX 6 (WITI) MILWAUKEE HD,US: FOX 6 (WITI) MILWAUKEE HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WITI-DT.us_locals1,callsign,0.9,
 US: FOX 7 (KTBC) ATIN HD,US: FOX 7 (KTBC) ATIN HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KTBC-DT.us_locals1,callsign,0.9,
@@ -2673,7 +2708,7 @@ US: FOX 8 HD [GREENSBORO],US: FOX 8 HD [GREENSBORO],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶
 US: FOX 8 JOHNSTOWN PA (WWCP),US: FOX 8 JOHNSTOWN PA (WWCP),US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,"loc.FOX (WWCP/WATM-DT2) Johnstown, PA",name,0.95,
 US: FOX 9 (KNIN) CALDWELL HD,US: FOX 9 (KNIN) CALDWELL HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KNIN-DT.us_locals1,callsign,0.9,
 US: FOX 9 (KMSP) MINNEAPOLIS HD,US: FOX 9 (KMSP) MINNEAPOLIS HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KMSP-DT.us_locals1,callsign,0.9,
-US: FOX 9 PLUS HD [MINNEAPOLIS],US: FOX 9 PLUS HD [MINNEAPOLIS],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,KMSP.us (0.75)
+US: FOX 9 PLUS HD [MINNEAPOLIS],US: FOX 9 PLUS HD [MINNEAPOLIS],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WFTC-DT.us_locals1,manual,1.0,
 US: FOX 10 HD [ALABAMA],US: FOX 10 HD [ALABAMA],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WALA.us,name,0.95,alias
 WALA.us,US: FOX 10 HD [MOBILE],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WALA.us,id,1.0,
 US: FOX 10 XTRA HD [PHOENIX],US: FOX 10 XTRA HD [PHOENIX],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KSAZ.us,station,0.9,looked up KSAZ
@@ -2695,6 +2730,7 @@ KFOX.us,US: FOX 14 (KFOX) EL PASO HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,pro
 KADN.us,US: FOX 15 (KADN) LAFAYETTE HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KADN.us,id,1.0,
 KVRR.us,US: FOX 15 (KVRR) FARGO HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KVRR.us,id,1.0,
 KLRT.us,US: FOX 16 (KLRT) LITTLE ROCK HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KLRT.us,id,1.0,
+US: FOX 16 LITTLE ROCK AR (KLRT),US: FOX 16 LITTLE ROCK AR (KLRT),US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,"loc.FOX (KLRT) Little Rock, AR",name,0.95,
 US: FOX 17 (KTTW) SIOUX FALLS HD,US: FOX 17 (KTTW) SIOUX FALLS HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KTTW-DT.us_locals1,callsign,0.9,
 US: FOX 17 (KDSM) DES MOINES HD,US: FOX 17 (KDSM) DES MOINES HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KDSM-DT.us_locals1,callsign,0.9,
 WXMI.us,US: FOX 17 (WXMI) GRAND RAPIDS HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WXMI.us,id,1.0,
@@ -2704,7 +2740,7 @@ US: FOX 19 (WXIX) NEWPORT HD,US: FOX 19 (WXIX) NEWPORT HD,US| FOX ᴴᴰ/ᴿᴬ�
 US: FOX 19 HD [CINCINNATI],US: FOX 19 HD [CINCINNATI],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WXIX-DT.us_locals1,station,0.9,looked up WXIX
 US: FOX 20 (KCVU) CHICO / REDDING,US: FOX 20 (KCVU) CHICO / REDDING,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KCVU-DT.us_locals1,callsign,0.9,
 US: FOX 21 HD [GREENVILLE SC],US: FOX 21 HD [GREENVILLE SC],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WHNS-DT.us_locals1,station,0.9,looked up WHNS
-US: FOX 21 HD [ASHEVILLE],US: FOX 21 HD [ASHEVILLE],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+US: FOX 21 HD [ASHEVILLE],US: FOX 21 HD [ASHEVILLE],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FOXWHNS.us,manual,1.0,
 KXRM.us,US: FOX 21 (KXRM) COLORADO SPRINGS HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KXRM.us,id,1.0,
 US: FOX 22 COLUMBIA MO (KQFX) HD,US: FOX 22 COLUMBIA MO (KQFX) HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,"loc.FOX (KQFX) Columbia, MO",name,0.95,
 US: FOX 22 (WSBT) SOUTH BEND  HD,US: FOX 22 (WSBT) SOUTH BEND  HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WSBT-DT2.us_locals1,callsign,0.9,
@@ -2727,7 +2763,7 @@ US: FOX 28 (WTGS) HARDEEVILLE HD,US: FOX 28 (WTGS) HARDEEVILLE HD,US| FOX ᴴᴰ
 US: FOX 54 WXTX,US: FOX 54 WXTX,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WXTX.us,callsign,0.9,
 US: FOX 29 (KABB) SAN ANTONIO HD,US: FOX 29 (KABB) SAN ANTONIO HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KABB-DT.us_locals1,callsign,0.9,
 US: FOX 29 HD [BUFFALO],US: FOX 29 HD [BUFFALO],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WUTV.us,station,0.9,looked up WUTV
-US: FOX 29 HD [PALM BEACH],US: FOX 29 HD [PALM BEACH],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,WFLX.us (0.78)
+US: FOX 29 HD [PALM BEACH],US: FOX 29 HD [PALM BEACH],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FOXWFLX.us,manual,1.0,
 WFLX.us,US: FOX 29 (WFLX) WEST PALM BEACH HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WFLX.us,id,1.0,
 US: FOX 29 (WTXF) PHILADELPHIA HD,US: FOX 29 (WTXF) PHILADELPHIA HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WTXF-DT.us_locals1,callsign,0.9,
 WFOX.us,US: FOX 30 (WFOX) JACKSONVILLE HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WFOX.us,id,1.0,
@@ -2739,7 +2775,7 @@ KCBA.us,US: FOX 35 (KCBA) SALINAS HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,pro
 US: FOX 33 (KMSS) SHREVEPORT HD,US: FOX 33 (KMSS) SHREVEPORT HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KMSS-DT.us_locals1,callsign,0.9,
 US: FOX 33 (WZAW) WAUSAU HD,US: FOX 33 (WZAW) WAUSAU HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WZAW-LD.us_locals1,callsign,0.9,
 US: FOX 35 (WOFL) ORLANDO HD,US: FOX 35 (WOFL) ORLANDO HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WOFL-DT.us_locals1,callsign,0.9,
-US: FOX 35 PLUS HD [ORLANDO],US: FOX 35 PLUS HD [ORLANDO],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,"loc.FOX (WOFL) Orlando, FL (0.71)"
+US: FOX 35 PLUS HD [ORLANDO],US: FOX 35 PLUS HD [ORLANDO],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,MYWRBW.us,manual,1.0,
 WRLH.us,US: FOX 35 (WRLH) RICHMOND HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WRLH.us,id,1.0,
 US: FOX 36 (WFTX) CAPE CORAL HD,US: FOX 36 (WFTX) CAPE CORAL HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WFTX-DT.us_locals1,callsign,0.9,
 WUPW.us,US: FOX 36 (WUPW) TOLEDO HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WUPW.us,id,1.0,
@@ -2769,7 +2805,7 @@ US: FOX 47 (WMSN) MADISON HD,US: FOX 47 (WMSN) MADISON HD,US| FOX ᴴᴰ/ᴿᴬ�
 WSYM.us,US: FOX 47 (WSYM) LANSING HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WSYM.us,id,1.0,
 US: FOX 49 (KRBK) OSAGE BEACH HD,US: FOX 49 (KRBK) OSAGE BEACH HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KRBK-DT.us_locals1,callsign,0.9,
 fox50wraz.us,US: FOX 50 (WRAZ) RALEIGH HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,fox50wraz.us,id,1.0,
-US: FOX 50 HD,US: FOX 50 HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+US: FOX 50 HD,US: FOX 50 HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FOXWRAZ.us,manual,1.0,
 US: FOX 51 HD [GAINESVILLE],US: FOX 51 HD [GAINESVILLE],US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WOGX-DT.us_locals1,station,0.9,looked up WOGX
 KFXK.us,US: FOX 51 (KFXK) LONGVIEW HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KFXK.us,id,1.0,
 US: FOX 51 (WOGX) OCALA HD,US: FOX 51 (WOGX) OCALA HD,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WOGX-DT.us_locals1,callsign,0.9,
@@ -2825,6 +2861,20 @@ US: FOX (KTVU) OAKLAND CALIFORNIA,US: FOX (KTVU) OAKLAND CALIFORNIA,US| FOX ᴴ�
 US: FOX (WPFO) WATERVILLE MAINE,US: FOX (WPFO) WATERVILLE MAINE,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WPFO-DT.us_locals1,callsign,0.9,
 US: FOX (WRAZ) RALEIGH NORTH CAROLINA,US: FOX (WRAZ) RALEIGH NORTH CAROLINA,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WRAZ-DT.us_locals1,callsign,0.9,
 US: FOX (KRQEDT2) ALBUQUERQUE NEW MEXICO,US: FOX (KRQEDT2) ALBUQUERQUE NEW MEXICO,US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KRQE.us,callsign,0.9,
+#### MIAMI ᴿᴬᵂ ⁶⁰ᶠᵖˢ ####,#### MIAMI ᴿᴬᵂ ⁶⁰ᶠᵖˢ ####,US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,divider,0,
+US: ABC (WPLG) Miami (D) HD,US: ABC (WPLG) Miami (D) HD,US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WPLG.us,callsign,0.9,
+WPLG.us,US: ABC 10 (WPLG) Miami (A) HD,US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WPLG.us,id,1.0,
+WFOR.us,US: CBSN Miami (D) HD,US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WFOR.us,id,1.0,
+US: CBS (WFOR) Miami (F) HD,US: CBS (WFOR) Miami (F) HD,US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WFOR.us,callsign,0.9,
+US: CBS 4 (WFOR) Miami (A) HD,US: CBS 4 (WFOR) Miami (A) HD,US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WFOR.us,callsign,0.9,
+US: CBS (WFOR) Miami Ft Lauderdale (D) HD,US: CBS (WFOR) Miami Ft Lauderdale (D) HD,US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WFOR.us,callsign,0.9,
+US: CW 39 (WSFL-TV) Miami (A) HD,US: CW 39 (WSFL-TV) Miami (A) HD,US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WSFL.us,callsign,0.9,
+US: NBC (WTVJ) Miami (F) HD,US: NBC (WTVJ) Miami (F) HD,US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WTVJ.us,callsign,0.9,
+WTVJ.us,US: NBC 6 (WTVJ) Miami (A) HD,US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WTVJ.us,id,1.0,
+WBFS.us,US: MY 33 (WBFS) Miami (F) HD,US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WBFS.us,id,1.0,
+US: MY 49 BUFFALO NY (WNYO),US: MY 49 BUFFALO NY (WNYO),US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,"loc.MNT (WNYO) Buffalo, NY",name,0.95,
+US: Telemundo 51 (WSCV) Miami (A) HD,US: Telemundo 51 (WSCV) Miami (A) HD,US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WSCV.us,name,0.95,
+US: Univision23 (WLTV) Miami (A) HS HD,US: Univision23 (WLTV) Miami (A) HS HD,US| MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WLTV-DT.us_locals1,callsign,0.9,
 ##### CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ #####,##### CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ #####,US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,divider,0,
 US: CW HD,US: CW HD,US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,CW.us2,name,0.95,
 US: CW (KOCB),US: CW (KOCB),US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,CWKOCB.us,name,0.95,
@@ -2855,12 +2905,13 @@ WNLO.us,US: CW 23 BUFFALO NY (WNLO),US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provi
 US: CW 26 HD [CHICAGO],US: CW 26 HD [CHICAGO],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WCIU-DT.us_locals1,name,0.95,alias
 US: CW 29 HD [KANSAS CITY],US: CW 29 HD [KANSAS CITY],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KCWE-DT.us_locals1,station,0.9,looked up KCWE
 US: CW 33 HD [LAS VEGAS],US: CW 33 HD [LAS VEGAS],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KVCW-DT2.us_locals1,station,0.9,looked up KVCW
-US: CW 35 HD [SAN ANTONIO],US: CW 35 HD [SAN ANTONIO],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+US: CW 35 HD [SAN ANTONIO],US: CW 35 HD [SAN ANTONIO],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KMYS-DT.us_locals1,manual,1.0,
 US: CW 36 (KICU) SAN JOSE HD,US: CW 36 (KICU) SAN JOSE HD,US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KICU-DT.us_locals1,callsign,0.9,
+US: CW 44 HD [ST. PETERSBURG],US: CW 44 HD [ST. PETERSBURG],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,"loc.CW (WTOG) Tampa Bay, FL (0.84)"
 WSFL.us,US: CW 39 HD [MIAMI],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WSFL.us,id,1.0,
 US: CW 39 (KIAH) Houston HD,US: CW 39 (KIAH) Houston HD,US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KIAH-DT.us_locals1,callsign,0.9,
-KBCW.us,US: CW 44 HD [SAN FRANCISCO],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
-US: CW 44 HD [TAMPA],US: CW 44 HD [TAMPA],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+KBCW.us,US: CW 44 HD [SAN FRANCISCO],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KPYX-DT.us_locals1,manual,1.0,
+US: CW 44 HD [TAMPA],US: CW 44 HD [TAMPA],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,CWWTOG.us,manual,1.0,
 WXCW.us,US: CW 46 HD [FORT MYERS],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WXCW.us,id,1.0,
 US: CW 50 HD [DETROIT],US: CW 50 HD [DETROIT],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WKBD-DT.us_locals1,station,0.9,looked up WKBD
 WWHO.us,US: CW 53 HD [COLUMBUS],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WWHO.us,id,1.0,
@@ -2871,7 +2922,6 @@ WBKI.us,US: CW 58 HD [LOUISVILLE],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provide
 WZTVDT2.us,US: CW 58 [NASHVILLE],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WZTVDT2.us,id,1.0,
 US: CW 69 HD [ATLANTA],US: CW 69 HD [ATLANTA],US| CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WUPA-DT.us_locals1,station,0.9,looked up WUPA
 ##### CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ #####,##### CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ #####,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,divider,0,
-US: CBS HD,US: CBS HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WCBS.us,name,0.95,alias
 US: CBS (WBOC) SALISBURY,US: CBS (WBOC) SALISBURY,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WBOC-DT.us_locals1,callsign,0.9,
 WAFB.us,US: CBS (WAFB) BATON ROUGE HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WAFB.us,id,1.0,
 WBZ.us,US: CBS (WSBK) BOSTON HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WBZ.us,id,1.0,
@@ -2927,6 +2977,7 @@ KFSM.us,US: CBS 5 (KFSM) FORT SMITH HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,p
 US: CBS 5 (KGMB) HONOLULU HD,US: CBS 5 (KGMB) HONOLULU HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KGMB-DT.us_locals1,callsign,0.9,
 US: CBS 5 (KGWN) CHEYENNE HD,US: CBS 5 (KGWN) CHEYENNE HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KGWN-DT.us_locals1,callsign,0.9,
 KPHO.us,US: CBS 5 (KPHO) PHOENIX HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KPHO.us,id,1.0,
+US: CBS 5 (KPIX) SAN FRANCISCO HD,US: CBS 5 (KPIX) SAN FRANCISCO HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KPIX.us,callsign,0.9,
 US: CBS 5 (KREX) GRAND JUNCTION HD,US: CBS 5 (KREX) GRAND JUNCTION HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KREX.us,callsign,0.9,
 US: CBS 5 (WCSC) CHARLESTON HD,US: CBS 5 (WCSC) CHARLESTON HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WCSC-DT.us_locals1,callsign,0.9,
 US: CBS 5 (WFRV) GREEN BAY HD,US: CBS 5 (WFRV) GREEN BAY HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WFRV-DT.us_locals1,callsign,0.9,
@@ -2985,9 +3036,12 @@ US: CBS 11 (KELO) SIOUX FALLS HD,US: CBS 11 (KELO) SIOUX FALLS HD,US| CBS ᴴᴰ
 US: CBS 11 (KHOU) HOUSTON HD,US: CBS 11 (KHOU) HOUSTON HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KHOU-DT.us_locals1,callsign,0.9,
 KTHV.us,US: CBS 11 LITTLE ROCK AR (KTHV),US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KTHV.us,id,1.0,
 US: CBS 11 (KMVT) TWIN FALLS HD,US: CBS 11 (KMVT) TWIN FALLS HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KMVT-DT.us_locals1,callsign,0.9,
+US: CBS 11 (KKTV) COLORADO SPRINGS HD,US: CBS 11 (KKTV) COLORADO SPRINGS HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KKTV.us,name,0.95,
+US: CBS 11 (KTHV) LITTLE ROCK HD,US: CBS 11 (KTHV) LITTLE ROCK HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KTHV.us,name,0.95,
 KTVT.us,US: CBS 11 (KTVT) FORT WORTH HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KTVT-DT.us_locals1,callsign,0.9,
 US: CBS 11 (WINK) FORT MYERS HD,US: CBS 11 (WINK) FORT MYERS HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WINK-DT.us_locals1,callsign,0.9,
 US: CBS 11 (WJHL) JOHNSON CITY HD,US: CBS 11 (WJHL) JOHNSON CITY HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WJHL-DT2.us_locals1,callsign,0.9,
+US: CBS 11 (WTOC) SAVANNAH HD,US: CBS 11 (WTOC) SAVANNAH HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WTOC.us,name,0.95,
 WTOL.us,US: CBS 11 (WTOL) TOLEDO HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WTOL.us,id,1.0,
 US: CBS 12 (KCOY) SANTA MARIA HD,US: CBS 12 (KCOY) SANTA MARIA HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KCOY-DT.us_locals1,callsign,0.9,
 US: CBS 12 (KFVS) CAPE GIRARDEAU HD,US: CBS 12 (KFVS) CAPE GIRARDEAU HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KFVS-DT.us_locals1,callsign,0.9,
@@ -3052,6 +3106,7 @@ US: CBS 35 (WSEE) ERIE HD,US: CBS 35 (WSEE) ERIE HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶
 US: CBS 39 (KJNB-LD2) JONESBORO HD,US: CBS 39 (KJNB-LD2) JONESBORO HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KJNB-LD.us_locals1,callsign,0.9,
 US: CBS 40 (WNKY-DT2) BOWLING GREEN HD,US: CBS 40 (WNKY-DT2) BOWLING GREEN HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WNKY-DT.us_locals1,callsign,0.9,
 US: CBS 42 (KEYE) AUSTIN HD,US: CBS 42 (KEYE) AUSTIN HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KEYE-DT.us_locals1,callsign,0.9,
+US: CBS 42 (WIAT) BIRMINGHAM HD,US: CBS 42 (WIAT) BIRMINGHAM HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WIAT.us,name,0.95,
 WEVV.us,US: CBS 44 (WEVV) EVANSVILLE HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WEVV.us,id,1.0,
 US: CBS 46 (KION) MONTEREY HD,US: CBS 46 (KION) MONTEREY HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,KION-DT.us_locals1,callsign,0.9,
 WANF.us,US: CBS 46 (WGCL) ATLANTA HD,US| CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,WANF.us,id,1.0,
@@ -3223,7 +3278,7 @@ US: ABC AL MONTGOMERY (WNCF) HD,US: ABC AL MONTGOMERY (WNCF) HD,US| ABC ᴴᴰ/�
 US: ABC (WZVN) FORT MYERS FLORIDA,US: ABC (WZVN) FORT MYERS FLORIDA,US| ABC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WZVN-DT.us_locals1,callsign,0.9,
 US: ABC WATE - KNOXVILLE,US: ABC WATE - KNOXVILLE,US| ABC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-locals,WATE-DT.us_locals1,callsign,0.9,
 ###### SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ ######,###### SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ ######,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,divider,0,
-US: PREMIER LEAGUE ᴿᴬᵂ,US: PREMIER LEAGUE ᴿᴬᵂ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,Fulham.epl (0.81)
+US: PREMIER LEAGUE ᴿᴬᵂ,US: PREMIER LEAGUE ᴿᴬᵂ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,PremierLeagueTV.peacocktv,manual,1.0,
 TUDN.us,US: TUDN ZONA ᴿᴬᵂ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,TUDN.us,id,1.0,
 US: TUDN EXTRA 1 ᴿᴬᵂ,US: TUDN EXTRA 1 ᴿᴬᵂ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,TUDN.us,name,0.95,alias
 US: TUDN EXTRA 2 ᴿᴬᵂ,US: TUDN EXTRA 2 ᴿᴬᵂ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,TUDNxtra2.us,fuzzy,0.95,
@@ -3237,9 +3292,9 @@ US: TUDN EXTRA 9 ᴿᴬᵂ,US: TUDN EXTRA 9 ᴿᴬᵂ,US| SPORT ᴴᴰ/ᴿᴬᵂ
 US: TUDN EXTRA 10 ᴿᴬᵂ,US: TUDN EXTRA 10 ᴿᴬᵂ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,TUDNxtra10.us,fuzzy,0.95,
 US: TUDN EXTRA 11 ᴿᴬᵂ,US: TUDN EXTRA 11 ᴿᴬᵂ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,TUDNxtra11.us,fuzzy,0.95,
 US: YAHOO SPORTS NETWORK ᴿᴬᵂ,US: YAHOO SPORTS NETWORK ᴿᴬᵂ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,samsung,US3200012O8,name,0.95,
-US: FORMULA 1 CHANNEL (FM1TV) ᴿᴬᵂ,US: FORMULA 1 CHANNEL (FM1TV) ᴿᴬᵂ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
-US: FITE TV 24/7 ᴴᴰ,US: FITE TV 24/7 ᴴᴰ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,FITE247.us (0.88)
-US: FITE TV 24/7 SD,US: FITE TV 24/7 SD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,FITE247.us (0.88)
+US: FORMULA 1 CHANNEL (FM1TV) ᴿᴬᵂ,US: FORMULA 1 CHANNEL (FM1TV) ᴿᴬᵂ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,F1Channel.us,manual,1.0,
+US: FITE TV 24/7 ᴴᴰ,US: FITE TV 24/7 ᴴᴰ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FITE247.us,manual,1.0,
+US: FITE TV 24/7 SD,US: FITE TV 24/7 SD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FITE247.us,manual,1.0,
 beINSports.us,US: BEIN SPORTS HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,beINSports.us,id,1.0,
 beINSports2En.qa,US: BEIN SPORTS 2 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,beINSports2En.qa,id,1.0,
 beINSports4En.qa,US: BEIN SPORTS 4 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,beINSports4.qa,name,0.95,
@@ -3247,28 +3302,31 @@ beINSports5En.qa,US: BEIN SPORTS 5 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,
 beINSports6En.qa,US: BEIN SPORTS 6 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,beINSports6.qa,name,0.95,
 beINSports7En.qa,US: BEIN SPORTS 7 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,beINSports7.qa,name,0.95,
 US: BEIN SPORTS 8 HD,US: BEIN SPORTS 8 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,beINSPORTS8.us,twin,1.0,same as US| BEIN SPORTS 8 HD in the other service
-FOXSports.us,US: FOX SPORTS DETROIT HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,DetroitSportsNet.us,name,0.95,alias
+FOXSports.us,US: FOX SPORTS DETROIT HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,skip,,shared by 5 regional channels
 US: FOX SPORTS CAROLINAS HD,US: FOX SPORTS CAROLINAS HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkCarolinas.us,name,0.95,alias
 US: FOX SPORTS OKLAHOMA HD,US: FOX SPORTS OKLAHOMA HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkOklahoma.us,name,0.95,alias
+US: FOX SPORTS WEST,US: FOX SPORTS WEST,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,FanDuelSportsNetworkWest.us,name,0.95,alias
 US: FOX SPORTS YES HD,US: FOX SPORTS YES HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,YESNetwork.us,name,0.95,alias
 US: FOX SPORTSTIME OHIO HD,US: FOX SPORTSTIME OHIO HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,FOXSports.pluto (0.71)
 NFLNetwork.us,US: NFL NETWORK HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,NFLNetwork.us,id,1.0,
 US: ELEVEN SPORTS HD,US: ELEVEN SPORTS HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 ESPNNews.us,US: ESPN NEWS HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,ESPNNews.us,id,1.0,
 ESPN.us,US: ESPN USA HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,ESPN.us,id,1.0,
+US: ESPN HD,US: ESPN HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,ESPN.us,name,0.95,
 US: ESPN 2 HD,US: ESPN 2 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,ESPN2.HD.us2,name,0.95,
 US: ESPN U HD,US: ESPN U HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,ESPNU.HD.us2,name,0.95,
 US: FIGHT NETWORK HD,US: FIGHT NETWORK HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Fight.Network.us2,name,0.95,
 FuboSportsNetwork.us,US: FUBO SPORTS 1 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,FuboSportsNetwork.us,id,1.0,
-US: FUBO SPORTS 2 HD,US: FUBO SPORTS 2 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
-US: FUBO SPORTS 3 HD,US: FUBO SPORTS 3 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
-US: FUBO SPORTS 4 HD,US: FUBO SPORTS 4 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
-US: FUBO SPORTS 5 HD,US: FUBO SPORTS 5 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+US: FUBO SPORTS 2 HD,US: FUBO SPORTS 2 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,fuboSportsNetwork2.us,manual,1.0,
+US: FUBO SPORTS 3 HD,US: FUBO SPORTS 3 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,fuboSportsNetwork3.us,manual,1.0,
+US: FUBO SPORTS 4 HD,US: FUBO SPORTS 4 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,fuboSportsNetwork4.us,manual,1.0,
+US: FUBO SPORTS 5 HD,US: FUBO SPORTS 5 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,fuboSportsNetwork5.us,manual,1.0,
+US: FUBO SPORTS NETWORK HD,US: FUBO SPORTS NETWORK HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,FuboSportsNetwork.us,name,0.95,
 FuseTV.us,US: FUSE HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,FuseTV.us,id,1.0,
-01TV.fr,US: FUSE MUSIC HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,I339.59116.schedulesdirect.org (0.62)
+01TV.fr,US: FUSE MUSIC HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,Fuse.us,manual,1.0,
 GolTVEnglish.us,US: GOL TV HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,GOLTVEnglish.us,id,1.0,
 GolfChannel.us,US: GOLF CHANNEL HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,GolfChannel.us,id,1.0,
-WWE.us,US: WWE HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+WWE.us,US: WWE HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,WWE.Network.us2,manual,1.0,
 US: Moto America TV,US: Moto America TV,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,samsung,US1000014I6,name,0.95,
 US: Sport Stak,US: Sport Stak,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,Sportsman.Channel.us2 (0.78)
 MonumentalSportsNetwork.us,US: MONUMENTAL SPORTS NETWORK HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,MonumentalSportsNetwork.us,id,1.0,
@@ -3277,7 +3335,8 @@ AltitudeSports.us,US: ALTITUDE SPORTS HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖ
 ATTSportsNetPittsburgh.us,US: AT&T SPORTSNET PITTSBURGH HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,SportsNet.Pittsburgh.HD.us2,name,0.95,alias
 US: ALTITUDE SPORTS 2 HD,US: ALTITUDE SPORTS 2 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Altitude.Sports.2.HD.us2,name,0.95,
 ATTSportsNetHouston.us,US: AT&T SPORTSNET SOUTHWEST HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Space.City.Home.Network.HD.us2,name,0.95,alias
-ATTSNRM.us,US: AT&T SPORTSNET ROCKY MOUNTAIN HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+US: AT&T SPORTSNET SOUTHWEST HD,US: AT&T SPORTSNET SOUTHWEST HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Space.City.Home.Network.HD.us2,name,0.95,alias
+ATTSNRM.us,US: AT&T SPORTSNET ROCKY MOUNTAIN HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,SportsNetRockyMountain.us,twin,1.0,same as US| AT&T SPORTSNET ROCKY MOUNTAIN HD in the other service
 US: ANGELS BROADCAST TELEVISION (ABTV) ᴿᴬᵂ,US: ANGELS BROADCAST TELEVISION (ABTV) ᴿᴬᵂ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,AngelsBroadcastTelevision.us,fuzzy,0.93,
 BigTenNetwork.us,US: BIG TEN NETWORK HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,BigTenNetwork.us,id,1.0,
 US: MARQUEE SPORTS NETWORK HD,US: MARQUEE SPORTS NETWORK HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Marquee.Sports.Network.HD.us2,name,0.95,
@@ -3290,7 +3349,7 @@ NBCSportsChicago.us,US: NBC SPORTS CHICAGO,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠ�
 US: NBC SPORTS NETWORK,US: NBC SPORTS NETWORK,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgtalk-us,I619.194412.schedulesdirect.org,name,0.95,
 US: NBC SPORTS NORTHWEST,US: NBC SPORTS NORTHWEST,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,NBCSportsCalifornia.us (0.84)
 NBCSportsPhiladelphia.us,US: NBC SPORTS PHILADELFIA,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,NBCSportsPhiladelphia.us,id,1.0,
-NBCSportsWashington.us,US: NBC SPORTS WASHINGTON,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,NBCSNWashington.us (0.82)
+NBCSportsWashington.us,US: NBC SPORTS WASHINGTON,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,MonumentalSportsNetwork.us,manual,1.0,
 US: PAC 12 ARIZONA HD,US: PAC 12 ARIZONA HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 US: PAC 12 BAY AREA HD,US: PAC 12 BAY AREA HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 US: PAC 12 MOUNTAIN HD,US: PAC 12 MOUNTAIN HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
@@ -3299,10 +3358,12 @@ US: PAC 12 OREGON HD,US: PAC 12 OREGON HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠ�
 US: PAC 12 LOS ANGELES HD,US: PAC 12 LOS ANGELES HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 US: PAC 12 WASHINGTON HD,US: PAC 12 WASHINGTON HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 RootSportsNorthwest.us,US: ROOT SPORTS,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+US: SPORTSNET LA DODGERS HD,US: SPORTSNET LA DODGERS HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,SpectrumSportsNetLADodgers.us,name,0.95,
 ComcastSportsnet.us,US: SPORTSNET NEW YORK HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,SNY.SportsNet.New.York.HD.us2,name,0.95,alias
 NewEnglandSportsNetwork.us,US: NESN ᵁᴴᴰ 3840P,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,NESN.us,name,0.95,
 NewEnglandSportsNetworkPlus.us,US: NESN Plus HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,NESNplus.us,name,0.95,
-US: SPORTSNET LA LAKERS HD,US: SPORTSNET LA LAKERS HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,SpectrumSportsNetLADodgers.us (0.80)
+US: NESN BOSTON HD,US: NESN BOSTON HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,US300062TG (0.70)
+US: SPORTSNET LA LAKERS HD,US: SPORTSNET LA LAKERS HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,SpectrumSportsNetLALakers.us,manual,1.0,
 sportsmanchannel.us,US: SPORTSMAN CHANNEL HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,sportsmanchannel.us,id,1.0,
 US: TSN SPORT 2 HD,US: TSN SPORT 2 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgtalk-us,I401.18990.schedulesdirect.org,name,0.95,alias
 US: TSN SPORT 3 HD,US: TSN SPORT 3 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgtalk-us,I402.90118.schedulesdirect.org,name,0.95,alias
@@ -3313,7 +3374,7 @@ US: STADIUM 1 HD,US: STADIUM 1 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptv
 US: STADIUM 2 HD,US: STADIUM 2 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,Stadium.us,name,0.95,alias
 US: STADIUM 3 HD,US: STADIUM 3 HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,Stadium.us,name,0.95,alias
 TennisChannel.us,US: TENNIS HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,TennisChannel.us,id,1.0,
-US: TENNIS CHANNEL PLUS 1,US: TENNIS CHANNEL PLUS 1,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+US: TENNIS CHANNEL PLUS 1,US: TENNIS CHANNEL PLUS 1,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgtalk-free,109934.Plex,twin,1.0,same as US| TENNIS CHANNEL PLUS 1 in the other service
 US: TENNIS CHANNEL PLUS 2,US: TENNIS CHANNEL PLUS 2,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,TennisChannel2.us (0.78)
 US: TENNIS CHANNEL PLUS 3,US: TENNIS CHANNEL PLUS 3,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 US: TENNIS CHANNEL PLUS 4,US: TENNIS CHANNEL PLUS 4,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
@@ -3321,6 +3382,7 @@ US: TENNIS CHANNEL PLUS 5,US: TENNIS CHANNEL PLUS 5,US| SPORT ᴴᴰ/ᴿᴬᵂ �
 US: TENNIS CHANNEL PLUS 6,US: TENNIS CHANNEL PLUS 6,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 US: TENNIS CHANNEL PLUS 7,US: TENNIS CHANNEL PLUS 7,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 US: TENNIS CHANNEL PLUS 8,US: TENNIS CHANNEL PLUS 8,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+US: TENNIS CHANNEL PLUS 9,US: TENNIS CHANNEL PLUS 9,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,TennisChannel.us,name,0.95,
 US: TENNIS CHANNEL PLUS 10,US: TENNIS CHANNEL PLUS 10,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 US: TENNIS CHANNEL PLUS 11,US: TENNIS CHANNEL PLUS 11,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 US: TENNIS CHANNEL PLUS 12,US: TENNIS CHANNEL PLUS 12,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
@@ -3330,7 +3392,7 @@ HomeShoppingNetwork.us,US: HSN,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provide
 US: SHOP LC 4K,US: SHOP LC 4K,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Shop.LC.us2,name,0.95,
 US: SPACE CITY HD,US: SPACE CITY HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,Space.City.Home.Network.HD.us2,name,0.95,alias
 US: FANTASY SPORTS NETWORK,US: FANTASY SPORTS NETWORK,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,FanDuel.Sports.Network.us (0.80)
-US: SPIKE HD,US: SPIKE HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+US: SPIKE HD,US: SPIKE HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,ParamountNetwork.us,manual,1.0,
 US: UFC HD,US: UFC HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us-sports,MMA-UFC.us,name,0.95,
 YESNetwork.us,US: YES NETWORK HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,YESNetwork.us,id,1.0,
 US: AFN SPORT HD,US: AFN SPORT HD,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,AFNSports.us,name,0.95,
@@ -3351,12 +3413,12 @@ US: (GT) Yes Network ᴴᴰ,US: (GT) Yes Network ᴴᴰ,US| SPORT ᴴᴰ/ᴿᴬ�
 US: (GT) Yes Network Latin ᴴᴰ,US: (GT) Yes Network Latin ᴴᴰ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,YESNetwork.us,name,0.95,alias
 US: (GT) Yes Network Overflow ᴴᴰ,US: (GT) Yes Network Overflow ᴴᴰ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,YESNetwork.us,name,0.95,alias
 US: (GT) MSGSN (Zone1) ᴴᴰ,US: (GT) MSGSN (Zone1) ᴴᴰ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MSG.Zone.1.us2,name,0.95,alias
-US: (GT) MSGSN (Zone2) ᴴᴰ,US: (GT) MSGSN (Zone2) ᴴᴰ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+US: (GT) MSGSN (Zone2) ᴴᴰ,US: (GT) MSGSN (Zone2) ᴴᴰ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,MSGSNZone2.us,manual,1.0,
 US: (GT) MSGSN (Zone3) ᴴᴰ,US: (GT) MSGSN (Zone3) ᴴᴰ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MSG.Zone.3.HD.us2,name,0.95,alias
 US: (GT) MSG (Zone1) ᴴᴰ,US: (GT) MSG (Zone1) ᴴᴰ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MSG.Zone.1.us2,name,0.95,alias
 US: (GT) MSG (Zone2) ᴴᴰ,US: (GT) MSG (Zone2) ᴴᴰ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 US: (GT) MSG (Zone3) ᴴᴰ,US: (GT) MSG (Zone3) ᴴᴰ,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MSG.Zone.3.HD.us2,name,0.95,alias
-US: SUPERSPORT TENNIS,US: SUPERSPORT TENNIS,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
+US: SUPERSPORT TENNIS,US: SUPERSPORT TENNIS,US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,SuperSportTennis.za,manual,1.0,
 #### CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ ####,#### CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ ####,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,divider,0,
 CA: TVA HULL HD,CA: TVA HULL HD,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-ca,CHOT-DT.ca2,name,0.95,alias
 AandE.ca,CA: A & E,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,AandE.ca,id,1.0,
@@ -3425,11 +3487,13 @@ KSTW.us,CA: CW 11,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,KSTW.us,id
 CA: GLOBAL CALGARY,CA: GLOBAL CALGARY,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,GlobalCalgary.ca,name,0.95,
 globaltoronto.ca,CA EN: GLOBAL TORONTO HD,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,globaltoronto.ca,id,1.0,
 CITV.ca,CA: GlLOBL EDMONTON,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,CITV.ca,id,1.0,
+CA: DAYSTAR TV,CA: DAYSTAR TV,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Daystar.us,name,0.95,
 DejaView.ca,CA: DEJAVIEW,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,DejaView.ca,id,1.0,
 DiscoveryChannel.ca,CA: DISCOVERY CANADA,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,DiscoveryChannel.ca,id,1.0,
 DiscoveryScience.ca,CA: CTV NATURE CANADA,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,DiscoveryScience.ca,id,1.0,
 DisneyChannel.ca,CA: DISNEY CHANNEL,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,DisneyChannel.ca,id,1.0,
 DisneyJunior.ca,CA: DISNEY JUNIOR,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgtalk-us,I289.74796.schedulesdirect.org,name,0.95,
+CA: DISNEY JUNIOR FRANCE,CA: DISNEY JUNIOR FRANCE,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,I289.74796.schedulesdirect.org (0.80)
 CA: DIY,CA: DIY,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,ca.Do It Yourself Network (Canada),name,0.95,
 DocumentaryChannel.ca,CA: DOCUMENTARY,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,ca.Documentary Channel (Canada),name,0.95,
 Dtour.ca,CA: DTOUR,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Dtour.ca,id,1.0,
@@ -3459,6 +3523,7 @@ HBO.ca,CA: HBO 1,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,HBO.ca,id,1
 HBO2.ca,CA: HBO 2,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,HBO2.ca,id,1.0,
 HGTV.ca,CA: HGTV,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,HGTV.ca,id,1.0,
 HistoryChannel.ca,CA: HISTORIA,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,HistoryChannel.ca,id,1.0,
+CA: HISTORY,CA: HISTORY,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-ca,History.ca2,name,0.95,
 HLN.ca,CA: HLN,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,HLN.ca,id,1.0,
 ICITeleMontreal.ca,CA: ICI MONTREAL,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,ICITeleMontreal.ca,id,1.0,
 CA: ICI VANCOUVER,CA: ICI VANCOUVER,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,trex,"ca.ICI (CBUFT) Vancouver, BC",name,0.95,
@@ -3556,6 +3621,7 @@ CA FR: ICI TELE ESTRIE HD,CA FR: ICI TELE ESTRIE HD,CA| GENERAL FR,epgshare-ca,C
 CA FR: ICI TELE MAURICIE HD,CA FR: ICI TELE MAURICIE HD,CA| GENERAL FR,epgshare-ca,CKTM.ca2,name,0.95,alias
 CA FR: ICI TELE OTTAWA-GATINEAU HD,CA FR: ICI TELE OTTAWA-GATINEAU HD,CA| GENERAL FR,trex,ca.SRC Ottawa,name,0.95,
 CA FR: ICI TELE SAGUENAY HD,CA FR: ICI TELE SAGUENAY HD,CA| GENERAL FR,epgshare-ca,CKTV.ca2,name,0.95,alias
+CA FR: ICI TELEVISION HD,CA FR: ICI TELEVISION HD,CA| GENERAL FR,trex,ICITeleMontreal.ca,name,0.95,
 CA FR: KTO,CA FR: KTO,CA| GENERAL FR,,,none,0.0,
 CA FR: ICI VANCOUVER,CA FR: ICI VANCOUVER,CA| GENERAL FR,trex,"ca.ICI (CBUFT) Vancouver, BC",name,0.95,
 CA FR: LE CANAL DE L ASSEMBLEE,CA FR: LE CANAL DE L ASSEMBLEE,CA| GENERAL FR,,,none,0.0,LeCanalNouvelles.ca (0.63)
@@ -3564,8 +3630,10 @@ CA FR: METEO MEDIA HD,CA FR: METEO MEDIA HD,CA| GENERAL FR,trex,MeteoMedia.ca,na
 Moicie.ca,CA FR: MOI&CIE HD,CA| GENERAL FR,provider,Moicie.ca,id,1.0,
 CA FR: MUSIQUE PLUS HD,CA FR: MUSIQUE PLUS HD,CA| GENERAL FR,,,none,0.0,LiveMusic.pluto (0.67)
 Noovo.ca,CA FR: NOOVO V-TELE HD,CA| GENERAL FR,,,none,0.0,Noovo.ca2 (0.67)
+CA FR: RDI HD,CA FR: RDI HD,CA| GENERAL FR,epgtalk-us,I125.52235.schedulesdirect.org,name,0.95,
 CA FR: RDS 1 HD,CA FR: RDS 1 HD,CA| GENERAL FR,provider,RDS.ca,name,0.95,alias
 CA FR: ROGERS TV LONDON HD,CA FR: ROGERS TV LONDON HD,CA| GENERAL FR,,,none,0.0,
+CA FR: SAVOIR MEDIA,CA FR: SAVOIR MEDIA,CA| GENERAL FR,epgshare-ca,Savoir.média.ca2,name,0.95,
 CA FR: STUDIO CANAL HD,CA FR: STUDIO CANAL HD,CA| GENERAL FR,,,none,0.0,I678.90605.schedulesdirect.org (0.69)
 CA FR: SYFY,CA FR: SYFY,CA| GENERAL FR,epgtalk-us,I244.11097.schedulesdirect.org,name,0.95,
 TeleQuebec.ca,CA FR: TELE QUEBEC,CA| GENERAL FR,provider,TeleQuebec.ca,id,1.0,
@@ -3656,12 +3724,16 @@ CA FR: ICI RADIO-CANADA TÉLÉ TORONTO  HD,CA FR: ICI RADIO-CANADA TÉLÉ TORONT
 CA FR: INVESTIGATION HD,CA FR: INVESTIGATION HD,CA| DOCUMENTARY FR,trex,Investigation.ca,name,0.95,
 ##### CANADA NEWS ENGLISH #####,##### CANADA NEWS ENGLISH #####,CA| NEWS EN,,,divider,0,
 GlobalNewsBC1.ca,CA EN: GLOBAL NEWS BC HD,CA| NEWS EN,provider,GlobalNewsBC1.ca,id,1.0,
+CA EN: GLOBAL NEWS BC HD,CA EN: GLOBAL NEWS BC HD,CA| NEWS EN,provider,GlobalNewsBC1.ca,name,0.95,
 CA EN: GLOBAL NEWS CALGARY HD,CA EN: GLOBAL NEWS CALGARY HD,CA| NEWS EN,trex,GlobalNewsBC1.ca,name,0.95,
 CA EN: GLOBAL NEWS EDMONTON HD,CA EN: GLOBAL NEWS EDMONTON HD,CA| NEWS EN,trex,CITV.ca,name,0.95,alias
 CA EN: GLOBAL NEWS KINGSTON HD,CA EN: GLOBAL NEWS KINGSTON HD,CA| NEWS EN,epgtalk-us,I233.10137.schedulesdirect.org,name,0.95,
 CA EN: GLOBAL NEWS HALIFAX HD,CA EN: GLOBAL NEWS HALIFAX HD,CA| NEWS EN,epgtalk-us,I198.17396.schedulesdirect.org,name,0.95,
 CA EN: GLOBAL NEWS LETHBRIDGE HD,CA EN: GLOBAL NEWS LETHBRIDGE HD,CA| NEWS EN,epgshare-ca,Global.Lethbridge.ca2,fuzzy,0.89,
 CA EN: GLOBAL NEWS MONTREAL HD,CA EN: GLOBAL NEWS MONTREAL HD,CA| NEWS EN,epgtalk-us,I234.17406.schedulesdirect.org,name,0.95,
+CA EN: GLOBAL NEWS NATIONAL HD,CA EN: GLOBAL NEWS NATIONAL HD,CA| NEWS EN,,,none,0.0,I234.17406.schedulesdirect.org (0.78)
+CA EN: GLOBAL NEWS PETERBOROUGH HD,CA EN: GLOBAL NEWS PETERBOROUGH HD,CA| NEWS EN,epgtalk-us,I217.10114.schedulesdirect.org,name,0.95,
+CA EN: GLOBAL NEWS REGINA HD,CA EN: GLOBAL NEWS REGINA HD,CA| NEWS EN,epgtalk-us,I594.17143.schedulesdirect.org,name,0.95,
 CA EN: GLOBAL NEWS SASKATOON HD,CA EN: GLOBAL NEWS SASKATOON HD,CA| NEWS EN,epgtalk-us,I68.15993.schedulesdirect.org,name,0.95,
 CA EN: GLOBAL NEWS VANCOUVER HD,CA EN: GLOBAL NEWS VANCOUVER HD,CA| NEWS EN,trex,ca.Global BC DV,fuzzy,0.88,
 CA EN: GLOBAL NEWS TORONTO HD,CA EN: GLOBAL NEWS TORONTO HD,CA| NEWS EN,provider,CIII.ca,name,0.95,alias
@@ -3671,6 +3743,7 @@ CA EN: GLOBAL MARITIMES HD,CA EN: GLOBAL MARITIMES HD,CA| NEWS EN,epgshare-ca,Gl
 BNNBloomberg.ca,CA EN: BUSINESS NEWS NETWORK HD,CA| NEWS EN,provider,BNNBloomberg.ca,id,1.0,
 ctvcalgary.ca,CA EN: CTV CALGARY,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,ctvcalgary.ca,id,1.0,
 CA EN: CTV CALARY NEWS,CA EN: CTV CALARY NEWS,CA| NEWS EN,provider,ctvcalgary.ca,name,0.95,alias
+CA EN: CTV NEWS CHANNEL HD,CA EN: CTV NEWS CHANNEL HD,CA| NEWS EN,epgshare-ca,CTV.News.Channel.ca2,name,0.95,
 CA EN: CTV NEWS LIVE EVENTS 1 HD,CA EN: CTV NEWS LIVE EVENTS 1 HD,CA| NEWS EN,,,none,0.0,
 CA EN: CTV NEWS LIVE EVENTS 2 HD,CA EN: CTV NEWS LIVE EVENTS 2 HD,CA| NEWS EN,,,none,0.0,
 CA EN: CTV NEWS LIVE EVENTS 3 HD,CA EN: CTV NEWS LIVE EVENTS 3 HD,CA| NEWS EN,,,none,0.0,
@@ -3680,21 +3753,32 @@ CA EN: CTV NEWS LIVE EVENTS 6 HD,CA EN: CTV NEWS LIVE EVENTS 6 HD,CA| NEWS EN,,,
 CA EN: CITY NEWS TORONTO ON HD,CA EN: CITY NEWS TORONTO ON HD,CA| NEWS EN,,,none,0.0,CityTVToronto.ca (0.73)
 CA EN: FOX NEWS HD,CA EN: FOX NEWS HD,CA| NEWS EN,epgshare-ca,Fox.News.Channel.ca2,name,0.95,
 AMITV.ca,CA EN: AMI TV HD,CA| GENERAL EN,provider,AMITV.ca,id,1.0,
+CA EN: APTN HD (CA),CA EN: APTN HD (CA),CA| GENERAL EN,,,none,0.0,APTN.ca (0.80)
 CA EN: BBC CANADA HD (CA),CA EN: BBC CANADA HD (CA),CA| GENERAL EN,trex,ca.BBC Canada East,fuzzy,0.9,
 CBCT.ca,CA EN: CBC CHARLOTTETOWN (HD),CA| GENERAL EN,provider,CBCT.ca,id,1.0,
+CA EN: CBC MONTREALHD,CA EN: CBC MONTREALHD,CA| GENERAL EN,provider,CBMT.ca,fuzzy,0.92,
+CA EN: CBC NEWS NETWORK HD,CA EN: CBC NEWS NETWORK HD,CA| GENERAL EN,epgshare-ca,CBC.News.Network.HD.ca2,name,0.95,
 CBKT.ca,CA EN: CBC REGINA(HD),CA| GENERAL EN,provider,CBKT.ca,id,1.0,
 CBNT.ca,CA EN: CBC ST JOHN'S (HD),CA| GENERAL EN,provider,CBNT.ca,id,1.0,
 CBWT.ca,CA EN: CBC WINNIPEG HD,CA| GENERAL EN,provider,CBWT.ca,id,1.0,
 CFYK.ca,CA EN: CBC YELLOWKNIFE,CA| GENERAL EN,provider,CFYK.ca,id,1.0,
 CityTVMontreal.ca,CA EN: CITYTV MONTREAL,CA| GENERAL EN,provider,CityTVMontreal.ca,id,1.0,
 CityTVToronto.ca,CA EN: CITYTV TORONTO HD,CA| GENERAL EN,provider,CityTVToronto.ca,id,1.0,
+CA EN: CITYTV VANCOUVER HD,CA EN: CITYTV VANCOUVER HD,CA| GENERAL EN,provider,CityTVVancouver.ca,name,0.95,
 CA EN: CNBC HD,CA EN: CNBC HD,CA| GENERAL EN,epgtalk-us,I355.10139.schedulesdirect.org,name,0.95,
 CA EN: CNN HD,CA EN: CNN HD,CA| GENERAL EN,epgshare-ca,CNN.HD.ca2,name,0.95,
 CBAT.ca,CA EN: CBC FREDERICTON (HD),CA| GENERAL EN,provider,CBAT.ca,id,1.0,
+CA EN: CPAC HD,CA EN: CPAC HD,CA| GENERAL EN,provider,CPAC.ca,name,0.95,
+CA EN: CRAVE1 HD,CA EN: CRAVE1 HD,CA| GENERAL EN,provider,Crave1.ca,name,0.95,
+CA EN: CRAVE2 HD,CA EN: CRAVE2 HD,CA| GENERAL EN,provider,Crave2.ca,name,0.95,
+CA EN: CRAVE3 HD,CA EN: CRAVE3 HD,CA| GENERAL EN,provider,Crave3.ca,name,0.95,
+CA EN: CRAVE4 HD,CA EN: CRAVE4 HD,CA| GENERAL EN,provider,Crave4.ca,name,0.95,
 CJCH.ca,CA EN: CTV ATLENTIC (ATV MONCTON),CA| GENERAL EN,provider,CJCH.ca,id,1.0,
 CTVHC.ca,CA EN: CITY CALGARY,CA| GENERAL EN,provider,CTVHC.ca,id,1.0,
 ctvhalifax.ca,CA EN: CTV HALIFAX,CA| GENERAL EN,provider,ctvhalifax.ca,id,1.0,
 ctvkitchener.ca,CA EN: CTV KITCHENER HD,CA| GENERAL EN,provider,ctvkitchener.ca,id,1.0,
+CA EN: CTV NEWS CHANNEL,CA EN: CTV NEWS CHANNEL,CA| GENERAL EN,epgshare-ca,CTV.News.Channel.ca2,name,0.95,
+CA EN: CTV TORONTO HD (CFTO),CA EN: CTV TORONTO HD (CFTO),CA| GENERAL EN,,,none,0.0,CTV.Toronto.HD.ca2 (0.83)
 CA EN: CTV VANCOUVER HD,CA EN: CTV VANCOUVER HD,CA| GENERAL EN,epgshare-ca,CTV.Vancouver.HD.ca2,name,0.95,
 CA EN: UNIVISION HD,CA EN: UNIVISION HD,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgtalk-us,I402.11118.schedulesdirect.org,name,0.95,
 ctvwinnipeg.ca,CA EN: CTV WINNIPEG HD,CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,ctvwinnipeg.ca,id,1.0,
@@ -3703,6 +3787,7 @@ ASN.ca,CA EN: CTV2 ATLANTIC HD,CA| GENERAL EN,provider,ASN.ca,id,1.0,
 CFPL.ca,CA EN: CTV2 LONDON HD(R),CA| GENERAL EN,provider,CFPL.ca,id,1.0,
 Explora.ca,CA EN: ICI EXPLORA,CA| GENERAL EN,provider,Explora.ca,id,1.0,
 CA EN: CTV2 WINDSOR HD,CA EN: CTV2 WINDSOR HD,CA| GENERAL EN,trex,CHWI.ca,name,0.95,
+CA EN:  E! HD,CA EN:  E! HD,CA| GENERAL EN,epgtalk-us,I236.10989.schedulesdirect.org,name,0.95,
 CA EN: WEATHER NETWORK,CA EN: WEATHER NETWORK,CA| GENERAL EN,provider,TheWeatherNetwork.ca,name,0.95,
 CA EN: FX HD,CA EN: FX HD,CA| GENERAL EN,epgshare-ca,FX.HD.ca2,name,0.95,
 CA EN: GAME TV HD,CA EN: GAME TV HD,CA| GENERAL EN,provider,GameTV.ca,name,0.95,
@@ -3722,7 +3807,10 @@ CA EN: THE COOKING CHANNEL,CA EN: THE COOKING CHANNEL,CA| GENERAL EN,,,none,0.0,
 CA EN: TVA QUEST (R),CA EN: TVA QUEST (R),CA| GENERAL EN,,,none,0.0,
 CA EN: VISION HD,CA EN: VISION HD,CA| GENERAL EN,provider,Vision.ca,name,0.95,
 wnetwork.ca,CA EN: W-NETWORK,CA| GENERAL EN,provider,WNetwork.ca,id,1.0,
+CA EN: WEATHER NETWORK HD,CA EN: WEATHER NETWORK HD,CA| GENERAL EN,provider,TheWeatherNetwork.ca,name,0.95,
+CA EN: A&E CANADA HD,CA EN: A&E CANADA HD,CA| CINEMA EN,epgshare-ca,A.and.E.Canada.HD.ca2,name,0.95,
 ABCSpark.ca,CA EN: ABC SPARK,CA| CINEMA EN,,,none,0.0,I10.108082.schedulesdirect.org (0.71)
+CA EN: CMT SD (CA),CA EN: CMT SD (CA),CA| CINEMA EN,,,none,0.0,
 CA EN: RIDE TV HD,CA EN: RIDE TV HD,CA| CINEMA EN,,,none,0.0,
 Showcase.ca,CA EN: SHOWCASE(R),CA| CINEMA EN,provider,Showcase.ca,id,1.0,
 CA EN: TCM,CA EN: TCM,CA| CINEMA EN,trex,ca.Turner Classic Movies Canada,name,0.95,
@@ -3737,6 +3825,7 @@ SportsnetOne.ca,CA EN: SPORTSNET ONE 4K,CA| SPORTS EN,provider,SportsnetOne.ca,i
 SportsnetOntario.ca,CA EN: SPORTSNET ONTARIO,CA| SPORTS EN,provider,SportsnetOntario.ca,id,1.0,
 SportsnetPacific.ca,CA EN: SPORTSNET PACIFIC HD,CA| SPORTS EN,provider,SportsnetPacific.ca,id,1.0,
 CA EN: GOLF CHANNEL HD,CA EN: GOLF CHANNEL HD,CA| SPORTS EN,epgshare-ca,Golf.Channel.HD.ca2,name,0.95,
+CA EN: SPORTSNET PPV HD,CA EN: SPORTSNET PPV HD,CA| SPORTS EN,,,none,0.0,Sportsnet.4K.ca2 (0.86)
 SportsnetWorld.ca,CA EN: SPORTSNET WORLD HD,CA| SPORTS EN,provider,SportsnetWorld.ca,id,1.0,
 Sportsnet360.ca,CA EN: SPORTSNET 360 HD,CA| SPORTS EN,provider,Sportsnet360.ca,id,1.0,
 SportsnetWest.ca,CA EN: SPORTSNET WEST HD,CA| SPORTS EN,provider,SportsnetWest.ca,id,1.0,
@@ -3747,6 +3836,7 @@ TSN3.ca,CA EN: TSN 3,CA| SPORTS EN,provider,TSN3.ca,id,1.0,
 TSN4.ca,CA EN: TSN 4,CA| SPORTS EN,provider,TSN4.ca,id,1.0,
 TSN5.ca,CA EN: TSN 5,CA| SPORTS EN,provider,TSN5.ca,id,1.0,
 CA EN: THE FIGHT NETWORK HD,CA EN: THE FIGHT NETWORK HD,CA| SPORTS EN,epgshare-ca,The.Fight.Network.HD.ca2,name,0.95,
+CA EN: WILLOW CRICKET CANADA HD,CA EN: WILLOW CRICKET CANADA HD,CA| SPORTS EN,,,none,0.0,WillowCricket.us (0.81)
 AdultSwim.ca,CA EN: ADULT SWIM HD,CA| KIDS EN,provider,AdultSwim.ca,id,1.0,
 CBXT.ca,CA EN: CBC EDMONTON HD,CA| KIDS EN,provider,CBXT.ca,id,1.0,
 CBHT.ca,CA EN: CBC HALIFAX HD,CA| KIDS EN,provider,CBHT.ca,id,1.0,
@@ -3760,12 +3850,18 @@ CA EN: LUDIKIDS,CA EN: LUDIKIDS,CA| KIDS EN,,,none,0.0,
 Teletoon.ca,CA EN: TELETOON,CA| KIDS EN,provider,Teletoon.ca,id,1.0,
 CA EN: TREE HOUSE,CA EN: TREE HOUSE,CA| KIDS EN,provider,Treehouse.ca,name,0.95,
 CA EN: YTV EAST HD,CA EN: YTV EAST HD,CA| KIDS EN,trex,CA| YTV E,name,0.95,
+CA EN: CTV WILD HD,CA EN: CTV WILD HD,CA| DOCUMENTARY EN,epgshare-ca,CTV.Wild.HD.ca2,name,0.95,
+CA EN: CRIME + INVERSTIGATION,CA EN: CRIME + INVERSTIGATION,CA| DOCUMENTARY EN,epgshare-ca,Crime.Plus.Investigation.SD.ca2,fuzzy,0.98,
+CA EN: DISCOVERY HD,CA EN: DISCOVERY HD,CA| DOCUMENTARY EN,epgshare-ca,Discovery.Channel.ca2,name,0.95,
 discoveryscience.ca,CA EN: DISCOVERY SCIENCE,CA| DOCUMENTARY EN,provider,DiscoveryScience.ca,id,1.0,
+CA EN: DISCOVERY SCIENCE,CA EN: DISCOVERY SCIENCE,CA| DOCUMENTARY EN,provider,DiscoveryScience.ca,name,0.95,
 DiscoveryVelocity.ca,CA EN: DISCOVERY VELOCITY HD,CA| DOCUMENTARY EN,provider,DiscoveryVelocity.ca,id,1.0,
 CA EN: H2 HD,CA EN: H2 HD,CA| DOCUMENTARY EN,epgtalk-us,I629.26772.schedulesdirect.org,name,0.95,alias
 historia.ca,CA EN: HISTORY HD,CA| DOCUMENTARY EN,provider,historia.ca,id,1.0,
 natgeo.ca,CA EN: NATIONAL GEOGRAPHIC HD,CA| DOCUMENTARY EN,provider,NatGeo.ca,id,1.0,
+CA EN: NATIONAL GEOGRAPHIC HD,CA EN: NATIONAL GEOGRAPHIC HD,CA| DOCUMENTARY EN,provider,natgeo.ca,name,0.95,
 natgeowild.ca,CA EN: NATIONAL GEOGRAPHIC WILD HD,CA| DOCUMENTARY EN,provider,NatGeoWild.ca,id,1.0,
+CA EN: NATIONAL GEOGRAPHIC WILD HD,CA EN: NATIONAL GEOGRAPHIC WILD HD,CA| DOCUMENTARY EN,provider,natgeowild.ca,name,0.95,
 ####### ROGERS SUPER SPORTS PACK EN #######,####### ROGERS SUPER SPORTS PACK EN #######,CA| ROGERS SUPER SPORTS PACK EN,,,divider,0,
 CA EN: ROGERS SPORTSNET ONE ᴴᴰ,CA EN: ROGERS SPORTSNET ONE ᴴᴰ,CA| ROGERS SUPER SPORTS PACK EN,,,none,0.0,
 CA EN: ROGERS TV LONDON ᴴᴰ,CA EN: ROGERS TV LONDON ᴴᴰ,CA| ROGERS SUPER SPORTS PACK EN,,,none,0.0,
@@ -3810,6 +3906,18 @@ CA EN: ROGERS SUPER SPORTS PACK 38 ᴴᴰ,CA EN: ROGERS SUPER SPORTS PACK 38 ᴴ
 CA EN: ROGERS SUPER SPORTS PACK 39 ᴴᴰ,CA EN: ROGERS SUPER SPORTS PACK 39 ᴴᴰ,CA| ROGERS SUPER SPORTS PACK EN,,,none,0.0,
 CA EN: ROGERS SUPER SPORTS PACK 40 ᴴᴰ,CA EN: ROGERS SUPER SPORTS PACK 40 ᴴᴰ,CA| ROGERS SUPER SPORTS PACK EN,,,none,0.0,
 ##### TSN SPORT ᴿᴬᵂ ⁶⁰ᶠᵖˢ #####,##### TSN SPORT ᴿᴬᵂ ⁶⁰ᶠᵖˢ #####,CA| TSN SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,divider,0,
+CA: TSN 1 ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA: TSN 1 ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA| TSN SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,TSN1.ca (0.80)
+CA: TSN 2 ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA: TSN 2 ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA| TSN SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,TSN2.ca (0.80)
+CA: TSN 3 ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA: TSN 3 ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA| TSN SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,TSN3.ca (0.80)
+CA: TSN 4 ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA: TSN 4 ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA| TSN SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,TSN4.ca (0.80)
+CA: TSN 5 ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA: TSN 5 ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA| TSN SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,TSN5.ca (0.80)
+CA: SPORTSN ET 360 ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA: SPORTSN ET 360 ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA| TSN SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,Sportsnet360.ca,fuzzy,0.92,
+CA: SPORTSN ET EAST ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA: SPORTSN ET EAST ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA| TSN SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,SportsnetEast.ca,fuzzy,0.93,
+CA: SPORTSN ET ONE ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA: SPORTSN ET ONE ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA| TSN SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,SportsnetOne.ca,fuzzy,0.92,
+CA: SPORTSN ET ONTARIO ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA: SPORTSN ET ONTARIO ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA| TSN SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,SportsnetOntario.ca,fuzzy,0.94,
+CA: SPORTSN ET PACIFIC ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA: SPORTSN ET PACIFIC ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA| TSN SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,SportsnetPacific.ca,fuzzy,0.94,
+CA: SPORTSN ET WEST ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA: SPORTSN ET WEST ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA| TSN SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,SportsnetWest.ca,fuzzy,0.93,
+CA: SPORTSN ET WORLD ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA: SPORTSN ET WORLD ⁽ᴮᴷ⁾ ᴿᴬᵂ,CA| TSN SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,SportsnetWorld.ca,name,0.95,
 CA: SPORTSN ET WORLD EXTRA 4 ᴿᴬᵂ,CA: SPORTSN ET WORLD EXTRA 4 ᴿᴬᵂ,CA| TSN SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,
 #### GENERAL HD/4K ####,#### GENERAL HD/4K ####,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,divider,0,
 BBCOneOxford.uk,UK: BBC ONE LONDON 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCOneOxford.uk,id,1.0,
@@ -3819,6 +3927,7 @@ TS,UK: BBC 3 / CBBC HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,TS,id,1.0,
 BBC4.uk,UK: BBC 4 / CBEEBIES 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBC4.uk,id,1.0,
 ITV1.uk,UK: ITV 1 HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITV1.uk,id,1.0,
 itv1.uk,UK: ITV 1 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITV1.uk,id,1.0,
+UK: ITV 1 +1 ◉,UK: ITV 1 +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,ITV1+1.uk,name,0.95,
 itv2.uk,UK: ITV 2 HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITV2.uk,id,1.0,
 ITV2.uk,UK: ITV 2 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITV2.uk,id,1.0,
 ITV3.uk,UK: ITV 3 HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITV3.uk,id,1.0,
@@ -3827,36 +3936,75 @@ ITVBe.uk,UK: ITV BE HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,itvquiz.uk,name
 UK: CHANNEL 4 4K ◉,UK: CHANNEL 4 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,trex,Channel4.uk,twin,1.0,same as UK| CHANNEL 4 FHD in the other service
 Channel5.uk,UK: CHANNEL 5 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,Channel5.uk,id,1.0,
 E4.uk,UK: E4 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,E4.uk,id,1.0,
+UK: E4 +1 ◉,UK: E4 +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,E4+1.uk,name,0.95,
 4Seven.uk,UK: 4SEVEN ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,4Seven.uk,id,1.0,
 BBC1.uk,UK: CBBC 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,bbc1.uk,id,1.0,
+UK: CBBC 4K ◉,UK: CBBC 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,trex,CBBC.uk,name,0.95,
 Alibi.uk,UK: ALIBI 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,alibi.uk,id,1.0,
+UK: BBC 3 4K ◉,UK: BBC 3 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
+UK: BBC 4 ◉,UK: BBC 4 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBC4.uk,name,0.95,
+UK: ITV 2+1 ◉,UK: ITV 2+1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,ITV2+1.uk,name,0.95,
+UK: ITV 3+1 ◉,UK: ITV 3+1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,ITV3+1.uk,name,0.95,
+UK: ITV 4+1 ◉,UK: ITV 4+1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,ITV4+1.uk,name,0.95,
 itvquiz.uk,UK : ITV QUIZ 4K,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,itvquiz.uk,id,1.0,
 CITV.uk,UK: CITV ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
+UK: ALIBI +1 ◉,UK: ALIBI +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,alibi+1.uk,name,0.95,
 Channel4.uk,UK: CHANNEL 4 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,Channel4.uk,id,1.0,
+UK: CHANNEL 5 +1 ◉,UK: CHANNEL 5 +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Channel.5+1.uk,name,0.95,
 UK: BBC Brit HD,UK: BBC Brit HD,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,BBC.R.Scot..uk (0.67)
+UK: BBC Earth HD ◉,UK: BBC Earth HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,pluto,656535fc2c46f30008870fae,name,0.95,
 RTDocEnglish.ru,UK: RT DOCUMENTRY HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,RTDocEnglish.ru,id,1.0,
 FoodNetwork.uk,UK: FOOD NETWORK ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,FoodNetwork.uk,id,1.0,
+UK: FOOD NETWORK +1 ◉,UK: FOOD NETWORK +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Food.Netwrk+1.uk,fuzzy,0.97,
 HGTV.uk,UK: HGTV ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,hgtv.us,twin,0.95,same as UK| HGTV in the other service
+UK: HGTV +1 ◉,UK: HGTV +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
+UK: BBC ONE NI HD ◉,UK: BBC ONE NI HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,BBC.One.NI.HD.uk,name,0.95,
 BBCOneWales.uk,UK: BBC ONE WALES HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCOneWales.uk,id,1.0,
 BBCTwoWales.uk,UK: BBC TWO WALES HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCTwoWales.uk,id,1.0,
+UK: BBC TWO HD ◉,UK: BBC TWO HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,BBC.Two.HD.uk,name,0.95,
 4seven.uk,UK: LONDON LIVE ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,4Seven.uk,id,1.0,
+UK: LONDON LIVE ◉,UK: LONDON LIVE ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,4seven.uk,name,0.95,
 BBCAlba.uk,UK: BBC ALBA ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCAlba.uk,id,1.0,
 UK: BBC ONE CAMBRIDGE ◉,UK: BBC ONE CAMBRIDGE ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,bbcone.nl,name,0.95,alias
+UK: BBC ONE CHANNEL ISLAND ◉,UK: BBC ONE CHANNEL ISLAND ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,bbcone.nl,name,0.95,alias
 BBCOneEastMidland.uk,UK: BBC ONE EAST W ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCOneEastMidland.uk,id,1.0,
+UK: BBC ONE OXFORD ◉,UK: BBC ONE OXFORD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCOneOxford.uk,name,0.95,
 BBCOneScotland.uk,UK: BBC ONE SCOT HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCOneScotland.uk,id,1.0,
 BBC1Yorkshire.uk,UK: BBC ONE YORKS ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBC1Yorkshire.uk,id,1.0,
 BBCOneSouthEast.uk,UK: BBC ONE SOUTH EAST ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCOneSouthEast.uk,id,1.0,
+UK: BBC ONE SOUTH WEST ◉,UK: BBC ONE SOUTH WEST ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCOneSouthEast.uk,fuzzy,0.93,
 BBCOneWestMidland.uk,UK: BBC ONE WEST ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCOneWestMidland.uk,id,1.0,
+UK: BBC ONE YK LI ◉,UK: BBC ONE YK LI ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBC1Yorkshire.uk,name,0.95,
+UK: BBC ONE EAST MIDLANDS ◉,UK: BBC ONE EAST MIDLANDS ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCOneEastMidland.uk,name,0.95,
+UK: BBC ONE WEST MIDLANDS ◉,UK: BBC ONE WEST MIDLANDS ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCOneWestMidland.uk,name,0.95,
 BBCOneNorthWest.uk,UK: BBC ONE NORTH WEST ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCOneNorthWest.uk,id,1.0,
 BBCOneNorthernIreland.uk,UK: BBC ONE NORTH EAST& CAM ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCOneNorthernIreland.uk,id,1.0,
+UK: BBC ONE WALES 4K ◉,UK: BBC ONE WALES 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCOneWales.uk,name,0.95,
 BBC2NI.uk,UK: BBC TWO NORTHERN IRELAND ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBC2NI.uk,id,1.0,
 BBCScotland.uk,UK: BBC SCOTLAND HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCScotland.uk,id,1.0,
+UK: BBC ONE SCOTLAND HD ◉,UK: BBC ONE SCOTLAND HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCOneScotland.uk,name,0.95,
+UK: BBC TWO SCOTLAND ◉,UK: BBC TWO SCOTLAND ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BBCScotland.uk,fuzzy,0.88,
+UK: CHANNEL 4 LONDON ◉,UK: CHANNEL 4 LONDON ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,Channel4.uk,name,0.95,alias
+UK: CHANNEL 4 MIDLANDS ◉,UK: CHANNEL 4 MIDLANDS ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,Channel4.uk,name,0.95,alias
+UK: CHANNEL 4 NORTH ◉,UK: CHANNEL 4 NORTH ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
+UK: CHANNEL 4 SCOTLAND +1 ◉,UK: CHANNEL 4 SCOTLAND +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
+UK: CHANNEL 4 SOUTH & EAST +1 ◉,UK: CHANNEL 4 SOUTH & EAST +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
+UK: ITV LONDON 4K ◉,UK: ITV LONDON 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITV1.uk,name,0.95,alias
 UK: ITV LONDON,UK: ITV LONDON,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITV1.uk,name,0.95,alias
 ITVGranada.uk,UK: ITV GRANADA ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITVGranada.uk,id,1.0,
+UK: ITV ANGLIA EAST ◉,UK: ITV ANGLIA EAST ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,ITVWales.uk (0.67)
+UK: ITV ANGLIA TV WEST ◉,UK: ITV ANGLIA TV WEST ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 ITVWestcountry.uk,UK: ITV WESTCOUNTRY WEST ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITVWestcountry.uk,id,1.0,
+UK: ITV WESTCOUNTRY SOUTH WEST ◉,UK: ITV WESTCOUNTRY SOUTH WEST ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITVWestcountry.uk,name,0.95,
 ITVCentral.uk,UK: ITV CENTRAL WEST ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITVCentral.uk,id,1.0,
+UK: ITV CENTRAL WEST ◉,UK: ITV CENTRAL WEST ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITVCentral.uk,fuzzy,0.93,
+UK: ITV CENTRAL EAST ◉,UK: ITV CENTRAL EAST ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITVCentral.uk,name,0.95,
+UK: ITV TYNE TEES ◉,UK: ITV TYNE TEES ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,6a1610bebdf296985fd95603-688d3402a6fe30698ab42007 (0.64)
 TalkTV.uk,UK: Talk TV 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,TalkTV.uk,id,1.0,
+Uk:  ITV Channel Islands 4K ◉,Uk:  ITV Channel Islands 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,ITVGranada.uk (0.60)
 ITVWales.uk,UK: ITV WALES ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITVWales.uk,id,1.0,
+UK: ITV BORDER SCOTLAND ◉,UK: ITV BORDER SCOTLAND ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITV1.uk,name,0.95,alias
+UK: DAYSTAR HD ◉,UK: DAYSTAR HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,DAYSTAR.HD.uk,name,0.95,
 SkyAtlantic.uk,UK: SKY ATLANTIC 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,SkyAtlantic.uk,id,1.0,
 SkyArts.uk,UK: SKY ARTS 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,SkyArts.uk,id,1.0,
 SkyWitness.uk,UK: SKY WITNESS HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,SkyWitness.uk,id,1.0,
@@ -3867,21 +4015,34 @@ GOLD.uk,UK: GOLD 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,gold.uk,id,1.0,
 Blaze.uk,UK: BLAZE 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,Blaze.uk,id,1.0,
 Syfy.uk,UK: SYFY 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,Syfy.us,twin,0.95,same as UK| SYFY FHD in the other service
 TCM.uk,UK: TCM 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,trex,US-Turner Classic Movies USA,name,0.95,
+UK: FILM 4 4K ◉,UK: FILM 4 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,Film4.uk,name,0.95,
 Dave.uk,UK: DAVE 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,trex,UandDave.uk,name,0.95,
+UK: MORE 4 4K ◉,UK: MORE 4 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,More4.uk,name,0.95,
 STV.uk,UK: STV 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,STV.uk,id,1.0,
 UTV.uk,UK: UTV 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,UTV.uk,id,1.0,
 AMC.uk,UK: AMC 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,AMC.us,twin,0.95,same as UK| AMC FHD in the other service
 Quest.uk,UK: QUEST 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,Quest.uk,id,1.0,
+UK: PARAMOUNT HD ◉,UK: PARAMOUNT HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,trex,Paramount Channel,name,0.95,
 W.uk,UK: Quest Red +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Quest.Red+1.uk,name,0.95,
+UK: COMEDY CENT XTRA+1 ◉,UK: COMEDY CENT XTRA+1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,ComedyCent+1.uk,fuzzy,0.88,
+UK: GOLD +1 ◉,UK: GOLD +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,U.and.GOLD+1.uk,name,0.95,alias
+UK: MORE4 ◉,UK: MORE4 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,More4.uk,name,0.95,
+UK: EDEN +1 ◉,UK: EDEN +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 EEntertainment.uk,UK: E! ENTERTAINMENT ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,trex,E! Entertainment,name,0.95,
 HorrorChannel.uk,UK: HORROR CHANNEL ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,Legend.uk,name,0.95,alias
+UK: HORROR CHANNEL +1 ◉,UK: HORROR CHANNEL +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
+UK: HORROR XTRA ◉,UK: HORROR XTRA ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,6a1610bebdf296985fd95603-66b136d2a9ef8c41ec0841ae (0.70)
 5star.uk,UK: 5 STAR ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,5star.uk,id,1.0,
+UK: 5 STAR+1 ◉,UK: 5 STAR+1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,5STAR+1.uk,name,0.95,
 UK: 5 SELECT ◉,UK: 5 SELECT ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,5SELECT.uk,name,0.95,
 FiveUSA.uk,UK: 5 USA ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,FiveUSA.uk,id,1.0,
+UK: 5 USA +1 ◉,UK: 5 USA +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,5USA+1.uk,name,0.95,
 CBSJustice.uk,UK: CBS JUSTICE ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,CBSJustice.uk,id,1.0,
 CBSDrama.uk,UK: CBS DRAMA ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 CBSReality.uk,UK: CBS REALITY ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
+UK: CBS REALITY +1 ◉,UK: CBS REALITY +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 Drama.uk,UK: DRAMA ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,U.and.Drama.uk,name,0.95,alias
+UK: DRAMA + 1 ◉,UK: DRAMA + 1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,U.and.Drama+1.uk,name,0.95,alias
 Challenge.uk,UK: CHALLENGE ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,Challenge.uk,id,1.0,
 Yesterday.uk,UK: YESTERDAY ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,trex,U.and.YESTERDAY.uk,name,0.95,
 S4C.uk,UK: S4C ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,S4C.uk,id,1.0,
@@ -3892,17 +4053,22 @@ QVCBeauty.uk,UK: QVC BEAUTY ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,QVCBeauty.
 QVCExtra.uk,UK: QVC EXTRA ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,QVCExtra.uk,id,1.0,
 QVCStyle.uk,UK: QVC STYLE ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,QVCStyle.uk,id,1.0,
 DiscoveryDMAX.uk,UK: DMAX ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,DiscoveryDMAX.uk,id,1.0,
+UK: DMAX +1 ◉,UK: DMAX +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,DMAX+1.uk,name,0.95,
 PBSAmerica.uk,UK: PBS AMERICA ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,PBSAmerica.uk,id,1.0,
 BestDirect.uk,UK: BEST DIRECT ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,BestDirect.uk,id,1.0,
 CraftExtra.uk,UK: CRAFT EXTRA ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,US2600023WY (0.63)
 GemsTV.uk,UK: GEMS TV ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,GemsTV.uk,id,1.0,
 UK: GREAT MYSTERY,UK: GREAT MYSTERY,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,GREAT!.tv.uk (0.63)
+UK: QUEST +1 ◉,UK: QUEST +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,QUEST+1.uk,name,0.95,
 JMLDirect.uk,UK: JML DIRECT ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 QuestRed.uk,UK: QUEST RED +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,QuestRed.uk,id,1.0,
 TheJewelryChannel.uk,UK: TJC ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,TheJewelryChannel.uk,id,1.0,
 TVWarehouse.uk,UK: TV WAREHOUSE ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,TVWarehouse.uk,id,1.0,
+UK: PICK TV ◉,UK: PICK TV ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,plex.tv.PickleTV.plex (0.86)
 5Action.uk,UK: 5 Action HD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,5Action.uk,id,1.0,
 NewVision.uk,UK: New Vision / ARY WORLD ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,NewVision.uk,id,1.0,
+UK: E4 EXTRA ◉,UK: E4 EXTRA ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,E4.Extra.uk,name,0.95,
+UK: Oireachtas ◉,UK: Oireachtas ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 UK: GBC,UK: GBC,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 UK: ITV MERIDIAN 4K,UK: ITV MERIDIAN 4K,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITV1.uk,name,0.95,alias
 UK: ITV Yorkshire 4K,UK: ITV Yorkshire 4K,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,ITV1.uk,name,0.95,alias
@@ -3913,39 +4079,63 @@ BBCWorldNews.uk,UK: BBC WORLD NEWS HD ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,epgtalk-us,I
 BBCParliament.uk,UK: BBC PARLAMENT ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,provider,BBCParliament.uk,id,1.0,
 SkyNews.uk,UK: SKY NEWS HD ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,provider,SkyNews.uk,id,1.0,
 GBNews.uk,UK: GB NEWS 4K ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,provider,GBNews.uk,id,1.0,
+UK: DW News ◉,UK: DW News ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 EuroNews.uk,UK: EURONEWS ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,provider,EuroNews.uk,id,1.0,
 AriseNews.uk,UK: ARISE NEWS ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,provider,AriseNews.uk,id,1.0,
+UK: AL JAZEERA EN HD ◉,UK: AL JAZEERA EN HD ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Al.Jazeera.HD.uk,fuzzy,0.9,
+UK: FRANCE 24 ◉,UK: FRANCE 24 ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,epgshare-uk,FRANCE.24.HD.uk,name,0.95,
+UK: CNN 4K ◉,UK: CNN 4K ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,trex,CNN.uk,name,0.95,
 CNBC.uk,UK: CNBC ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,provider,CNBC.uk,id,1.0,
 TVCNews.uk,UK: TVC NEWS ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,provider,TVCNews.uk,id,1.0,
+UK: NBC NEWS NOW 4K ◉,UK: NBC NEWS NOW 4K ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,pluto,5df97894467dfa00091c873c,name,0.95,
 i24newsinEnglish.il,UK: I24 NEWS TV 4K ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,,,none,0.0,I343.87376.schedulesdirect.org (0.61)
 BloombergTV.uk,UK: BLOOMBERG HD ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,provider,BloombergTV.uk,id,1.0,
+UK: BLOOMBERG EU ◉,UK: BLOOMBERG EU ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,trex,BloombergTV.uk,name,0.95,
+UK: RT UK HD ◉,UK: RT UK HD ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
+UK: RT NEWS HD ◉,UK: RT NEWS HD ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,iptvepg-us,RTNews.us,twin,0.95,same as UK| RT NEWS HD in the other service
+UK: RT AMERICA HD ◉,UK: RT AMERICA HD ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
+UK: TRT WORLD ◉,UK: TRT WORLD ◉,UK| NEWS ᴴᴰ/ᴿᴬᵂ,epgshare-uk,TRT.World.uk,name,0.95,
 UK: CRUISE 1ST  TV,UK: CRUISE 1ST  TV,UK| NEWS ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Cruise1st.tv.uk,name,0.95,
 UK: LA KATC ABC 3,UK: LA KATC ABC 3,UK| NEWS ᴴᴰ/ᴿᴬᵂ,epgshare-us-locals,KATC-DT.us_locals1,twin,0.9,"same as TV: LAFAYETTE, LA KATC ABC 3 A3 HD BROOKLYN ᶜᶦᵗʸ ᴿᴬᵂ"
 AnimalPlanet.uk,UK: ANIMAL PLANET 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,AnimalPlanet.uk,id,1.0,
 SkyDocumentaries.uk,UK: SKY DOCUMENTARIES 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,SkyDocumentaries.uk,id,1.0,
 crimeandinvestigationnetwork.uk,UK: CRIME INVESTIGATION 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,crimeandinvestigationnetwork.uk,id,1.0,
+UK: ANIMAL PLNT +1 ◉,UK: ANIMAL PLNT +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Animal.Plnt+1.uk,name,0.95,
+UK: TRAVEL CHANNEL ◉,UK: TRAVEL CHANNEL ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,trex,TravelChannel.us,twin,1.0,same as UK| TRAVEL CHANNEL in the other service
+UK: ID +1 ◉,UK: ID +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,ID+1.uk,name,0.95,
 #### SKY CINEMA HD/4K ####,#### SKY CINEMA HD/4K ####,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,divider,0,
+UK: SKY CINEMA ACTION HD ◉,UK: SKY CINEMA ACTION HD ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,provider,skyaction.uk,name,0.95,
 UK: SKY CINEMA ACTION 4K,UK: SKY CINEMA ACTION 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,provider,skyaction.uk,name,0.95,
 SkyCinemaComedy.uk,UK: SKY CINEMA COMEDY 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,provider,SkyCinemaComedy.uk,id,1.0,
 SkyCinemaDrama.uk,UK: SKY CINEMA DRAMA 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,provider,SkyCinemaDrama.uk,id,1.0,
 SkyCinemaAnimation.uk,UK: SKY CINEMA ANIMATION 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,skyaction.uk (0.85)
 SkyCinemaGreats.uk,UK: SKY CINEMA GREATS 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,provider,SkyCinemaGreats.uk,id,1.0,
+UK: SKY CINEMA SUPERHEROES HD ◉,UK: SKY CINEMA SUPERHEROES HD ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,Sky.Cinema.Select.uk (0.69)
 SkyCinemaHits.uk,UK: SKY CINEMA HITS 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,provider,SkyCinemaHits.uk,id,1.0,
 SkyCinemaPremiere.uk,UK: SKY CINEMA PREMIERE 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,trex,SkyPremiere.uk,fuzzy,0.97,
+UK: SKY CINEMA PREMIER 4K,UK: SKY CINEMA PREMIER 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,trex,SkyPremiere.uk,name,0.95,
 SkyCinemaThriller.uk,UK: SKY CINEMA THRILLER 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,trex,SkyThriller.uk,name,0.95,
 SkyCinemaFamily.uk,UK: SKY CINEMA FAMILY 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,SkyCinemaDrama.uk (0.76)
 UK: SKY CINEMA FAMILY 4K,UK: SKY CINEMA FAMILY 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,SkyCinemaDrama.uk (0.76)
 SkyCinemaSciFiHorror.uk,UK: SKY CINEMA SCI-FI 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,Sky.Cinema.Select.uk (0.76)
+UK: SKY CINEMA SCIFI HORROR 4K,UK: SKY CINEMA SCIFI HORROR 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,skyscifihorror.uk (0.82)
+UK: SKY CINEMA ACTION ◉,UK: SKY CINEMA ACTION ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,provider,skyaction.uk,name,0.95,
+UK: SKY CINEMA SELECT HD ◉,UK: SKY CINEMA SELECT HD ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Sky.Cinema.Select.uk,name,0.95,
 SkyComedy.uk,UK: SKY COMEDY 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,provider,SkyComedy.uk,id,1.0,
 UK: SKY SHOWCASE 4K,UK: SKY SHOWCASE 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 SkyShowcase.uk,UK: SKY SHOWCASE ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 SkyMax.uk,UK: SKY MAX 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,provider,skymax.uk,id,1.0,
 SkyCrime.uk,UK: SKY CRIME 4K ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,provider,SkyCrime.uk,id,1.0,
+UK: SKY CRIME +1 ◉,UK: SKY CRIME +1 ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,HistoryChannel.uk (0.64)
 UK: SKY ONE 4K,UK: SKY ONE 4K,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Sky.One.HD.uk,name,0.95,
 UK: SKY ONE HD,UK: SKY ONE HD,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Sky.One.HD.uk,name,0.95,
 UK: SKY ONE,UK: SKY ONE,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Sky.One.HD.uk,name,0.95,
+UK: TRUE MOVIES ◉,UK: TRUE MOVIES ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,TrueCrime.uk (0.63)
+UK: TRUE MOVIES +1 ◉,UK: TRUE MOVIES +1 ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,True.Crime.+1.uk (0.76)
 TalkingPictures.uk,UK: TALKING PICTURES ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,provider,TalkingPictures.uk,id,1.0,
 Movies4Men.uk,UK: MOVIES4MEN ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
+UK: SONY ACTION ◉,UK: SONY ACTION ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
+UK: 247Box TV HD ◉,UK: 247Box TV HD ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 SonyChannel.uk,UK: SONY CHANNEL ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 #### MUSIC HD/4K ####,#### MUSIC HD/4K ####,UK| MUSIC ᴴᴰ/ᴿᴬᵂ,,,divider,0,
 UK: MTV 4K,UK: MTV 4K,UK| MUSIC ᴴᴰ/ᴿᴬᵂ,provider,mtv.uk,name,0.95,
@@ -3983,29 +4173,44 @@ UK: DISCOVERY HISTORY +1,UK: DISCOVERY HISTORY +1,UK| DISCOVERY+ ᴴᴰ/ᴿᴬ�
 discoveryscience.uk,UK: DISCOVERY SCIENCE,UK| DISCOVERY+ ᴴᴰ/ᴿᴬᵂ,provider,discoveryscience.uk,id,1.0,
 DiscoveryTurbo.uk,UK: DISCOVERY TURBO,UK| DISCOVERY+ ᴴᴰ/ᴿᴬᵂ,provider,DiscoveryTurbo.uk,id,1.0,
 UK: ID,UK: ID,UK| DISCOVERY+ ᴴᴰ/ᴿᴬᵂ,epgshare-uk,ID.uk,name,0.95,
+UK: QUEST RED,UK: QUEST RED,UK| DISCOVERY+ ᴴᴰ/ᴿᴬᵂ,provider,QuestRed.uk,name,0.95,
 TLC.uk,UK: TLC 4K,UK| DISCOVERY+ ᴴᴰ/ᴿᴬᵂ,provider,TLC.uk,id,1.0,
 #### DOCUMENTARY HD/4K ####,#### DOCUMENTARY HD/4K ####,UK| DOCUMENTARY ᴴᴰ/ᴿᴬᵂ,,,divider,0,
+UK: DISCOVERY 4K ◉,UK: DISCOVERY 4K ◉,UK| DOCUMENTARY ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Discovery.HD.uk,name,0.95,
+UK: DISCOVERY,UK: DISCOVERY,UK| DOCUMENTARY ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Discovery.HD.uk,name,0.95,
+UK: DISCOVERY +1 ◉,UK: DISCOVERY +1 ◉,UK| DOCUMENTARY ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Discovery+1.uk,name,0.95,
+UK: DISCOVERY TURBO +1 ◉,UK: DISCOVERY TURBO +1 ◉,UK| DOCUMENTARY ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Disc.Turbo+1.uk,name,0.95,alias
+UK: INVESTIGATION DISCOVERY +1 ◉,UK: INVESTIGATION DISCOVERY +1 ◉,UK| DOCUMENTARY ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 InvestigationDiscovery.uk,UK: INVESTIGATION DISCOVERY ◉,UK| DOCUMENTARY ᴴᴰ/ᴿᴬᵂ,provider,InvestigationDiscovery.uk,id,1.0,
 crimeandinvestigationnetworkplus1.uk,UK: CRIME INVESTIGATION +1 ◉,UK| DOCUMENTARY ᴴᴰ/ᴿᴬᵂ,provider,crimeandinvestigationnetworkplus1.uk,id,1.0,
+UK: : NATIONAL GEOGRAPHIC +1 ◉,UK: : NATIONAL GEOGRAPHIC +1 ◉,UK| DOCUMENTARY ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 NatGeo.uk,UK:: NATIONAL GEOGRAPHIC 4K ◉,UK| DOCUMENTARY ᴴᴰ/ᴿᴬᵂ,provider,NatGeo.uk,id,1.0,
 NatGeoWild.uk,UK: : NATIONAL GEOGRAPHIC WILD 4K ◉,UK| DOCUMENTARY ᴴᴰ/ᴿᴬᵂ,provider,NatGeoWild.uk,id,1.0,
+UK: HISTORY 4K ◉,UK: HISTORY 4K ◉,UK| DOCUMENTARY ᴴᴰ/ᴿᴬᵂ,provider,DiscoveryHistory.uk,name,0.95,
+UK: HISTORY 2 4K ◉,UK: HISTORY 2 4K ◉,UK| DOCUMENTARY ᴴᴰ/ᴿᴬᵂ,trex,History2.uk,name,0.95,
+UK: LOVE NATURE 4K ◉,UK: LOVE NATURE 4K ◉,UK| DOCUMENTARY ᴴᴰ/ᴿᴬᵂ,trex,Love Nature 4K,name,0.95,
 UK: DISCOVERY PLUS 4K,UK: DISCOVERY PLUS 4K,UK| DISCOVERY+ ᴴᴰ/ᴿᴬᵂ,provider,DiscoveryChannel.uk,name,0.95,
 #### KIDS HD/4K ####,#### KIDS HD/4K ####,UK| KIDS ᴴᴰ/ᴿᴬᵂ,,,divider,0,
 DisneyChannel.uk,UK: DISNEY CHANNEL 4K,UK| KIDS ᴴᴰ/ᴿᴬᵂ,epgshare-us,Disney.Channel.HD.us2,twin,0.95,same as UK| DISNEY CHANNEL FHD in the other service
 DisneyJunior.uk,UK: DISNEY JUNIOR 4K,UK| KIDS ᴴᴰ/ᴿᴬᵂ,provider,DisneyJunior.us,twin,0.95,same as TV: DISNEY JUNIOR ᴿᴬᵂ
 DisneyXD.uk,UK: DISNEY XD 4K,UK| KIDS ᴴᴰ/ᴿᴬᵂ,provider,DisneyXD.us,twin,0.95,same as AT&T: DISNEY XD ᴿᴬᵂ
 Nickelodeon.uk,UK: NICKELODEON 4K,UK| KIDS ᴴᴰ/ᴿᴬᵂ,provider,Nickelodeon.uk,id,1.0,
+UK: NICKELODEON +1,UK: NICKELODEON +1,UK| KIDS ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Nickelodeon+1.uk,name,0.95,
 UK: DISNEY JR,UK: DISNEY JR,UK| KIDS ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Disney.Jr.HD.uk,name,0.95,
 UK: NICK TOONS,UK: NICK TOONS,UK| KIDS ᴴᴰ/ᴿᴬᵂ,provider,nicktoons.uk,name,0.95,
 NickJunior.uk,UK: NICK JUNIOR,UK| KIDS ᴴᴰ/ᴿᴬᵂ,provider,NickJunior.uk,id,1.0,
+UK: NICK JUNIOR +1,UK: NICK JUNIOR +1,UK| KIDS ᴴᴰ/ᴿᴬᵂ,,,none,0.0,Nick.Jr+1.uk (0.85)
 UK: NICK JUNIOR TOO,UK: NICK JUNIOR TOO,UK| KIDS ᴴᴰ/ᴿᴬᵂ,trex,NickJrToo.uk,name,0.95,
 CartoonNetwork.uk,UK: CARTOON NETWORK 4K,UK| KIDS ᴴᴰ/ᴿᴬᵂ,provider,CartoonNetwork.uk,id,1.0,
 CBeebies.uk,UK: SKY KIDS 4K,UK| KIDS ᴴᴰ/ᴿᴬᵂ,provider,CBeebies.uk,id,1.0,
 BabyTV.uk,UK: BABY TV ᴿᴬᵂ,UK| KIDS ᴴᴰ/ᴿᴬᵂ,provider,BabyTV.uk,id,1.0,
 UK: BABY TV 4K,UK: BABY TV 4K,UK| KIDS ᴴᴰ/ᴿᴬᵂ,provider,BabyTV.uk,name,0.95,
 Cartoonito.uk,UK: CARTOONITO,UK| KIDS ᴴᴰ/ᴿᴬᵂ,provider,Cartoonito.uk,id,1.0,
+UK: POP +1,UK: POP +1,UK| KIDS ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 POPMax.uk,UK: POP MAX,UK| KIDS ᴴᴰ/ᴿᴬᵂ,,,none,0.0,Pop.uk (0.67)
+UK: POP MAX+1,UK: POP MAX+1,UK| KIDS ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 Tinypop.uk,UK: TINY POP,UK| KIDS ᴴᴰ/ᴿᴬᵂ,provider,Tinypop.uk,id,1.0,
+UK: TINY POP +1,UK: TINY POP +1,UK| KIDS ᴴᴰ/ᴿᴬᵂ,provider,Tinypop.uk,name,0.95,
 UK: MADAGASCAR 4K,UK: MADAGASCAR 4K,UK| KIDS ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 UK: CHU CHU TV 1 4K,UK: CHU CHU TV 1 4K,UK| KIDS ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 UK: CHU CHU TV 2 4K,UK: CHU CHU TV 2 4K,UK| KIDS ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
@@ -4019,7 +4224,11 @@ UK: CHU CHU TV 9 4K,UK: CHU CHU TV 9 4K,UK| KIDS ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 UK: CHU CHU TV 10 4K,UK: CHU CHU TV 10 4K,UK| KIDS ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 ## NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ##,## NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ##,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 SkyAction.uk,NOW: SKY ACTION ᴿᴬᵂ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,provider,SkyAction.uk,id,1.0,
+NOW: SKY ACTION ᴿᴬᵂ,NOW: SKY ACTION ᴿᴬᵂ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,provider,SkyAction.uk,name,0.95,
+NOW: SKY ACTION ᴴᴰ,NOW: SKY ACTION ᴴᴰ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,provider,SkyAction.uk,name,0.95,
 skyarts.uk,NOW: SKY ARTS 1 ᴿᴬᵂ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,provider,SkyArts.uk,id,1.0,
+NOW: SKY ARTS 1 ᴿᴬᵂ,NOW: SKY ARTS 1 ᴿᴬᵂ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,provider,skyarts.uk,name,0.95,
+NOW: SKY ARTS 1 ᴴᴰ,NOW: SKY ARTS 1 ᴴᴰ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,provider,skyarts.uk,name,0.95,
 skyatlantic.uk,NOW: SKY ATLANTIC ᴿᴬᵂ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,provider,SkyAtlantic.uk,id,1.0,
 NOW: SKY BOURNE ᴿᴬᵂ,NOW: SKY BOURNE ᴿᴬᵂ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,,,none,0.0,Sky.One.HD.uk (0.80)
 NOW: SKY BOURNE ᴴᴰ,NOW: SKY BOURNE ᴴᴰ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,,,none,0.0,Sky.One.HD.uk (0.80)
@@ -4051,6 +4260,8 @@ comedycentral.uk,NOW: COMEDY CENTRAL ᴿᴬᵂ,UK| NOW TV ENTERTAINMENT ᴴᴰ/�
 gold.uk,NOW: GOLD ᴿᴬᵂ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,provider,gold.uk,id,1.0,
 mtv.uk,NOW: MTV ᴿᴬᵂ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,provider,mtv.uk,id,1.0,
 nickjunior.uk,NOW: NICK JR ᴿᴬᵂ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,provider,NickJunior.uk,id,1.0,
+NOW: NICK JR ᴿᴬᵂ,NOW: NICK JR ᴿᴬᵂ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Nick.Jr..HD.uk,name,0.95,
+NOW: NICK JR ᴴᴰ,NOW: NICK JR ᴴᴰ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Nick.Jr..HD.uk,name,0.95,
 nickelodeon.uk,NOW: NICKELODEON ᴿᴬᵂ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,provider,Nickelodeon.uk,id,1.0,
 nicktoons.uk,NOW: NICKTOONS ᴿᴬᵂ,UK| NOW TV ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ,provider,nicktoons.uk,id,1.0,
 ## NOW TV SPORT ᴴᴰ/ᴿᴬᵂ ##,## NOW TV SPORT ᴴᴰ/ᴿᴬᵂ ##,UK| NOW TV SPORT ᴴᴰ/ᴿᴬᵂ,,,none,0.0,NOWA TV (0.62)
@@ -4101,11 +4312,16 @@ VIP: TNT SPORT 9 SD ᴿᴬᵂ,VIP: TNT SPORT 9 SD ᴿᴬᵂ,UK| TNT SPORT SD ⱽ
 VIP: TNT SPORT 10  SD ᴿᴬᵂ,VIP: TNT SPORT 10  SD ᴿᴬᵂ,UK| TNT SPORT SD ⱽᴵᴾ,epgshare-uk,TNT.Sports.10.HD.uk,fuzzy,0.95,
 ####### TNT SPORT ᴿᴬᵂ ⁵⁰ FPS #######,####### TNT SPORT ᴿᴬᵂ ⁵⁰ FPS #######,UK| TNT SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,,,divider,0,
 VIP: TNT SPORTS ULTIMATE ⁴ᵏ & ³⁸⁴⁰ᴾ,VIP: TNT SPORTS ULTIMATE ⁴ᵏ & ³⁸⁴⁰ᴾ,UK| TNT SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,epgshare-uk,TNT.Sports.Ultimate.HD.uk,fuzzy,0.92,
+VIP: TNT SPORTS 1 ᴿᴬᵂ ⁵⁰ FPS,VIP: TNT SPORTS 1 ᴿᴬᵂ ⁵⁰ FPS,UK| TNT SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,,,none,0.0,
+VIP: TNT SPORTS 2 ᴿᴬᵂ ⁵⁰ FPS,VIP: TNT SPORTS 2 ᴿᴬᵂ ⁵⁰ FPS,UK| TNT SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,,,none,0.0,
+VIP: TNT SPORTS 3 ᴿᴬᵂ ⁵⁰ FPS,VIP: TNT SPORTS 3 ᴿᴬᵂ ⁵⁰ FPS,UK| TNT SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,,,none,0.0,
+VIP: TNT SPORTS 4 ᴿᴬᵂ ⁵⁰ FPS,VIP: TNT SPORTS 4 ᴿᴬᵂ ⁵⁰ FPS,UK| TNT SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,,,none,0.0,
 ####### TNT SPORT ᴿᴬᵂ #######,####### TNT SPORT ᴿᴬᵂ #######,UK| TNT SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,,,divider,0,
 ####### TNT SPORT ᴿᴬᵂ ʰᵉᵛᶜ #######,####### TNT SPORT ᴿᴬᵂ ʰᵉᵛᶜ #######,UK| TNT SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,,,divider,0,
 ####### TNT SPORT ᴿᴬᵂ ᴿᴬᵂ #######,####### TNT SPORT ᴿᴬᵂ ᴿᴬᵂ #######,UK| TNT SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,,,divider,0,
 ####### SKY SPORTS ᴴᴰ #######,####### SKY SPORTS ᴴᴰ #######,UK| SPORT ᴴᴰ ⱽᴵᴾ,,,divider,0,
 SkySportsNews.uk,VIP: SKY SPORTS NEWS ᴴᴰ,UK| SPORT ᴴᴰ ⱽᴵᴾ,provider,SkySportsNews.uk,id,1.0,
+VIP: SKY SPORTS NEWS ᴴᴰ,VIP: SKY SPORTS NEWS ᴴᴰ,UK| SPORT ᴴᴰ ⱽᴵᴾ,provider,SkySportsNews.uk,name,0.95,
 SkySportsBoxOffice.uk,VIP: SKY SPORTS BOX OFFICE ᴴᴰ,UK| SPORT ᴴᴰ ⱽᴵᴾ,provider,SkySportsBoxOffice.uk,id,1.0,
 SkySportsMainEvent.uk,VIP: SKY SPORTS MAIN EVENT ᴴᴰ,UK| SPORT ᴴᴰ ⱽᴵᴾ,provider,SkySportsMainEvent.uk,id,1.0,
 SkySportsPremiereLeague.uk,VIP: SKY SPORTS PREMIER LEAGUE ᴴᴰ,UK| SPORT ᴴᴰ ⱽᴵᴾ,provider,skysportspremiereleague.uk,id,1.0,
@@ -4126,46 +4342,87 @@ VIP: LFC TV ᴴᴰ,VIP: LFC TV ᴴᴰ,UK| SPORT ᴴᴰ ⱽᴵᴾ,epgshare-uk,LFC
 RacingUK.uk,VIP: RACING TV ᴴᴰ,UK| SPORT ᴴᴰ ⱽᴵᴾ,epgshare-uk,Racing.TV.HD.uk,name,0.95,
 VIP: MUTV ᴴᴰ,VIP: MUTV ᴴᴰ,UK| SPORT ᴴᴰ ⱽᴵᴾ,provider,MUTV.uk,name,0.95,
 ####### SKY SPORTS ᴴᴰ ʰᵉᵛᶜ #######,####### SKY SPORTS ᴴᴰ ʰᵉᵛᶜ #######,UK| SPORT ᴴᴰ ⱽᴵᴾ,,,divider,0,
+VIP: SKY SPORTS NEWS ᴴᴰ ʰᵉᵛᶜ,VIP: SKY SPORTS NEWS ᴴᴰ ʰᵉᵛᶜ,UK| SPORT ᴴᴰ ⱽᴵᴾ,provider,SkySportsNews.uk,name,0.95,
 VIP: SKY SPORTS + ᴴᴰ ʰᵉᵛᶜ,VIP: SKY SPORTS + ᴴᴰ ʰᵉᵛᶜ,UK| SPORT ᴴᴰ ⱽᴵᴾ,provider,skysportsplus.uk,name,0.95,
 ####### SKY SPORTS SD #######,####### SKY SPORTS SD #######,UK| SPORT SD ⱽᴵᴾ,,,divider,0,
+VIP: SKY SPORTS NEWS SD,VIP: SKY SPORTS NEWS SD,UK| SPORT SD ⱽᴵᴾ,provider,SkySportsNews.uk,name,0.95,
 VIP: SKY SPORTS + SD,VIP: SKY SPORTS + SD,UK| SPORT SD ⱽᴵᴾ,provider,skysportsplus.uk,name,0.95,
 VIP: LFC TV SD,VIP: LFC TV SD,UK| SPORT SD ⱽᴵᴾ,epgshare-uk,LFCTV.HD.uk,name,0.95,
 VIP: LALIGA TV SD,VIP: LALIGA TV SD,UK| SPORT SD ⱽᴵᴾ,,,none,0.0,
 ####### SKY SPORTS SD ʰᵉᵛᶜ #######,####### SKY SPORTS SD ʰᵉᵛᶜ #######,UK| SPORT SD ⱽᴵᴾ,,,divider,0,
+VIP: SKY SPORTS NEWS SD ʰᵉᵛᶜ,VIP: SKY SPORTS NEWS SD ʰᵉᵛᶜ,UK| SPORT SD ⱽᴵᴾ,provider,SkySportsNews.uk,name,0.95,
+VIP: SKY SPORTS PREMIER LEAGUE ⁽ᴮᴷ²⁾ SD ʰᵉᵛᶜ,VIP: SKY SPORTS PREMIER LEAGUE ⁽ᴮᴷ²⁾ SD ʰᵉᵛᶜ,UK| SPORT SD ⱽᴵᴾ,,,none,0.0,
 VIP: SKY SPORTS + SD ʰᵉᵛᶜ,VIP: SKY SPORTS + SD ʰᵉᵛᶜ,UK| SPORT SD ⱽᴵᴾ,provider,skysportsplus.uk,name,0.95,
 ####### SKY SPORTS ⁴ᵏ & ³⁸⁴⁰ᴾ #######,####### SKY SPORTS ⁴ᵏ & ³⁸⁴⁰ᴾ #######,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,,,divider,0,
+VIP: SKY SPORTS MAIN EVENT ⁴ᵏ & ³⁸⁴⁰ᴾ,VIP: SKY SPORTS MAIN EVENT ⁴ᵏ & ³⁸⁴⁰ᴾ,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,provider,SkySportsMainEvent.uk,fuzzy,0.92,
+VIP: SKY SPORTS F1 ⁴ᵏ & ³⁸⁴⁰ᴾ,VIP: SKY SPORTS F1 ⁴ᵏ & ³⁸⁴⁰ᴾ,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,provider,SkySportsF1.uk,fuzzy,0.88,
 VIP: SKY SPORTS 1 ⁴ᵏ & ³⁸⁴⁰ᴾ,VIP: SKY SPORTS 1 ⁴ᵏ & ³⁸⁴⁰ᴾ,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,,,none,0.0,Sky.Sports.Ultra.HD.1.uk (0.87)
 VIP: SKY SPORTS 2 ⁴ᵏ & ³⁸⁴⁰ᴾ,VIP: SKY SPORTS 2 ⁴ᵏ & ³⁸⁴⁰ᴾ,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,,,none,0.0,
 ####### SKY SPORTS ᴿᴬᵂ #######,####### SKY SPORTS ᴿᴬᵂ #######,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,,,divider,0,
+VIP: SKY SPORTS NEWS ᴿᴬᵂ,VIP: SKY SPORTS NEWS ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,provider,SkySportsNews.uk,name,0.95,
 VIP: SKY SPORTS + ᴿᴬᵂ,VIP: SKY SPORTS + ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,provider,skysportsplus.uk,name,0.95,
 VIP: PREMIER SPORT 1 ᴿᴬᵂ,VIP: PREMIER SPORT 1 ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,provider,PremierSports1.uk,name,0.95,
 VIP: LALIGA TV ᴿᴬᵂ,VIP: LALIGA TV ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,,,none,0.0,
 VIP: LFC TV ᴿᴬᵂ,VIP: LFC TV ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,epgshare-uk,LFCTV.HD.uk,name,0.95,
 MUTV.uk,VIP: MUTV ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,provider,MUTV.uk,id,1.0,
 ####### SKY SPORTS ᴿᴬᵂ ʰᵉᵛᶜ #######,####### SKY SPORTS ᴿᴬᵂ ʰᵉᵛᶜ #######,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,,,divider,0,
+VIP: SKY SPORTS NEWS ᴿᴬᵂ ʰᵉᵛᶜ,VIP: SKY SPORTS NEWS ᴿᴬᵂ ʰᵉᵛᶜ,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,provider,SkySportsNews.uk,name,0.95,
 VIP: SKY SPORTS + ᴿᴬᵂ ʰᵉᵛᶜ,VIP: SKY SPORTS + ᴿᴬᵂ ʰᵉᵛᶜ,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,provider,skysportsplus.uk,name,0.95,
 ####### SKY SPORTS ᴿᴬᵂ ᴿᴬᵂ #######,####### SKY SPORTS ᴿᴬᵂ ᴿᴬᵂ #######,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,,,divider,0,
+VIP: SKY SPORTS NEWS ᴿᴬᵂ ᴿᴬᵂ,VIP: SKY SPORTS NEWS ᴿᴬᵂ ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,provider,SkySportsNews.uk,name,0.95,
 VIP: SKY SPORTS + ᴿᴬᵂ ᴿᴬᵂ,VIP: SKY SPORTS + ᴿᴬᵂ ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ,provider,skysportsplus.uk,name,0.95,
 ##### SPORT ᴴᴰ #####,##### SPORT ᴴᴰ #####,UK| SPORT ᴴᴰ,,,divider,0,
 beINSports1En.qa,UK: BEIN SP⚽RTS 1 ENGLISH ᴴᴰ ◉,UK| SPORT ᴴᴰ,provider,beINSports1En.qa,id,1.0,
+UK: BEIN SP⚽RTS 2 ENGLISH ᴴᴰ ◉,UK: BEIN SP⚽RTS 2 ENGLISH ᴴᴰ ◉,UK| SPORT ᴴᴰ,provider,beINSports2En.qa,name,0.95,
+UK: TNT SPORTS 1 ᴴᴰ ◉,UK: TNT SPORTS 1 ᴴᴰ ◉,UK| SPORT ᴴᴰ,provider,tntsports1.uk,name,0.95,
+UK: TNT SPORTS 2 ᴴᴰ ◉,UK: TNT SPORTS 2 ᴴᴰ ◉,UK| SPORT ᴴᴰ,provider,tntsports2.uk,name,0.95,
+UK: TNT SPORTS 3 ᴴᴰ ◉,UK: TNT SPORTS 3 ᴴᴰ ◉,UK| SPORT ᴴᴰ,provider,tntsports3.uk,name,0.95,
 UK: TNT SPORTS 6 ᴴᴰ,UK: TNT SPORTS 6 ᴴᴰ,UK| SPORT ᴴᴰ,epgshare-uk,TNT.Sports.6.HD.uk,name,0.95,
+UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉,UK: SKY SPORTS MAIN EVENTS ᴴᴰ ◉,UK| SPORT ᴴᴰ,provider,SkySportsMainEvent.uk,fuzzy,0.97,
+UK: SKY SPORTS NEWS ᴴᴰ ◉,UK: SKY SPORTS NEWS ᴴᴰ ◉,UK| SPORT ᴴᴰ,provider,SkySportsNews.uk,name,0.95,
 SkySportsArena.uk,UK: SKY SPORTS + ᴴᴰ ◉,UK| SPORT ᴴᴰ,provider,skysportsplus.uk,name,0.95,
+UK: SKY SPORTS PL ᴴᴰ ◉,UK: SKY SPORTS PL ᴴᴰ ◉,UK| SPORT ᴴᴰ,provider,skysportsplus.uk,fuzzy,0.92,
+UK: SKY SPORTS DARTS  ᴴᴰ ◉,UK: SKY SPORTS DARTS  ᴴᴰ ◉,UK| SPORT ᴴᴰ,,,none,0.0,SkySportsTennis.uk (0.76)
+UK: SKY SPORTS TENNIS ᴴᴰ ◉,UK: SKY SPORTS TENNIS ᴴᴰ ◉,UK| SPORT ᴴᴰ,provider,SkySportsTennis.uk,name,0.95,
 DAZN1.uk,UK: DAZN 1 ᴴᴰ ◉,UK| SPORT ᴴᴰ,,,none,0.0,
+UK: MANCHESTER UNITED ᴴᴰ ◉,UK: MANCHESTER UNITED ᴴᴰ ◉,UK| SPORT ᴴᴰ,,,none,0.0,
+UK: CHELSEA TV ᴴᴰ ◉,UK: CHELSEA TV ᴴᴰ ◉,UK| SPORT ᴴᴰ,,,none,0.0,
+UK: LFC TV ᴴᴰ ◉,UK: LFC TV ᴴᴰ ◉,UK| SPORT ᴴᴰ,epgshare-uk,LFCTV.HD.uk,name,0.95,
 ViaplaySports1.uk,UK: VIAPLAY SPORTS 1 ᴴᴰ ◉,UK| SPORT ᴴᴰ,,,none,0.0,
 ViaplaySports2.uk,UK: VIAPLAY SPORT 2 ᴴᴰ ◉,UK| SPORT ᴴᴰ,,,none,0.0,
 ViaplayXtra.uk,UK: VIAPLAY XTRA ᴴᴰ ◉,UK| SPORT ᴴᴰ,,,none,0.0,
+UK: RACING ᴴᴰ ◉,UK: RACING ᴴᴰ ◉,UK| SPORT ᴴᴰ,,,none,0.0,Racing.TV.HD.uk (0.86)
+UK: UFC ᴴᴰ ◉,UK: UFC ᴴᴰ ◉,UK| SPORT ᴴᴰ,pluto,677d9adfa9a51b0008497fa0,name,0.95,
+UK: BEIN SPORTS AU 1 ᴴᴰ ◉,UK: BEIN SPORTS AU 1 ᴴᴰ ◉,UK| SPORT ᴴᴰ,,,none,0.0,
+Uk: BEIN SPORTS AU 2 ᴴᴰ ◉,Uk: BEIN SPORTS AU 2 ᴴᴰ ◉,UK| SPORT ᴴᴰ,,,none,0.0,
+UK: BEIN SPORTS AU 3 ᴴᴰ ◉,UK: BEIN SPORTS AU 3 ᴴᴰ ◉,UK| SPORT ᴴᴰ,,,none,0.0,
 UK: PREMIER SPORTS RUGBY  ᴴᴰ,UK: PREMIER SPORTS RUGBY  ᴴᴰ,UK| SPORT ᴴᴰ,,,none,0.0,
 ##### SPORT SD #####,##### SPORT SD #####,UK| SPORT SD,,,divider,0,
+UK: BEIN SP⚽RTS 2 ENGLISH SD,UK: BEIN SP⚽RTS 2 ENGLISH SD,UK| SPORT SD,provider,beINSports2En.qa,name,0.95,
+UK: TNT SPORTS 2 SD,UK: TNT SPORTS 2 SD,UK| SPORT SD,provider,tntsports2.uk,name,0.95,
+UK: TNT SPORTS 1 SD,UK: TNT SPORTS 1 SD,UK| SPORT SD,provider,tntsports1.uk,name,0.95,
+UK: TNT SPORTS 3 SD,UK: TNT SPORTS 3 SD,UK| SPORT SD,provider,tntsports3.uk,name,0.95,
+UK: TNT SPORTS 4 SD,UK: TNT SPORTS 4 SD,UK| SPORT SD,provider,tntsports4.uk,name,0.95,
+UK: SKY SPORTS NEWS SD,UK: SKY SPORTS NEWS SD,UK| SPORT SD,provider,SkySportsNews.uk,name,0.95,
+UK: SKY SPORTS DARTS SD,UK: SKY SPORTS DARTS SD,UK| SPORT SD,,,none,0.0,SkySportsTennis.uk (0.76)
 UK: SKY SPORTS TENNIS SD,UK: SKY SPORTS TENNIS SD,UK| SPORT SD,provider,SkySportsTennis.uk,name,0.95,
 UK: RMTV SD,UK: RMTV SD,UK| SPORT SD,,,none,0.0,
 UK: PREMIER SPORTS RUGBY SD,UK: PREMIER SPORTS RUGBY SD,UK| SPORT SD,,,none,0.0,
 ##### SPORTS ᴿᴬᵂ #####,##### SPORTS ᴿᴬᵂ #####,UK| SPORT ᴿᴬᵂ,,,divider,0,
+UK: BEIN SP⚽RTS 2 ENGLISH ᴿᴬᵂ,UK: BEIN SP⚽RTS 2 ENGLISH ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,provider,beINSports2En.qa,name,0.95,
 UK: SKY SPORTS MAIN EVENTS ᵁᴴᴰ ³⁸⁴⁰ᴾ,UK: SKY SPORTS MAIN EVENTS ᵁᴴᴰ ³⁸⁴⁰ᴾ,UK| SPORT ᴿᴬᵂ,provider,SkySportsMainEvent.uk,fuzzy,0.97,
 UK: SKY SPORTS DARTS  ᵁᴴᴰ ³⁸⁴⁰ᴾ,UK: SKY SPORTS DARTS  ᵁᴴᴰ ³⁸⁴⁰ᴾ,UK| SPORT ᴿᴬᵂ,,,none,0.0,SkySportsTennis.uk (0.76)
 UK: SKY SPORTS 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ,UK: SKY SPORTS 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ,UK| SPORT ᴿᴬᵂ,trex,Sky.Sports.Ultra.HD.1.uk,name,0.95,
 UK: SKY SPORTS 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ,UK: SKY SPORTS 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ,UK| SPORT ᴿᴬᵂ,provider,SkySport2.nz,twin,0.95,same as UK-NOWTV| SKY SPORTS 2 (UHD/4K) in the other service
+UK: TNT SPORTS 1 ᴿᴬᵂ,UK: TNT SPORTS 1 ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,provider,tntsports1.uk,name,0.95,
+UK: SKY SPORTS F1  50FPS ᴿᴬᵂ,UK: SKY SPORTS F1  50FPS ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,provider,skysportsf1.uk,name,0.95,
 UK: TNT SPORT ULTIMATE ᵁᴴᴰ ³⁸⁴⁰ᴾ,UK: TNT SPORT ULTIMATE ᵁᴴᴰ ³⁸⁴⁰ᴾ,UK| SPORT ᴿᴬᵂ,epgshare-uk,TNT.Sports.Ultimate.HD.uk,fuzzy,0.97,
+UK: TNT SPORTS 2 ᴿᴬᵂ,UK: TNT SPORTS 2 ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,provider,tntsports2.uk,name,0.95,
+UK: TNT SPORTS 3 ᴿᴬᵂ,UK: TNT SPORTS 3 ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,provider,tntsports3.uk,name,0.95,
+UK: TNT SPORTS 4 ᴿᴬᵂ,UK: TNT SPORTS 4 ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,provider,tntsports4.uk,name,0.95,
+UK: SKY SPORTS NEWS ᴿᴬᵂ,UK: SKY SPORTS NEWS ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,provider,SkySportsNews.uk,name,0.95,
 UK: SKY SPORTS PL ᴿᴬᵂ,UK: SKY SPORTS PL ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,provider,skysportsplus.uk,fuzzy,0.92,
+UK: SKY SPORTS DARTS ᴿᴬᵂ,UK: SKY SPORTS DARTS ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,,,none,0.0,SkySportsTennis.uk (0.76)
 UK: SKY SPORTS TENNIS ᴿᴬᵂ,UK: SKY SPORTS TENNIS ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,provider,SkySportsTennis.uk,name,0.95,
 UK: BFBS SPORT 1 ᴿᴬᵂ,UK: BFBS SPORT 1 ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,,,none,0.0,
 UK: BFBS SPORT 2 ᴿᴬᵂ,UK: BFBS SPORT 2 ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,,,none,0.0,
@@ -4173,6 +4430,9 @@ UK: BFBS SPORT 3 ᴿᴬᵂ,UK: BFBS SPORT 3 ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,,,none
 UK: BFBS SPORT 4 ᴿᴬᵂ,UK: BFBS SPORT 4 ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,,,none,0.0,
 UK: BFBS SPORT 5 ᴿᴬᵂ,UK: BFBS SPORT 5 ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,,,none,0.0,
 UK: BFBS SPORT 6 ᴿᴬᵂ,UK: BFBS SPORT 6 ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,,,none,0.0,
+UK: VIAPLAY SPORT 1 ᴿᴬᵂ,UK: VIAPLAY SPORT 1 ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,,,none,0.0,
+UK: VIAPLAY SPORTS 2 ᴿᴬᵂ,UK: VIAPLAY SPORTS 2 ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,,,none,0.0,
+UK: RACING ᴿᴬᵂ,UK: RACING ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,,,none,0.0,Racing.TV.HD.uk (0.86)
 UK: LFC TV ᴿᴬᵂ,UK: LFC TV ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,epgshare-uk,LFCTV.HD.uk,name,0.95,
 UK: EDGE SPORT ᴿᴬᵂ,UK: EDGE SPORT ᴿᴬᵂ,UK| SPORT ᴿᴬᵂ,,,none,0.0,
 talksport.uk,UK: TALK SPORT ᴿᴬᵂ,UK| SPORT ᴴᴰ ⱽᴵᴾ,provider,talksport.uk,id,1.0,
@@ -4184,22 +4444,44 @@ HighStreet2.uk,UK: HIGH STREET TV 2 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,Hi
 HighStreet3.uk,UK: HIGH STREET TV 3 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,HighStreet3.uk,id,1.0,
 HighStreet4.uk,UK: HIGH STREET TV 4 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,High.Street.TV.4.uk,name,0.95,
 HighStreet5.uk,UK: HIGH STREET TV 5 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
+UK: W! - WATCH 4K ◉,UK: W! - WATCH 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,trex,uk.W,name,0.95,
 SkyReplay.uk,UK: SKY REPLAY ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,skygreats.uk (0.67)
 LoveWorld.us,UK: LOVE WORLD 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,LoveWorld.us,id,1.0,
 GreatMovies.uk,UK: GREAT MOVIES ACTION ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,provider,GreatMovies.uk,id,1.0,
+UK: GREAT MOVIES ACTION +1 ◉,UK: GREAT MOVIES ACTION +1 ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,,,none,0.0,GREAT!.movies+1.uk (0.84)
+UK: GREAT MOVIES ◉,UK: GREAT MOVIES ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,provider,GreatMovies.uk,name,0.95,
+UK: GREAT MOVIES +1 ◉,UK: GREAT MOVIES +1 ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,epgshare-uk,GREAT!.movies+1.uk,name,0.95,
+UK: GREAT CLASSIC ◉,UK: GREAT CLASSIC ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,GreatAction.uk (0.61)
+UK: GREAT TV ◉,UK: GREAT TV ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,GREAT!.tv.uk,name,0.95,
+UK: GREAT TV CHANNEL +1 ◉,UK: GREAT TV CHANNEL +1 ◉,UK| SKY CINEMA ᴴᴰ/ᴿᴬᵂ,epgshare-uk,GREAT!.tv+1.uk,fuzzy,0.91,
+UK: FANDUEL OHIO,UK: FANDUEL OHIO,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgtalk-us,I660.101522.gracenote.com,name,0.95,alias
 UK: SON LIFE,UK: SON LIFE,UK| MUSIC ᴴᴰ/ᴿᴬᵂ,epgshare-uk,SonLife.uk,name,0.95,
+UK: HOBBY MAKER ◉,UK: HOBBY MAKER ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
+UK: CHANNEL 4 +1 ◉,UK: CHANNEL 4 +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,Channel.4+1.uk,name,0.95,
+UK: GOD CHANNEL ◉,UK: GOD CHANNEL ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,GOD.Channel.uk,name,0.95,
+UK: WATCH +1 ◉,UK: WATCH +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 Legend.uk,UK: LEGEND ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,provider,Legend.uk,id,1.0,
+UK: STV NORTH ◉,UK: STV NORTH ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,STV.North.uk,name,0.95,
+UK: ATN ◉,UK: ATN ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,epgshare-uk,ATN.uk,name,0.95,
+UK: RTE ONE +1 ◉,UK: RTE ONE +1 ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 CreateCraft.uk,UK: CREATE AND CRAFT 4K ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,6a1610bebdf296985fd95603-67884bd6d37f2fd48d6220db (0.61)
+UK: CBS REALITY ◉,UK: CBS REALITY ◉,UK| GENERAL ᴴᴰ/ᴿᴬᵂ,,,none,0.0,
 ##### IRELAND  #####,##### IRELAND  #####,IE| IRELAND HD/4K,,,divider,0,
 RTEOne.ie,IRL: RTE ONE 4K ◉,IE| IRELAND HD/4K,provider,RTEOne.ie,id,1.0,
 RTETwo.ie,IRL: RTE TWO 4K,IE| IRELAND HD/4K,provider,RTETwo.ie,id,1.0,
 VirginMediaOne.ie,IRL: VIRGIN MEDIA ONE ◉,IE| IRELAND HD/4K,provider,VirginMediaOne.ie,id,1.0,
 VirginMediaTwo.ie,IRL: VIRGIN MEDIA TWO ◉,IE| IRELAND HD/4K,provider,VirginMediaTwo.ie,id,1.0,
 VirginMediaThree.ie,IRL: VIRGIN MEDIA THREE ◉,IE| IRELAND HD/4K,provider,VirginMediaThree.ie,id,1.0,
+IRL: VIRGIN MEDIA EXTRA 1 4K ◉,IRL: VIRGIN MEDIA EXTRA 1 4K ◉,IE| IRELAND HD/4K,provider,VirginMediaOne.ie,name,0.95,
 IRL: VIRGIN MEDIA FOUR 4K ◉,IRL: VIRGIN MEDIA FOUR 4K ◉,IE| IRELAND HD/4K,epgshare-ie,Virgin.Media.Four.HD.ie,name,0.95,
+IRL: BBC ONE NORTHERN 4K ◉,IRL: BBC ONE NORTHERN 4K ◉,IE| IRELAND HD/4K,provider,BBCOneNorthernIreland.uk,name,0.95,
+IRL: PREMIER SPORTS 1 4K ◉,IRL: PREMIER SPORTS 1 4K ◉,IE| IRELAND HD/4K,provider,PremierSports1.uk,name,0.95,
+IRL: PREMIER SPORTS 2 4K ◉,IRL: PREMIER SPORTS 2 4K ◉,IE| IRELAND HD/4K,provider,PremierSports2.uk,name,0.95,
 RTENewsNow.ie,IRL: RTE NEWS ◉,IE| IRELAND HD/4K,provider,RTENewsNow.ie,id,1.0,
 TG4.ie,IRL: TG 4 HD ◉,IE| IRELAND HD/4K,provider,TG4.ie,id,1.0,
 RTEJr.ie,IRL: RTE JUNIOR ◉,IE| IRELAND HD/4K,provider,RTEJr.ie,id,1.0,
+IRL: UTV 4K ◉,IRL: UTV 4K ◉,IE| IRELAND HD/4K,provider,UTV.uk,twin,1.0,same as UK: UTV 4K ◉
+IRL: UTV +1 ◉,IRL: UTV +1 ◉,IE| IRELAND HD/4K,,,none,0.0,
 ##### 4K ᵁᴴᴰ ³⁸⁴⁰ᴾ #####,##### 4K ᵁᴴᴰ ³⁸⁴⁰ᴾ #####,4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ,,,divider,0,
 VSportUltraHD.no,4K: V SPORT ᵁᴴᴰ ³⁸⁴⁰ᴾ,4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ,provider,VSportUltraHD.no,id,1.0,
 4K: V SPORT+ ᵁᴴᴰ ³⁸⁴⁰ᴾ,4K: V SPORT+ ᵁᴴᴰ ³⁸⁴⁰ᴾ,4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ,provider,vsportplus.fi,name,0.95,

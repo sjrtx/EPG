@@ -131,7 +131,7 @@
     }
   ],
   "include_groups": [
-    "^US\\| (ABC|CBS|CW|FOX|NBC|ENTERTAINMENT|MOVIES|NEWS|SPORT|KIDS|SPECTRUM NETWORK|AT&T|TV|TELEMUNDO NETWORK|LATIN UNIVISION|LATIN UNIMAS|BALLY SPORTS|HBO MAX NETWORK)\\b",
+    "^US\\| (ABC|CBS|CW|FOX|NBC|MIAMI|ENTERTAINMENT|MOVIES|NEWS|SPORT|KIDS|SPECTRUM NETWORK|AT&T|TV|TELEMUNDO NETWORK|LATIN UNIVISION|LATIN UNIMAS|BALLY SPORTS|HBO MAX NETWORK)\\b",
     "^UK\\| (GENERAL|KIDS|MUSIC|NEWS|DOCUMENTARY|DISCOVERY\\+|NOW TV|SKY CINEMA|SPORT|TNT SPORT(?! EVENT))",
     "^CA\\| (CANADA\\b|GENERAL|KIDS|MUSIC|NEWS|DOCUMENTARY|CINEMA|SPORTS (EN|FR)|TSN SPORT|ROGERS)",
     "^IE\\| IRELAND",
@@ -150,7 +150,7 @@
   "save_logos_from": [
     "logos.myepg.top"
   ],
-  "logo_swap": {"0d94819aa3ec.png": {"TELEMUNDO": "myepg/USA/TELEMUNDO.png", "NBC": "myepg/USA/NBC.us.png"}},
+  "logo_swap": {"0d94819aa3ec.png": {"TELEMUNDO": "myepg/USA/TELEMUNDO.png", "NBC": "myepg/USA/NBC.alt.png"}},
   "logo_base": "https://raw.githubusercontent.com/sjrtx/EPG/main/logos/",
   "days": 3,
   "fuzzy_cutoff": 0.88,
