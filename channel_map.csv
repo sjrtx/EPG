@@ -502,7 +502,7 @@ AT&T: MTV PLUTO TV ᴿᴬᵂ,AT&T: MTV PLUTO TV ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶
 AT&T: MTV SPANKIN NEW PLUTO TV ᴿᴬᵂ,AT&T: MTV SPANKIN NEW PLUTO TV ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,5d14fdb8ca91eedee1633117 (0.79)
 AT&T: MTV2 ᴿᴬᵂ,AT&T: MTV2 ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,MTV2.us,name,0.95,
 AT&T: MULTIMEDIOS COSTA RICA ᴿᴬᵂ,AT&T: MULTIMEDIOS COSTA RICA ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,Multimedios.USA.us2 (0.76)
-AT&T: MULTIMEDIOS TELEVISIÓN ᴿᴬᵂ,AT&T: MULTIMEDIOS TELEVISIÓN ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,mx.Canal Multimedios (0.76)
+AT&T: MULTIMEDIOS TELEVISIÓN ᴿᴬᵂ,AT&T: MULTIMEDIOS TELEVISIÓN ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,,,none,0.0,I489.109612.schedulesdirect.org (0.76)
 AT&T: MY LITTLE PONY ᴿᴬᵂ,AT&T: MY LITTLE PONY ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,samsung,US2900011CJ,name,0.95,
 AT&T: MYSTERIOUS WORLDS ᴿᴬᵂ,AT&T: MYSTERIOUS WORLDS ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,pluto,6ad7a32a91d45be5658a50fa,name,0.95,
 AT&T: MYSTERY SCIENCE THEATER 3000 ᴿᴬᵂ,AT&T: MYSTERY SCIENCE THEATER 3000 ᴿᴬᵂ,US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ,iptvepg-us,MysteryScienceTheater3000.us,name,0.95,
@@ -1833,9 +1833,9 @@ US: HBO WEST HD,US: HBO WEST HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgsh
 HBOLatino.us,US: HBO LATINO HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,HBOLatino.us,id,1.0,
 AMCThrillers.us,US: AMC THRILLERS 4K,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,AMCThrillers.us,id,1.0,
 HBOZone.us,US: HBO ZONE HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,HBO.Zone.HD.us2,name,0.95,
-epix.us,US: EPIX HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,epix.us,id,1.0,
+epix.us,US: EPIX HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MGM+.HD.us2,name,0.95,alias
 US: EPIX 2,US: EPIX 2,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MGM+.Hits.HD.us2,name,0.95,alias
-epixdrivein.us,US: EPIX DRIVE IN,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,epixdrivein.us,id,1.0,
+epixdrivein.us,US: EPIX DRIVE IN,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MGM+.Drive-In.us2,name,0.95,alias
 EpixHits.us,US: EPIX HITS,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,epgshare-us,MGM+.Marquee.HD.us2,name,0.95,alias
 ScreenPix.us,US: SCREENPIX HD,US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,ScreenPix.us,id,1.0,
 US: FOOD NETWORK WEST HD,US: FOOD NETWORK WEST HD,US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ,provider,foodnetwork.us,name,0.95,
