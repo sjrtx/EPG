@@ -1,8 +1,8 @@
 {
- "code": 38,
- "name": "0.23",
- "notes": "FoxBox now works only on TVs Jay has approved. If yours is already set up, it keeps working. Send Jay the code under Settings, This TV.",
+ "code": 39,
+ "name": "0.24",
+ "notes": "Logins and playlists are checked before they're saved, so a typo no longer leaves a dead one behind. Copying from another TV asks you first. Clearer messages when the VPN or a login has a problem.",
  "file": "update.bin",
- "sha256": "b210f0b1a0db2a992d435aeb54624d88a7b77fadb6244367ec4ba6e676d6878c",
- "size": 16712077
+ "sha256": "9e88bac5183b1efb966084cf1af90f670025d5e290587f325f9924b7b72e622e",
+ "size": 16728461
 }
