@@ -1,0 +1,10 @@
+{
+  "about": "Where FoxBox asks for game schedules and scores, tried from the top. If a site moves, change it here; apps read this file whenever they update their guide.",
+  "places": [
+    {"kind": "espn", "url": "https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard?dates={day}&limit=400"},
+    {"kind": "espn", "url": "https://site.web.api.espn.com/apis/site/v2/sports/{path}/scoreboard?dates={day}&limit=400"},
+    {"kind": "nhl", "url": "https://api-web.nhle.com/v1/schedule/{date}", "sports": ["NHL"]},
+    {"kind": "mlb", "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date={date}", "sports": ["MLB"]},
+    {"kind": "espn", "url": "https://cdn.espn.com/core/{short}/scoreboard?xhr=1&date={day}"}
+  ]
+}

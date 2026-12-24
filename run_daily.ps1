@@ -52,6 +52,7 @@ try {
         }
     }
     if (Test-Path "$Root\public\nfl.json") { Copy-Item "$Root\public\nfl.json" "$Pub\nfl.json" }   # NFL games by local station, for Signal Fox
+    if (Test-Path "$Root\sources.json") { Copy-Item "$Root\sources.json" "$Pub\sources.json" }   # where FoxBox asks for game schedules and scores
     New-Item -ItemType File "$Pub\.nojekyll" | Out-Null
     & $Git -C $Pub init -q -b gh-pages
     & $Git -C $Pub add -A
