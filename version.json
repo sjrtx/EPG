@@ -1,8 +1,8 @@
 {
- "code": 39,
- "name": "0.24",
- "notes": "Logins and playlists are checked before they're saved, so a typo no longer leaves a dead one behind. Copying from another TV asks you first. Clearer messages when the VPN or a login has a problem.",
+ "code": 40,
+ "name": "0.25",
+ "notes": "Movies, TV shows and the guide finish loading by themselves if you leave FoxBox partway, and only the missing part is loaded. Logins and playlists are checked before they're saved. Copying from another TV asks you first.",
  "file": "update.bin",
- "sha256": "9e88bac5183b1efb966084cf1af90f670025d5e290587f325f9924b7b72e622e",
+ "sha256": "c7cfbd9ba9820a69471258a9b443d22548743c960f6215d3e5f4d6fe9ac2d364",
  "size": 16728461
 }
